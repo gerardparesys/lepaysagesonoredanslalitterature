@@ -5,7 +5,7 @@ in_menu: true
 ---
 <img style="width: 100%;" alt="Lescun Béarn 2006" src="images/imm005_4A-768x512.jpg" align="middle">
 <br>
-<h1 style="font-size: 1.3rem;">910 descriptions de paysage sonore trouvées dans la littérature...</h1>
+<h1 style="font-size: 1.3rem;">913 descriptions de paysage sonore trouvées dans la littérature...</h1>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Mythologie_m%C3%A9sopotamienne"
@@ -533,6 +533,26 @@ signal du sommeil ; et toutes alors gardent le silence à l'instant
 même. On reconnaît la santé de la ruche au bruit énorme qu'elle fait,
 et au mouvement des entrées et des sorties des abeilles, parce que
 c'est à ce moment qu'elles font leur couvain."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Th%C3%A9ocrite" target="_blank">Théocrite</a>
+(315 .. 250 av. J.-C.)<br>
+<a href="https://fr.wikipedia.org/wiki/Idylles_%28Th%C3%A9ocrite%29"
+target="_blank">Idylles</a><br>
+<a
+href="https://www.lesbelleslettres.com/livre/9782251000725/bucoliques-grecs-tome-i-theocrite"
+target="_blank">Idylle VII — Les Thalysies - Traduction (1925) de
+Philippe-Ernest Legrand </a><br>
+<br>
+"Au-dessus de nous, nombre de peupliers et d’ormes frissonnaient et
+inclinaient leurs feuilles vers nos têtes ; tout près, une eau sacrée
+tombait en murmurant d’un antre consacré aux Nymphes. Contre les
+branches ombreuses, les cigales brûlées par le soleil se donnaient
+grand-peine à babiller ; la grenouille verte, au loin, faisait entendre
+son cri dans les fourrés de ronces épineuses ; les alouettes
+chantaient, et les chardonnerets ; la tourterelle gémissait ; les
+abeilles jaune d’or voletaient à l'entour des fontaines."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -1616,11 +1636,11 @@ ses tourbillons sortit pour se répandre sur toute la sphère."<br>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;">Anonyme<br>
 <a href="https://fr.wikipedia.org/wiki/Prise_d%27Orange" target="_blank">La
-Prise d’Orange - Traduction de Jean-Marie Fritz</a><br>
+Prise d’Orange</a><br>
 cité dans : <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-1"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
-paysage sonore</a><br>
+paysage sonore</a> de Jean-Marie Fritz<br>
 12e siècle<br>
 <br>
 "Si vous y aviez été le premier jour d’été<br>
@@ -1632,11 +1652,11 @@ les Sarrasins se divertir et s’égayer."
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;">Anonyme<br>
 <a href="https://fr.wikipedia.org/wiki/Renaud_de_Montauban"
-target="_blank">Renaud de Montauban - Traduction de Jean-Marie Fritz</a><br>
+target="_blank">Renaud de Montauban</a><br>
 cité dans : <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-1"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
-paysage sonore</a><br>
+paysage sonore</a> de Jean-Marie Fritz<br>
 12e siècle<br>
 <br>
 "Les chevaux parcourent la plaine fort rapidement,<br>
@@ -1646,11 +1666,11 @@ le monde en résonne et la vallée retentit."<br>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;">Anonyme<br>
 <a href="https://fr.wikipedia.org/wiki/Charroi_de_N%C3%AEmes"
-target="_blank">Charroi de Nîmes - Traduction de Jean-Marie Fritz</a><br>
+target="_blank">Charroi de Nîmes</a><br>
 cité dans : <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-2"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
-paysage sonore</a><br>
+paysage sonore</a> de Jean-Marie Fritz<br>
 12e siècle<br>
 <br>
 "Ils entendent la rumeur de la bonne cité<br>
@@ -1659,8 +1679,7 @@ et les faucons crier sur les perches."
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
-href="https://fr.wikipedia.org/wiki/Jean_Renart" target="_blank">Jean
-Renart</a><br>
+href="https://fr.wikipedia.org/wiki/Renaut" target="_blank">Renaut</a><br>
 <a
 href="https://www.honorechampion.com/fr/editions-honore-champion/7199-book-08531961-9782745319616.html"
 target="_blank">Galeran de Bretagne - Traduction de Jean Dufournet</a><br>
@@ -1745,11 +1764,12 @@ le vautour jabote,<br>
 l’épervier lamente."
 </div>
 <br>
-<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
-href="https://www.erudit.org/fr/revues/topiques/2022-v6-topiques07705/1096695ar.pdf"
-target="_blank">La
-Riote du monde (Le Tumulte du monde) - Traduction de Jean-Marie Fritz</a>
-<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;">La
+Riote du monde (Le Tumulte du monde)<br>
+cité dans : <a
+href="https://www.erudit.org/fr/revues/topiques/2022-v6-topiques07705/1096695ar/"
+target="_blank">Du sonore dans la littérature narrative...</a> de
+Jean-Marie Fritz<br>
 13e siècle<br>
 <br>
 "1 Concile de pape<br>
@@ -1802,6 +1822,8 @@ target="_blank">Traduction de Léonard Dauphant</a><br>
 18 Pépiement d’oiseaux<br>
 19 Eclat du tonnerre<br>
 ..."<br>
+<br>
+&nbsp;&nbsp;&nbsp; Riote : Bagarre, Tumulte<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -2391,6 +2413,63 @@ croisement de cette droite et de cette courbe peuvent naître de
 nombreuses figures, qui serviront à décrire la relation que les organes
 de la sensation organisent entre l’esprit de l’homme et ce qui
 l’entoure."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Cl%C3%A9ment_Janequin"
+target="_blank">Clément Janequin</a><br>
+<a href="https://fr.wikisource.org/wiki/La_Guerre_%28Janequin%29"
+target="_blank">La Guerre</a> - <a
+href="https://voxchori.com/wp-content/uploads/2025/01/Janequin-La-guerre-choeur.pdf"
+target="_blank">Partition</a><br>
+1529<br>
+<br>
+1ère partie<br>
+<br>
+Escoutez, tous gentilz Galloys,<br>
+La victoire du noble roy Françoys.<br>
+<br>
+Et orrez, si bien escoutez,<br>
+Des coups ruez de tous costez.<br>
+Phiffres, soufflez, Frappez.<br>
+Tambours toujours !<br>
+...<br>
+Haquebutiers, faites vos sons !<br>
+Armes bouclez, frisques mignons.<br>
+...<br>
+Suivez la couronne !<br>
+Sonnez trompettes et clarons,<br>
+Pour resjouyr les compagnons.<br>
+<br>
+2e partie<br>
+<br>
+Fan fre le le,<br>
+Fan fan feyne,<br>
+Fa ri ra ri ra,<br>
+A l'étendard,<br>
+Tous avant,<br>
+Boutez selle,<br>
+gens d’armes à cheval,<br>
+Frere le le fan fan.<br>
+<br>
+Bruyez, tonnez,<br>
+Bombardes et canons,<br>
+Tonnez gros couteaux et faulcons,<br>
+Pour secourir les compagnons.<br>
+<br>
+Von pa ti pa toc,<br>
+Ta ri ra ri ra ri ra reyne,<br>
+Pon, pon, pon, pon,<br>
+Courage, courage,<br>
+Donnez des horions.<br>
+<br>
+Chipe, chope, torche, lorgne,<br>
+Pa ti pa toc,<br>
+Tric, trac zin zin,<br>
+Tue ! à mort ; serre,<br>
+Courage prenez,<br>
+Frappez, tuez.<br>
+...<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -4651,7 +4730,9 @@ vague qui râlait en mourant à ses pieds, et la satanite qui gémissait
 d’une voix aigre dans les grandes algues marines pendues aux parois des
 rochers ; mais tous ces bruits étaient dominés par les battements de
 son coeur, qui résonnaient dans ses oreilles comme le son d’une cloche
-funèbre."
+funèbre."<br>
+&nbsp;&nbsp;&nbsp; satanite : espèce de <a
+href="https://fr.wikipedia.org/wiki/Hydrobatidae" target="_blank">pétrel-tempête</a><br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -14524,6 +14605,22 @@ c’était moi."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Pierre_Bourdieu" target="_blank">Pierre
+Bourdieu</a><br>
+<a
+href="https://www.leseditionsdeminuit.fr/livre-la_distinction-1954-1-1-0-1.html"
+target="_blank">La Distinction - Critique sociale du jugement</a><br>
+1979<br>
+<br>
+"La musique est l’art « pur » par excellence : elle ne dit rien et n’a <span
+style="font-style: italic;">rien à dire</span> ; n’ayant jamais
+vraiment de fonction expressive, ...<br>
+... la musique représente la forme la plus radicale, la plus absolue de
+la dénégation du monde et spécialement du monde social que l’ethos
+bourgeois porte à attendre de toutes les formes d’art."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Gilles_Deleuze" target="_blank">Gilles
 Deleuze</a> et <a
 href="https://fr.wikipedia.org/wiki/F%C3%A9lix_Guattari"
@@ -15519,6 +15616,7 @@ arrive à destination.<br>
 &nbsp;&nbsp;&nbsp; Ça freine, ça chuinte, ça crisse, ça siffle, ça
 s’immobilise dans un
 dernier éternuement."
-</div><br>
+</div>
+<br>
 <div style="text-align: right"> <h1 style="font-size: 1.3rem;">... collectées par Gérard Paresys</h1></div>
-page mise à jour 17 11 2026 
+page mise à jour 22 11 2026 
