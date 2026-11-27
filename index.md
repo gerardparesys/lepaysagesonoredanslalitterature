@@ -5,7 +5,7 @@ in_menu: true
 ---
 <img style="width: 100%;" alt="Lescun Béarn 2006" src="images/imm005_4A-768x512.jpg" align="middle">
 <br>
-<h1 style="font-size: 1.3rem;">913 descriptions de paysage sonore trouvées dans la littérature...</h1>
+<h1 style="font-size: 1.3rem;">924 descriptions de paysage sonore trouvées dans la littérature...</h1>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Mythologie_m%C3%A9sopotamienne"
@@ -576,11 +576,9 @@ guerre contre le peuple des justes."<br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Sima_Xiangru" target="_blank">Sima
 Xiangru (ou Sseu-ma Siang-jou)</a><br>
-Fou de Tch’ang-men<br>
 <a
 href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOISE%20-%20BIBLIO%201932%20par%20SUNG%20NIEN%20HSU%20%28527%20pages%20-%204,9%20mo%29.pdf"
-target="_blank">Anthologie de la Littérature Chinoise</a> (1932) de
-Sung-Nien Hsu<br>
+target="_blank">Fou de Tch’ang-men - Traduction (1932) de Sung-Nien Hsu</a><br>
 130 av. J.-C.<br>
 <br>
 "Elle se plonge dans le néant, elle ne songe qu’à son époux.<br>
@@ -944,11 +942,10 @@ retentissant à plus de cinq lieues."
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Lu_Ji" target="_blank">Lu Ji (ou
 Lou Ki)</a> (261 .. 303)<br>
-Oh tristesse ! - Traduction de Sung-Nien Hsu<br>
 <a
 href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOISE%20-%20BIBLIO%201932%20par%20SUNG%20NIEN%20HSU%20%28527%20pages%20-%204,9%20mo%29.pdf"
-target="_blank">Anthologie de la Littérature Chinoise</a> (1932) de
-Sung-Nien Hsu<br>
+target="_blank">Oh tristesse !&nbsp; - Traduction (1932) de Sung-Nien
+Hsu</a><br>
 <br>
 "Le voyageur flâne dans la forêt printanière, les fleurs printanières
 attristent le coeur du voyageur.<br>
@@ -1269,6 +1266,69 @@ Les cerfs farouches se lamentent, errant au pied du temple.”
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Li_Bai" target="_blank">Li Bai ou
+Li Po</a> (702 .. 762)<br>
+<a href="https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%99%BD"
+target="_blank">李白</a><br>
+<br>
+<a
+href="https://www.gallimard.fr/catalogue/anthologie-de-la-poesie-chinoise-classique/9782070322190"
+target="_blank">Adieu au mont de la Mère céleste après une excursion
+en rêve - Traduction (1957) de Tchang Fou-jouei</a><br>
+<br>
+"&nbsp;&nbsp;&nbsp; Les eaux vertes bouillonnent, on entend hurler les
+singes.<br>
+Les pieds dans les sabots de Sie,<br>
+&nbsp;&nbsp;&nbsp; Je gravis l'échelle des nuages d'azur.<br>
+A mi-chemin de la falaise, je vois le soleil surgir de la mer ;<br>
+&nbsp;&nbsp;&nbsp; Dans l’éther retentit le chant du Coq céleste.<br>
+Mille escarpements, dix mille détours : indécise est ma route...<br>
+&nbsp;&nbsp;&nbsp; Égaré par les fleurs, je m'appuie aux rochers, quand
+soudain la nuit tombe.<br>
+Un ours grogne, des dragons grondent ; les cascades tonnent sur les
+rocs.<br>
+&nbsp;&nbsp;&nbsp; Je tremble dans les bois profonds ; je m'alarme des
+pics accumulés.<br>
+Sombres, sombres sont les nuages : il va pleuvoir ;<br>
+&nbsp;&nbsp;&nbsp; Et la pluie tombe en trombe, le brouillard se répand.<br>
+Dans les éclairs et le tonnerre, les collines et les pics s'écroulent ;<br>
+&nbsp;&nbsp;&nbsp; Le battant de roc qui clôt l’antre des cieux avec
+fracas se fend en deux."<br>
+<br>
+<a
+href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOISE%20-%20BIBLIO%201932%20par%20SUNG%20NIEN%20HSU%20%28527%20pages%20-%204,9%20mo%29.pdf"
+target="_blank">Visite à un taoïste - Traduction (1932) de Sung-Nien
+Hsu</a><br>
+<br>
+"Les aboiements lointains se mêlent au chuchotement du ruisseau.<br>
+La pluie légère ravive le rose de la fleur de pêcher.<br>
+Parfois, on entrevoit la silhouette d’une biche craintive.<br>
+Une rivière se déroule, caressante,<br>
+La cloche lointaine ne trouble pas son murmure.<br>
+De ci, de là, quelques pointes de bambous percent le brouillard
+bleuâtre.<br>
+Une cascade écumeuse se suspend au flanc du mont. Je vous rends visite,
+mais je ne vous rencontre pas.<br>
+Mélancolique, je reviens, en m’appuyant de temps en temps contre les
+pins robustes."<br>
+<br>
+<a
+href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOISE%20-%20BIBLIO%201932%20par%20SUNG%20NIEN%20HSU%20%28527%20pages%20-%204,9%20mo%29.pdf"
+target="_blank">En écoutant la musique d’un prêtre bouddhiste -
+Traduction (1932) de Sung-Nien Hsu</a><br>
+<br>
+"Le prêtre bouddhiste de Chou possède une mandoline ;<br>
+Vers l’ouest, il descend de la Montagne des Sourcils<br>
+Et joue en mon honneur.<br>
+Les sons vibrants ressemblent au bruissement d’une forêt de pins agités.<br>
+Comme s’il était lavé dans l’eau de la rivière,<br>
+Mon coeur est purifié.<br>
+L’harmonieuse mélodie s’unit au tintement de la cloche lointaine ;<br>
+Insensiblement, le crépuscule tombe,<br>
+Et les montagnes s’estompent dans le brouillard léger."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Chang_Jian" target="_blank">Chang
 Jian</a> (708 .. 765)<br>
 <a
@@ -1420,11 +1480,10 @@ Qui comble de fraîcheur<br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Bai_Juyi" target="_blank">Bai Juyi
 (ou Po Kiu-yi)</a><br>
-La femme de Chang-yang. (Lamentation sur les femmes délaissées.) <br>
 <a
 href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOISE%20-%20BIBLIO%201932%20par%20SUNG%20NIEN%20HSU%20%28527%20pages%20-%204,9%20mo%29.pdf"
-target="_blank">Anthologie de la Littérature Chinoise</a> (1932) de
-Sung-Nien Hsu<br>
+target="_blank">La femme de Chang-yang. (Lamentation sur les femmes
+délaissées.) - Traduction (1932) de Sung-Nien Hsu</a><br>
 809<br>
 <br>
 "La faible lueur de la lampe projetait sur les murs des ombres, et la
@@ -1938,11 +1997,10 @@ des choses terrifiantes des peines de l’enfer."<br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Ma_Zhiyuan" target="_blank">Ma
 Zhiyuan (ou Ma Tche-yuan)</a>&nbsp; (vers 1250 .. vers 1321)<br>
-L’automne dans le palais des Han<br>
 <a
 href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOISE%20-%20BIBLIO%201932%20par%20SUNG%20NIEN%20HSU%20%28527%20pages%20-%204,9%20mo%29.pdf"
-target="_blank">Anthologie de la Littérature Chinoise</a> (1932) de
-Sung-Nien Hsu<br>
+target="_blank">L’automne dans le palais des Han - Traduction (1932)
+de Sung-Nien Hsu</a><br>
 <br>
 "En poussant des « ya ! ya ! », elle passe par-dessus l’îlot aux
 poiriers d’eau fleuris ;<br>
@@ -3227,11 +3285,10 @@ d’avoir dormi."<br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Hong_Sheng" target="_blank">Hong
 Sheng</a><br>
-Le Palais de la Longévité<br>
 <a
 href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOISE%20-%20BIBLIO%201932%20par%20SUNG%20NIEN%20HSU%20%28527%20pages%20-%204,9%20mo%29.pdf"
-target="_blank">Anthologie de la Littérature Chinoise</a> (1932) de
-Sung-Nien Hsu<br>
+target="_blank">Le Palais de la Longévité - Traduction (1932) de
+Sung-Nien Hsu</a><br>
 1688<br>
 <br>
 "HIUAN TSONG.<br>
@@ -6164,22 +6221,25 @@ charrette geint."<br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Charles_Baudelaire" target="_blank">Charles
 Baudelaire</a><br>
-<a
-href="https://ebooks-bnr.com/ebooks/pdf4/baudelaire_les_paradis_artificiels.pdf"
+<a href="https://fr.wikisource.org/wiki/Les_Paradis_artificiels"
 target="_blank">Les Paradis artificiels</a><br>
 1860<br>
 <br>
-Confessions préliminaires<br>
+<a
+href="https://fr.wikisource.org/wiki/Les_Paradis_artificiels/Un_mangeur_d%E2%80%99opium/II"
+target="_blank">Un mangeur d’opium - II Confessions préliminaires</a><br>
 <br>
 "La maison était vaste, et l’absence de meubles et de tapisseries la
 rendait plus sonore ; le fourmillement des rats remplissait de bruit
 les salles et l’escalier."<br>
 <br>
-Chagrins d’enfance<br>
+<a
+href="https://fr.wikisource.org/wiki/Les_Paradis_artificiels/Un_mangeur_d%E2%80%99opium/VII"
+target="_blank">Un mangeur d’opium - VII Chagrins d’enfance</a><br>
 <br>
-"... et, pendant qu’immobile il la regardait, un vent solennel s’éleva
+"... et pendant qu’immobile il la regardait, un vent solennel s’éleva
 et se mit à souffler violemment, « le vent le plus mélancolique,
-dit-il, que j’aie jamais entendu ». Bien des fois, depuis lors, pendant
+dit-il, que j’aie jamais entendu. » Bien des fois, depuis lors, pendant
 les journées d’été, au moment où le soleil est le plus chaud, il a ouï
 s’élever le même vent, « enflant sa même voix profonde, solennelle,
 memnonienne, religieuse. » C’est, ajoute-t-il, le seul symbole de
@@ -8038,6 +8098,34 @@ rumeur violente, aiguë, piaillarde, assourdissante, de forêt lointaine
 et surnaturelle." </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Vincent_van_Gogh" target="_blank">Vincent
+van Gogh</a><br>
+Lettre à Theo - Citée dans : <a
+href="https://www.danslespasdejeangiono.fr/category/lieux/saint-remy-de-provence/"
+target="_blank">Dans les pas de Jean Giono</a> de Michèle Reymes<br>
+1889<br>
+<br>
+"Je t’envoie un croquis de cigale d’ici. Leur chant dans les grandes
+chaleurs a pour moi le même charme que le grillon dans le foyer du
+paysan chez nous. Mon brave – n’oublions pas que les petites émotions
+sont les grands capitaines de nos vies et qu’à celles-là nous y
+obéissons sans le savoir."<br>
+<br>
+Lettre à Theo - Citée dans : <a
+href="https://www.grasset.fr/livre/lettres-son-frere-theo-9782246431848/"
+target="_blank">Lettres à son frère Théo</a><br>
+1889<br>
+<br>
+"Dehors les cigales chantent à tue-tête, un cri strident, dix fois plus
+fort que celui des grillons, et l’herbe toute brûlée prend des beaux
+tons de vieil or. Et les belles villes du Midi sont à l’état de nos
+villes mortes le long de la Zuyderzee, autrefois animées. Alors que
+dans la chute et la décadence des choses, les cigales chères au bon
+Socrate sont restées. Et ici certes elles chantent encore du vieux
+grec."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Guy_de_Maupassant" target="_blank">Guy
 de Maupassant</a><br>
 <a
@@ -9882,6 +9970,31 @@ Quel angelus tinte à midi."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Rainer_Maria_Rilke" target="_blank">Rainer
+Maria Rilke</a><br>
+<a
+href="https://monoskop.org/images/9/9a/Rilke_Rainer_Maria_Lettres_a_un_jeune_poete.pdf"
+target="_blank">Bruit originaire - Traduction (1989) de Claude
+Mouchard et Hans Hartje</a><br>
+1919<br>
+<br>
+"Puisque l'essence du gramophone a son origine dans le dépôt graphique
+des sons, pourquoi ne réussirait-on pas à transformer des lignes et des
+tracés d'origine élémentaire tels qu'ils se trouvent dans la nature en
+une apparition sonore ? La ligne singulière de la suture, par exemple,
+transposée dans la dimension de la profondeur, ne devrait-elle pas
+réellement émettre une sorte de « musique » ? Et ne serait-ce pas une
+chose inouïe (et tout de suite acceptée) de mettre en sons les
+signatures innombrables de la création qui durent dans le squelette,
+dans la pierre, en mille endroits selon les variations et les tournures
+les plus étranges ? La fissure dans le bois, la démarche d'un insecte :
+notre oeil est exercé à les suivre et à les constater. Quel cadeau pour
+notre ouïe, si l'on réussissait à transformer en événement auditif ce
+zig-zag (dans lequel le hasard ne représente finalement rien d'autre
+qu'une société par actions fondée selon des lois) !"<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Marcel_Proust" target="_blank">Marcel
 Proust</a><br>
 <a href="https://alarecherchedutempsperdu.com/texte.html"
@@ -10394,7 +10507,8 @@ href="https://fr.wikipedia.org/wiki/Rainer_Maria_Rilke" target="_blank">Rainer
 Maria Rilke</a><br>
 <a
 href="https://monoskop.org/images/9/9a/Rilke_Rainer_Maria_Lettres_a_un_jeune_poete.pdf"
-target="_blank">Les quatrains valaisans</a><br>
+target="_blank">Les quatrains valaisans - Traduction de Claude
+Mouchard et Hans Hartje</a><br>
 1924<br>
 <br>
 "Pays qui chante en travaillant,<br>
@@ -11019,6 +11133,27 @@ voisin peut-être de la sensation que j'éprouve."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Georges_Duhamel" target="_blank">Georges
+Duhamel</a><br>
+<a href="https://fr.wikipedia.org/wiki/Chronique_des_Pasquier"
+target="_blank">Chronique des Pasquier</a> - <a
+href="https://fr.wikipedia.org/wiki/Le_Notaire_du_Havre"
+target="_blank">Le Notaire du Havre</a><br>
+1933<br>
+<br>
+"... elle écoutait des choses que nous ne pouvions percevoir. Oh ! des
+choses familières : le chantonnement du gaz sous la marmite, la fuite
+susurrante du robinet, sur l’évier, peut-être même le bruit vivant du
+temps qui coule, du loyer qui grignote comme un rat, minute à minute,
+les maigres réserves, la plainte imperceptible des souliers qui
+s’usent, la rumination des petites bouches qui veulent de la
+nourriture, l’appel de l’impôt, à l’affût. Et que sais-je encore ?
+Est-ce que l’on ne peut pas entendre, quand on tend une fine oreille,
+tous les soupirs de la vie qui s’en va, de l’argent qui s’évanouit, de
+la pensée qui bat de l’aile et s’épuise."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Georges_Simenon" target="_blank">Georges
 Simenon</a><br>
 <a href="https://fr.wikipedia.org/wiki/L%27%C3%89cluse_num%C3%A9ro_1"
@@ -11046,6 +11181,27 @@ pendant les heures où on m’a opéré, je n’ai plus jamais perdu tout à
 fait conscience. J’ai toujours dormi ainsi dans le bruit atroce depuis
 décembre 14. J’ai attrapé la guerre dans ma tête. Elle est enfermée
 dans ma tête.”<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Georges_Duhamel" target="_blank">Georges
+Duhamel</a><br>
+<a href="https://fr.wikipedia.org/wiki/Chronique_des_Pasquier"
+target="_blank">Chronique des Pasquier</a> - <a
+href="https://fr.wikipedia.org/wiki/Le_Jardin_des_b%C3%AAtes_sauvages"
+target="_blank">Le Jardin des bêtes sauvages</a><br>
+1934<br>
+<br>
+"&nbsp;&nbsp;&nbsp; Paris bouillonnait au loin, comme une sombre
+chaudière. A notre droite et derrière nous, on devinait de grandes
+étendues de silence noir : le Jardin, la Halle, le fleuve. De temps en
+temps, un omnibus passait, au bout de notre rue, dans un bruit de
+galopade. A d’autres moments, on percevait le roulement assoupi d’un
+fiacre maraudeur, à d’autres moments encore, un craquement de semelles
+sur le trottoir.<br>
+...&nbsp;&nbsp;&nbsp; Paris ronronnait, maintenant, dans l’ouverture de
+la fenêtre. Chaque fois qu’un bruit, même léger, montait du creux de la
+rue, maman allait à la fenêtre et regardait dans la nuit."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -12452,7 +12608,9 @@ ce qui l’a précédé et lui survivra."
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Jacques_Brel" target="_blank">Jacques
 Brel</a><br>
-<a href="https://www.youtube.com/watch?v=yd0IcyUDSeM" target="_blank">Il
+<a
+href="https://arbrealettres.wordpress.com/2026/03/13/il-nous-faut-regarder-jacques-brel/"
+target="_blank">Il
 Nous Faut Regarder</a><br>
 1954<br>
 <br>
@@ -14376,8 +14534,6 @@ href="https://www.placedeslibraires.fr/livre/9782757854136-essais-critiques-tome
 target="_blank">Essais critiques IV - Le bruissement de la langue</a><br>
 1975<br>
 <br>
-Le bruissement de la langue<br>
-<br>
 " ... le bruissement de la langue forme une utopie. Quelle utopie ?
 Celle d’une musique des sens ; j’entends par là que dans son état
 utopique, la langue serait élargie, je dirais même <span
@@ -14618,6 +14774,27 @@ vraiment de fonction expressive, ...<br>
 ... la musique représente la forme la plus radicale, la plus absolue de
 la dénégation du monde et spécialement du monde social que l’ethos
 bourgeois porte à attendre de toutes les formes d’art."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Antoine_Compagnon" target="_blank">Antoine
+Compagnon</a><br>
+<a
+href="https://www.editionspoints.com/ouvrage/la-seconde-main-antoine-compagnon/9782757858592"
+target="_blank">La seconde main, ou le travail de la citation</a><br>
+1979&nbsp; <br>
+<br>
+I. 5. Sollicitation<br>
+<br>
+"Lisant, qu’est-ce qui fait que je m’interromps, que je tombe en arrêt
+devant telle phrase plutôt que telle autre ?<br>
+... La sonorité d’une gutturale, l’écho d’une voyelle, un rythme adapté
+à ma respiration ou à mes réflexes — je ne manque jamais de souligner
+les alexandrins perdus dans un ouvrage de philosophie — ou, plus
+banalement encore et si possible, le temps mort pour écraser une
+cigarette, un coup de klaxon sous ma fenêtre, une crampe dans un orteil
+: tous accidents où le texte lui-même n’est pas pour grand-chose, mais
+qui me sollicitent autant."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -15070,6 +15247,32 @@ de la scansion des rythmes temporels, de l’expression de la liesse et
 de la solennité des messages sonores au pouvoir civil résulte du désir
 d’émanciper la vie municipale de l’emprise sensuelle et des injonctions
 sonores du pouvoir ecclésiastique."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Anne_Carson" target="_blank">Anne
+Carson</a><br>
+Glass, Irony, and God<br>
+<a href="https://editions-corti.fr/livres/verre-ironie-et-dieu"
+target="_blank">Verre, ironie et Dieu - Traduction (2004) de Claire
+Malroux</a><br>
+1995<br>
+<br>
+L’E<small>SSAI DE VERRE</small><br>
+<br>
+"Je<br>
+<br>
+J’entends un léger plic ploc dans mon rêve.<br>
+Le robinet argent de la nuit goutte<br>
+le long de mon dos.<br>
+4h. Je me réveille. Pensant<br>
+..."<br>
+<br>
+Le genre des sons<br>
+<br>
+"Chaque son que nous émettons est un peu d'autobiographie. Entièrement
+privé en soi, il a cependant une trajectoire publique. C’est un morceau
+d’intime projeté au-dehors."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -15619,4 +15822,4 @@ dernier éternuement."
 </div>
 <br>
 <div style="text-align: right"> <h1 style="font-size: 1.3rem;">... collectées par Gérard Paresys</h1></div>
-page mise à jour 22 11 2026 
+page mise à jour 27 11 2026 
