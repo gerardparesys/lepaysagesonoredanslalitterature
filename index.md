@@ -5,7 +5,7 @@ in_menu: true
 ---
 <img style="width: 100%;" alt="Lescun Béarn 2006" src="images/imm005_4A-768x512.jpg" align="middle">
 <br>
-<h1 style="font-size: 1.3rem;">924 descriptions de paysage sonore trouvées dans la littérature...</h1>
+<h1 style="font-size: 1.3rem;">933 descriptions de paysage sonore trouvées dans la littérature...</h1>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Mythologie_m%C3%A9sopotamienne"
@@ -851,6 +851,41 @@ chaque instant du jour, vous entendez crier ou les prêtres fanatiques
 de Bellone ou le naufragé babillard qui porte avec lui sa tirelire ou
 le Juif instruit par sa mère à mendier ou le chassieux débitant
 d'allumettes."
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Plutarque" target="_blank">Plutarque</a>
+(vers 46 .. vers 125)<br>
+<a href="https://fr.wikipedia.org/wiki/%C5%92uvres_morales"
+target="_blank">Moralia</a><br>
+<br>
+<a
+href="https://fr.wikisource.org/w/index.php?title=Page:Plutarque_-_%C5%92uvres_compl%C3%A8tes_de_Plutarque_-_%C5%92uvres_morales_et_%C5%93uvres_diverses,_tome_1,_1870.djvu/163&amp;action=edit"
+target="_blank">Comment il faut écouter - Traduction (1870) de Victor
+Bétolaud</a><br>
+<br>
+"... le sens de l’ouïe. C’est le plus efficace de tous, au dire de
+Théophraste, quand il s’agit d’émouvoir l’âme. Il n’y a en effet ni
+spectacle, ni saveur, ni contact qui produise des transports, des
+troubles, des ébranlements aussi considérables que ceux dont l’âme est
+saisie quand certains bruits, certains fracas, certains sons viennent
+frapper l’oreille. Or l’ouïe est appropriée à la raison plus encore
+qu’elle ne l’est à la passion."<br>
+<br>
+<a
+href="https://fr.wikisource.org/w/index.php?title=Page:Plutarque_-_%C5%92uvres_compl%C3%A8tes_de_Plutarque_-_%C5%92uvres_morales_et_%C5%93uvres_diverses,_tome_1,_1870.djvu/262&amp;action=edit"
+target="_blank">Comment l'on reconnaitra que l'on fait des progrès
+dans la vertu - Traduction (1870) de Victor Bétolaud</a><br>
+<br>
+"... Antiphane avait dit en plaisantant, que dans une certaine ville
+les mots à l’instant même où ils étaient prononcés se glaçaient par le
+froid, et que plus tard, quand ils se dégelaient, on entendait en été
+ce qui avait été dit pendant l’hiver. Pareillement, ajoutait ce
+quelqu’un, les préceptes que l’on a entendus de la bouche de Platon
+quand on était jeune homme, on les comprend à grand-peine longtemps
+après lorsque l’on est devenu vieux ; et cet état subsiste, en général,
+à l’égard des études philosophiques jusqu’à ce que le jugement soit
+devenu sain."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -1823,13 +1858,12 @@ le vautour jabote,<br>
 l’épervier lamente."
 </div>
 <br>
-<div style="border-style: solid; border-width: 1px; padding: 10px;">La
-Riote du monde (Le Tumulte du monde)<br>
-cité dans : <a
-href="https://www.erudit.org/fr/revues/topiques/2022-v6-topiques07705/1096695ar/"
-target="_blank">Du sonore dans la littérature narrative...</a> de
-Jean-Marie Fritz<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;">Anonyme<br>
+La Grande Riote (La Riote du monde)<br>
 13e siècle<br>
+<br>
+<a href="https://books.openedition.org/pur/47132" target="_blank">Traduction
+de Jean-Marie Fritz dans : Paysages sonores et littérature médiévale...</a><br>
 <br>
 "1 Concile de pape<br>
 &nbsp;2 Parlement de roi<br>
@@ -1859,7 +1893,7 @@ Jean-Marie Fritz<br>
 ..."<br>
 <br>
 <a href="https://www.champ-vallon.com/leonard-dauphant-geographies/"
-target="_blank">Traduction de Léonard Dauphant</a><br>
+target="_blank">Traduction de Léonard Dauphant dans : Géographies</a><br>
 <br>
 "1 Concile de pape<br>
 &nbsp;2 Parlement de roi<br>
@@ -1880,9 +1914,12 @@ target="_blank">Traduction de Léonard Dauphant</a><br>
 17 Miaulement de chats<br>
 18 Pépiement d’oiseaux<br>
 19 Eclat du tonnerre<br>
+...<br>
+51 Les chantres de Sens<br>
+66 Les sonneurs d’Angers<br>
 ..."<br>
 <br>
-&nbsp;&nbsp;&nbsp; Riote : Bagarre, Tumulte<br>
+&nbsp; Riote : Bagarre, Tumulte<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -2484,7 +2521,7 @@ target="_blank">Partition</a><br>
 <br>
 1ère partie<br>
 <br>
-Escoutez, tous gentilz Galloys,<br>
+"Escoutez, tous gentilz Galloys,<br>
 La victoire du noble roy Françoys.<br>
 <br>
 Et orrez, si bien escoutez,<br>
@@ -2497,11 +2534,11 @@ Armes bouclez, frisques mignons.<br>
 ...<br>
 Suivez la couronne !<br>
 Sonnez trompettes et clarons,<br>
-Pour resjouyr les compagnons.<br>
+Pour resjouyr les compagnons."<br>
 <br>
 2e partie<br>
 <br>
-Fan fre le le,<br>
+"Fan fre le le,<br>
 Fan fan feyne,<br>
 Fa ri ra ri ra,<br>
 A l'étendard,<br>
@@ -2527,7 +2564,7 @@ Tric, trac zin zin,<br>
 Tue ! à mort ; serre,<br>
 Courage prenez,<br>
 Frappez, tuez.<br>
-...<br>
+..."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -11154,6 +11191,34 @@ la pensée qui bat de l’aile et s’épuise."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Gertrude_Stein" target="_blank">Gertrude
+Stein</a><br>
+<a href="https://gutenberg.net.au/ebooks06/0608711h.html"
+target="_blank">The Autobiography of Alice B. Toklas</a><br>
+<a
+href="https://www.gallimard.fr/catalogue/autobiographie-d-alice-toklas/9782070201341"
+target="_blank">Autobiographie d'Alice Toklas - Traduction (1934) de
+Bernard Faÿ</a><br>
+1933<br>
+<br>
+"...&nbsp;Coates montra ses manuscrits à Gertrude Stein qu'ils
+intéressèrent beaucoup. Elle disait qu'il était le seul jeune homme qui
+eût un rythme personnel, ses mots faisaient un bruit pour les yeux,
+alors que les mots chez la plupart des écrivains n'en font pas. "<br>
+<br>
+"&nbsp;&nbsp;&nbsp; Le bruit des rues et le mouvement des automobiles
+l'impressionnaient beaucoup. Elle aimait aussi beaucoup à prendre une
+phrase isolée comme une sorte de diapason ou de métronome, puis à
+écrire sur ce ton, ou sur ce rythme, une pièce entière."<br>
+<br>
+"Basket, bien qu'il soit maintenant un gros caniche encombrant, a gardé
+l'habitude de sauter sur les genoux de Gertrude Stein et de s'y
+installer, elle prétend qu'en écoutant le rythme des gorgées dans sa
+gorge, quand il boit, elle a perçu la différence entre les phrases et
+les paragraphes, les paragraphes ont un rythme émotif, les phrases pas."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Georges_Simenon" target="_blank">Georges
 Simenon</a><br>
 <a href="https://fr.wikipedia.org/wiki/L%27%C3%89cluse_num%C3%A9ro_1"
@@ -11302,10 +11367,31 @@ de leur métier ambulant."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Gertrude_Stein" target="_blank">Gertrude
+Stein</a><br>
+<a
+href="https://press.uchicago.edu/ucp/books/book/chicago/N/bo8834080.html"
+target="_blank">Narration: Four Lectures</a><br>
+<a
+href="https://presses.ens.psl.eu/?view=product&amp;lang=en_US&amp;product_id=368"
+target="_blank">Narration - Traduction (2017) de Chloé Thomas</a><br>
+1935<br>
+<br>
+Quatrième conférence<br>
+<br>
+"... à propos de la correspondance. Les lettres sont une catégorie très
+intéressante des textes à public...<br>
+... et la lettre est comme elle est comme vous le savez probablement
+tous, c’est-à-dire qu’on écrit comme si quelqu’un nous entendait sauf
+qu’on a la conscience vague que personne n’entend, il n’est pas encore
+question d’écouter."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Albert_Camus" target="_blank">Albert
 Camus</a><br>
 <a
-href="https://pierre-lamble2.eu/resources/Camus-Albert-Noces-suivi-de-L%C3%A9t%C3%A9.pdf"
+href="https://www.gallimard.fr/catalogue/noces-suivi-de-l-ete/9782070360161"
 target="_blank">Noces - Le vent à Djémila</a><br>
 1937<br>
 <br>
@@ -11327,6 +11413,29 @@ target="_blank">L'Âne Culotte</a><br>
 "&nbsp;&nbsp;&nbsp; C’est alors que monta de la prairie le premier
 appel, ce souffle... Pur soupir du roseau magique, à peine distinct du
 silence, et doux comme un appel de crapaud à la lune..."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Albert_Camus" target="_blank">Albert
+Camus</a><br>
+<a target="_blank"
+href="https://www.gallimard.fr/catalogue/l-envers-et-l-endroit/9782070352081">L'Envers
+et l'Endroit</a><br>
+1937<br>
+<br>
+4. La mort dans l'âme<br>
+<br>
+"Ici les journées tournent sur elles-mêmes, depuis l'éveil du jour
+gonflé du cri des poules jusqu'à ce soir sans égal, doucereux et
+tendre, soyeux derrière les cyprès et mesuré longuement par le chant
+des cigales.<br>
+... Je marche alors sur la route, vers les cigales qui s’entendent de
+si loin.<br>
+&nbsp;&nbsp;&nbsp; À mesure que j’avance, une à une, elles mettent leur
+chant en veilleuse, puis se taisent. J’avance d’un pas lent, oppressé
+par tant d’ardente beauté. Une à une, derrière moi, les cigales enflent
+leur voix puis chantent : un mystère dans ce ciel d’où tombent
+l’indifférence et la beauté."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -11535,7 +11644,8 @@ de Lombard..."<br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Albert_Camus" target="_blank">Albert
 Camus</a><br>
-<a href="https://fr.wikipedia.org/wiki/Carnets_%28Albert_Camus%29"
+<a
+href="https://www.gallimard.fr/catalogue/carnets-i-ii-iii/9782070453153"
 target="_blank">Carnets I</a><br>
 1939<br>
 <br>
@@ -11545,6 +11655,34 @@ m'accueillait soudain, je me suis senti délivré.<br>
 Tout se taisait. Le wagon vibrait doucement. Et si j'entendais derrière
 les vitres les froissements de la nuit pluvieuse, je l'entendais encore
 comme un silence."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Gertrude_Stein" target="_blank">Gertrude
+Stein</a><br>
+<a
+href="https://static1.squarespace.com/static/5838a24729687f08e0321a15/t/5991dfc2893fc0e7c2881281/1502732260634/Gertrude+Stein_The+World+is+Round.compressed.pdf"
+target="_blank">The World Is Round</a><br>
+<a
+href="https://editions-rivages.fr/catalogue/la-terre-est-ronde-015494"
+target="_blank">La terre est ronde - Traduction (1984) de Marc Dachy</a><br>
+1939<br>
+<br>
+27 - Rose et&nbsp;la&nbsp;cloche<br>
+<br>
+"... elle entendit bien une cloche, c’était un tintement et elle
+l’entendit clairement ça pouvait être une pierre qui avait achoppé et
+heurté la chaise de jardin, ça pouvait être la chaise qui avait heurté
+quelque chose là-devant ou ça pouvait être un chat avec une cloche ou
+ça pouvait être une vache avec une cloche ou un mouton ou un oiseau ou
+même un petit chien qui pouvait courir par là chassant un corbeau
+volant bas, ou ça pouvait être un téléphone, pas vraiment comme mais ça
+aurait pu, ou ça pouvait être une cloche du déjeuner, ou ça pouvait ne
+pas être du tout une cloche ça pouvait être juste un appel, ou ça
+pouvait être un lézard ou une grenouille ou ça pouvait être cher moi ça
+pouvait être un rondin, roulant des rochers jusqu’à l’eau, mais non
+c’était une cloche comment pouvez-vous dire si une cloche est une
+cloche."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -11790,7 +11928,8 @@ s'allumant, laissait fuser un « pfffttt »." </div>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Albert_Camus" target="_blank">Albert
 Camus</a><br>
-<a href="https://fr.wikipedia.org/wiki/Carnets_%28Albert_Camus%29"
+<a
+href="https://www.gallimard.fr/catalogue/carnets-i-ii-iii/9782070453153"
 target="_blank">Carnets II</a><br>
 1942<br>
 <br>
@@ -12641,7 +12780,7 @@ Qui s’endort doucement."<br>
 href="https://fr.wikipedia.org/wiki/Albert_Camus" target="_blank">Albert
 Camus</a><br>
 <a
-href="https://pierre-lamble2.eu/resources/Camus-Albert-Noces-suivi-de-L%C3%A9t%C3%A9.pdf"
+href="https://www.gallimard.fr/catalogue/noces-suivi-de-l-ete/9782070360161"
 target="_blank">L’Été</a><br>
 1954<br>
 <br>
@@ -13028,7 +13167,7 @@ tumulte."
 href="https://fr.wikipedia.org/wiki/Albert_Camus" target="_blank">Albert
 Camus</a><br>
 <a
-href="https://www.academia.edu/2910643/Albert_Camus_LExil_Et_Le_Royaume_1957"
+href="https://classiques.uqam.ca/classiques/camus_albert/exil_et_le_royaume/exil_et_le_royaume.pdf"
 target="_blank">L’Exil et le Royaume</a><br>
 1957<br>
 <br>
@@ -14705,6 +14844,16 @@ target="_blank">Le Paysage sonore Le monde comme musique Traduction
 qui ont su saisir les paysages sonores de leur époque et de leur pays,
 nous a permis de reconstituer le passé."<br>
 <br>
+"&nbsp;&nbsp;&nbsp; La géographie et le climat donnent sa tonalité
+propre au paysage sonore d’une région. Dans les grands espaces du Nord,
+le bruit de l’hiver est celui de l’eau qui gèle, de la glace et de la
+neige... La glace et la neige donnent une tonalité particulière aux
+régions continentales du Nord, comme la mer donne la sienne à la vie
+maritime. Le site est également déterminant : chacun sait que le son ne
+se propage pas de la même façon dans une cuvette, une vallée encaissée,
+un plateau ou une plaine, un environnement boisé ou la proximité d’une
+chaîne montagneuse."<br>
+<br>
 "&nbsp;&nbsp;&nbsp; La destruction du calme de l'hiver nordique dans le
 vacarme des chasse-neige et des scooters des neiges est l'une des plus
 grandes transformations du paysage sonore du XXIe siècle. Ces engins
@@ -15260,7 +15409,7 @@ Malroux</a><br>
 <br>
 L’E<small>SSAI DE VERRE</small><br>
 <br>
-"Je<br>
+"J<small>E</small><br>
 <br>
 J’entends un léger plic ploc dans mon rêve.<br>
 Le robinet argent de la nuit goutte<br>
@@ -15819,7 +15968,6 @@ arrive à destination.<br>
 &nbsp;&nbsp;&nbsp; Ça freine, ça chuinte, ça crisse, ça siffle, ça
 s’immobilise dans un
 dernier éternuement."
-</div>
-<br>
+</div><br>
 <div style="text-align: right"> <h1 style="font-size: 1.3rem;">... collectées par Gérard Paresys</h1></div>
-page mise à jour 27 11 2026 
+page mise à jour le 2 décembre 2026 
