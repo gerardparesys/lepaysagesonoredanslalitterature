@@ -5,7 +5,7 @@ in_menu: true
 ---
 <img style="width: 100%;" alt="Lescun Béarn 2006" src="images/imm005_4A-768x512.jpg" align="middle">
 <br>
-<h1 style="font-size: 1.3rem;">933 descriptions de paysage sonore trouvées dans la littérature...</h1>
+<h1 style="font-size: 1.3rem;">943 descriptions de paysage sonore trouvées dans la littérature...</h1>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Mythologie_m%C3%A9sopotamienne"
@@ -17,7 +17,7 @@ partir de <a href="https://fr.wikipedia.org/wiki/Andrew_R._George"
 target="_blank">Andrew R. George</a><br>
 2003 .. 1595 av. J.-C.<br>
 <br>
-"À travers toute la forêt, un oiseau commence à chanter :<br>
+"À travers toute la forêt, un oiseau commence à chanter&nbsp;:<br>
 ... se répondent les uns aux autres, le bruit était un vacarme
 incessant,<br>
 Un grillon solitaire entame un chœur bruyant,<br>
@@ -25,7 +25,7 @@ Un grillon solitaire entame un chœur bruyant,<br>
 Une palombe gazouille, une tourterelle lui répond.<br>
 À l'appel de la cigogne, la forêt jubile,<br>
 Au cri du francolin, la forêt jubile pleinement.<br>
-Les mères-singe chantent à haute voix, un jeune singe crie :<br>
+Les mères-singe chantent à haute voix, un jeune singe crie&nbsp;:<br>
 Tel un orchestre de musiciens et de percussionnistes,<br>
 Chaque jour ils font retentir cette symphonie devant Humbaba." </div>
 <br>
@@ -35,7 +35,7 @@ target="_blank">Mythologie mésopotamienne</a><br>
 <a href="https://fr.wikipedia.org/wiki/Mythe_d%27Atrahasis"
 target="_blank">Mythe d'Atrahasis</a> - Traduction de Jean Bottéro et
 Samuel Noah Kramer<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://theses.hal.science/tel-00770955v1/document"
 target="_blank">Bruit et émotion dans la littérature akkadienne</a> de
 Anne-Caroline Rendu Loisel<br>
@@ -45,14 +45,15 @@ Anne-Caroline Rendu Loisel<br>
 peuple devint trop nombreux. Comme un boeuf, le pays mugissait. Par
 leur
 vacarme, le dieu fut troublé. Enlil, ayant entendu leur tapage, déclara
-aux grands dieux : « le tapage de l’humanité est devenu trop pesant
+aux grands dieux&nbsp;: « le tapage de l’humanité est devenu trop
+pesant
 pour moi. Par leur vacarme, je suis privé de sommeil... qu’il y ait une
 peste. » "<br>
 <br>
 "On ne se voyait plus l’un l’autre, on ne se reconnaissait plus dans la
 destruction. Le déluge mugissait comme un taureau, le vent braillait
 comme une mule sauvage. Les ténèbres étaient denses. Il n’y avait plus
-de soleil !"<br>
+de soleil&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -83,7 +84,7 @@ Adad, le tonnerre<br>
 <br>
 "Si Adad tonne comme un dragon...<br>
 Si Adad tonne comme un scorpion...<br>
-Si Adad tonne comme un serpent de chemin ? ...<br>
+Si Adad tonne comme un serpent de chemin&nbsp;? ...<br>
 Si Adad tonne comme un francolin, Adad détruira la récolte.<br>
 Si Adad tonne comme un chien, Adad détruira l’armée.<br>
 Si Adad tonne comme un chiot, la débilité / mollesse...<br>
@@ -122,13 +123,15 @@ target="_blank">Le Roi Khoufouî et les Magiciens - Traduction (1911)
 de Gaston Maspero</a><br>
 1550 .. 1292 av. J.-C.&nbsp; (XVIIIe dynastie)<br>
 <br>
-"La servante alla et elle ouvrit la chambre ; elle entendit des voix,
+"La servante alla et elle ouvrit la chambre&nbsp;; elle entendit des
+voix,
 du chant, de la musique, des danses, du <span
 style="font-style: italic;">zaggarit</span>, tout ce qu’on fait à
 un roi, dans la chambre. Elle revint, elle rapporta tout ce qu’elle
 avait entendu à Roudîtdidît. Celle-ci parcourut la chambre et elle ne
 trouva point la place d’où le bruit venait. Elle appliqua sa tempe
-contre la huche et elle trouva que le bruit était à l’intérieur : elle
+contre la huche et elle trouva que le bruit était à l’intérieur&nbsp;:
+elle
 mit donc la huche dans un coffre en bois, elle apposa un autre sceau,
 elle l’entoura de cuir, elle plaça le tout dans la chambre où étaient
 ses vases et elle ferma celle-ci de son sceau."<br>
@@ -139,7 +142,7 @@ href="https://fr.wikipedia.org/wiki/Litt%C3%A9rature_de_l%27%C3%89gypte_antique"
 target="_blank">Égypte antique</a><br>
 Anonyme - <a href="https://fr.wikipedia.org/wiki/Livre_de_l%27Amdouat"
 target="_blank">Livre de l'Amdouat</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://www.academia.edu/21141619/Autour_de_l_ou%C3%AFe_la_voix_et_les_sons_approche_anthropologique_des_paysages_sonores_de_l_%C3%89gypte_ancienne_dans_S_Emerit_S_Perrot_A_Vincent_%C3%A9d_Le_paysage_sonore_de_l_Antiquit%C3%A9_M%C3%A9thodologie_historiographie_et_perspectives_RAPH_40_Le_Caire_2015_p_115_154"
 target="_blank">Autour de l’ouïe, de la voix et des sons. Approche
 anthropologique des « paysages sonores » de l’Égypte ancienne</a> de
@@ -149,17 +152,18 @@ vers 1470 av. J.-C.<br>
 "<span style="font-style: italic;">Le Livre de l’Amdouat</span>, peint
 sur les parois des tombes royales du Nouvel Empire, retrace le parcours
 nocturne du dieu Rê pendant les douze heures de la nuit. À la huitième
-heure, la barque solaire traverse un paysage qui comprend 10 cavernes ;
-de chacune d’entre elles provient un son :<br>
-&nbsp; 1. intense bourdonnement d’abeilles ;<br>
-&nbsp; 2. frappement de deux cymbales (?) ;<br>
-&nbsp; 3. hommes en train de pleurer ;<br>
-&nbsp; 4. mugissement de taureaux en rut ;<br>
-&nbsp; 5. supplication d’une grande violence ;<br>
-&nbsp; 6. cri d’un chat en rut ;<br>
-&nbsp; 7. murmure des vivants ;<br>
-&nbsp; 8. chute des rives dans le Noun ;<br>
-&nbsp; 9. cri du faucon divin ;<br>
+heure, la barque solaire traverse un paysage qui comprend 10
+cavernes&nbsp;;
+de chacune d’entre elles provient un son&nbsp;:<br>
+&nbsp; 1. intense bourdonnement d’abeilles&nbsp;;<br>
+&nbsp; 2. frappement de deux cymbales (?)&nbsp;;<br>
+&nbsp; 3. hommes en train de pleurer&nbsp;;<br>
+&nbsp; 4. mugissement de taureaux en rut&nbsp;;<br>
+&nbsp; 5. supplication d’une grande violence&nbsp;;<br>
+&nbsp; 6. cri d’un chat en rut&nbsp;;<br>
+&nbsp; 7. murmure des vivants&nbsp;;<br>
+&nbsp; 8. chute des rives dans le Noun&nbsp;;<br>
+&nbsp; 9. cri du faucon divin&nbsp;;<br>
 10. cri de la totalité du nid."<br>
 </div>
 <br>
@@ -185,9 +189,10 @@ Chant IV - Début de la bataille<br>
 "&nbsp;&nbsp;&nbsp; Quand la houle marine en flots pressés déferle au
 souffle du Zéphyr
 sur la grève sonore, les vagues tout d'abord se soulèvent au large,
-puis viennent se briser sur la terre à grand bruit ; on les voit se
+puis viennent se briser sur la terre à grand bruit&nbsp;; on les voit
+se
 gonfler autour des promontoires, dresser haut dans les airs leur crête,
-puis cracher l'écume de la mer : de même, en flots pressés, les
+puis cracher l'écume de la mer&nbsp;: de même, en flots pressés, les
 bataillons argiens marchant vers le combat s'ébranlent sans répit.
 Chaque chef exhortant sa troupe, les soldats avancent en silence. On ne
 croirait jamais que cheminent ensemble un si grand nombre d'hommes,
@@ -199,19 +204,22 @@ qui, très nombreuses,
 dans l'enclos d'un homme riche, quand on trait leur lait blanc,
 poussent, en écoutant l'appel de leurs agneaux, des bêlements sans fin
 : pareille est la clameur qui monte de l'armée immense des Troyens.
-Tous n'ont pas même accent ni semblable parler ; leurs langues sont
-diverses : ce sont des gens venus de pays si nombreux !"<br>
+Tous n'ont pas même accent ni semblable parler&nbsp;; leurs langues
+sont
+diverses&nbsp;: ce sont des gens venus de pays si nombreux&nbsp;!"<br>
 <br>
 Chant XVI - Mort de Sarpédon<br>
 <br>
 "Comme monte, dans les vallons d'une montagne, le bruit des bûcherons,
-que l'on entend de loin : tel monte, de la terre immense, le fracas que
+que l'on entend de loin&nbsp;: tel monte, de la terre immense, le
+fracas que
 font les combattants avec l'airain, le cuir et les peaux travaillées,
 sous le choc des épieux, des piques à deux pointes. Même un homme avisé
 ne reconnaîtrait plus le divin Sarpédon, car, de la tête aux pieds, il
 est couvert de plaies, de sang et de poussière. Et sans relâche autour
 du cadavre ils se pressent, comme, aux jours du printemps, les mouches
-qui bourdonnent, dans une étable, autour des vases pleins de lait :
+qui bourdonnent, dans une étable, autour des vases pleins de
+lait&nbsp;:
 ainsi les combattants autour du corps se pressent."<br>
 <br>
 Chant XXI - La lutte des dieux<br>
@@ -234,7 +242,8 @@ target="_blank">Traduction (1955) de Victor Bérard</a><br>
 Chant IX - LE CYCLOPE<br>
 <br>
 "... C'est ainsi qu'en son oeil, nous tenions et tournions notre pointe
-de feu, et le sang bouillonnait autour du pieu brûlant : paupière et
+de feu, et le sang bouillonnait autour du pieu brûlant&nbsp;: paupière
+et
 sourcils n'étaient plus que vapeurs de la prunelle en flammes, tandis
 qu'en grésillant, les racines flambaient... [Dans l'eau froide du bain
 qui trempe le métal, quand le maître bronzier plonge une grosse hache
@@ -254,9 +263,11 @@ dévore avec fracas l'onde amère. Quand celle-ci vomit les vagues
 qu'elle vient d'engloutir, la mer murmure en bouillonnant comme l'eau
 d'un bassin placé sur un ardent foyer, et l'écume jaillit dans les airs
 jusque sur les sommets élevés des deux écueils. Mais lorsque Charybde
-absorbe l'onde, la mer se creuse avec bruit ; les flots se brisent en
+absorbe l'onde, la mer se creuse avec bruit&nbsp;; les flots se brisent
+en
 mugissant autour du rocher, et dans le fond de l'abîme la terre laisse
-apparaître une arène bleuâtre : mes compagnons sont saisis d'épouvante."<br>
+apparaître une arène bleuâtre&nbsp;: mes compagnons sont saisis
+d'épouvante."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -307,23 +318,25 @@ target="_blank">Ésaïe 13 - Prophétie contre Babylone - Nouvelle
 Edition de Genève (1979)</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; On entend une rumeur sur les montagnes, Comme
-celle d’un peuple nombreux ; On entend un tumulte de royaumes, de
-nations rassemblées : L’Eternel des armées passe en revue l’armée qui
+celle d’un peuple nombreux&nbsp;; On entend un tumulte de royaumes, de
+nations rassemblées&nbsp;: L’Eternel des armées passe en revue l’armée
+qui
 va combattre."<br>
 <br>
 <a href="https://www.bible.com/fr/bible/106/ISA.24.NEG79"
 target="_blank">Ésaïe 24 - Jugement universel - Nouvelle Edition de
 Genève (1979)</a><br>
 <br>
-"&nbsp;&nbsp; Le moût est triste, la vigne est flétrie ; Tous ceux qui
-avaient le cœur joyeux soupirent.<br>
+"&nbsp;&nbsp; Le moût est triste, la vigne est flétrie&nbsp;; Tous ceux
+qui avaient le cœur joyeux soupirent.<br>
 &nbsp;&nbsp;&nbsp; La joie des tambourins a cessé, la gaité bruyante a
 pris fin, La joie de la harpe a cessé.<br>
-&nbsp;&nbsp;&nbsp; On ne boit plus de vin en chantant ; Les liqueurs
-fortes sont amères au buveur.<br>
-&nbsp;&nbsp;&nbsp; La ville déserte est en ruines ; Toutes les maisons
-sont fermées, on n’y entre plus.<br>
-&nbsp;&nbsp;&nbsp; On crie dans les rues, parce que le vin manque ;
+&nbsp;&nbsp;&nbsp; On ne boit plus de vin en chantant&nbsp;; Les
+liqueurs fortes sont amères au buveur.<br>
+&nbsp;&nbsp;&nbsp; La ville déserte est en ruines&nbsp;; Toutes les
+maisons sont fermées, on n’y entre plus.<br>
+&nbsp;&nbsp;&nbsp; On crie dans les rues, parce que le vin
+manque&nbsp;;
 Toute réjouissance a disparu, L'allégresse est bannie du pays."<br>
 </div>
 <br>
@@ -355,7 +368,7 @@ target="_blank">Ezéchiel</a><br>
 target="_blank">Ezéchiel 1 - Traduction du Rabbinat</a><br>
 "Et j'entendais le bruit de leurs ailes, pareil, quand ils
 s'avançaient, au murmure d'eaux puissantes, à la voix du Tout-Puissant
-; un bruit tumultueux comme celui d'un campement : quand ils
+; un bruit tumultueux comme celui d'un campement&nbsp;: quand ils
 s'arrêtaient, leurs ailes pendaient immobiles.<br>
 Puis, il y eut une voix au-dessus du firmament qui dominait leur
 tête..."<br>
@@ -363,9 +376,25 @@ tête..."<br>
 <a href="http://www.sefarim.fr/Proph%E8tes_Ez%E9chiel_3_12.aspx"
 target="_blank">Ezéchiel 3 - Traduction du Rabbinat</a><br>
 "Et l'esprit m'emporta et j'entendis derrière moi le bruit d'un grand
-tumulte : « Bénie soit la gloire de l'Eternel en son lieu ! »<br>
+tumulte&nbsp;: « Bénie soit la gloire de l'Eternel en son lieu&nbsp;! »<br>
 Et le bruit des ailes des Haïot qui se joignaient l'une l'autre et le
 bruit des roues vis-à-vis d'elles et le bruit d'un grand tumulte."
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Parm%C3%A9nide" target="_blank">Parménide</a>&nbsp;
+6e .. 5e siècle av. J.-C.<br>
+cité dans&nbsp;: <a
+href="https://fr.wikisource.org/wiki/La_Physique_de_Parm%C3%A9nide"
+target="_blank">La Physique de Parménide</a> (1884) de <a
+href="https://fr.wikipedia.org/wiki/Paul_Tannery" target="_blank">Paul
+Tannery</a><br>
+<br>
+"Parménide... a dit que le cadavre, par suite du défaut de feu, ne
+perçoit ni la lumière, ni la chaleur, ni le bruit, mais qu’il sent le
+froid, le silence et les contraires&nbsp;; ainsi tout être en général a
+une
+certaine connaissance."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -379,9 +408,10 @@ href="https://livres-mystiques.com/partieTEXTES/Bibliques/Bible_de_Jerusalem.pdf
 target="_blank">Psaume
 93 - Bible de Jerusalem</a><br>
 "Les fleuves déchaînent, ô Yahvé, les fleuves déchaînent leur voix,
-les fleuves déchaînent leur fracas ; <br>
+les fleuves déchaînent leur fracas&nbsp;; <br>
 plus que la voix des eaux
-innombrables, plus superbe que le ressac de la mer ; superbe est Yahvé
+innombrables, plus superbe que le ressac de la mer&nbsp;; superbe est
+Yahvé
 dans les hauteurs."
 </div>
 <br>
@@ -439,34 +469,36 @@ de Eugène Talbot</a><br>
 <br>
 <div style="text-align: center;">"LES GRENOUILLES.<br>
 </div>
-&nbsp;&nbsp;&nbsp; Brekekekex coax coax, brekekekex coax coax ! Filles
+&nbsp;&nbsp;&nbsp; Brekekekex coax coax, brekekekex coax coax&nbsp;!
+Filles
 marécageuses des eaux, unissons les accents de nos hymnes aux sons de
 la flûte, le chant harmonieux coax coax, que nous entonnons dans le
 marais, en l’honneur de Dionysos Nysèïen, fils de Zeus, lorsque la
 foule enivrée, le jour de la fête des Marmites, se porte vers notre
-temple. Brekekekex coax coax !<br>
+temple. Brekekekex coax coax&nbsp;!<br>
 <br>
 <div style="text-align: center;">DIONYSOS.<br>
 </div>
-&nbsp;&nbsp;&nbsp; Moi, je commence à avoir mal aux fesses. Oh ! coax
-coax ! Mais vous n’en avez sans doute nul souci.<br>
+&nbsp;&nbsp;&nbsp; Moi, je commence à avoir mal aux fesses. Oh&nbsp;!
+coax coax&nbsp;! Mais vous n’en avez sans doute nul souci.<br>
 <br>
 <div style="text-align: center;">LES GRENOUILLES.<br>
 </div>
-&nbsp;&nbsp;&nbsp; Brekekekex coax coax !<br>
+&nbsp;&nbsp;&nbsp; Brekekekex coax coax&nbsp;!<br>
 <br>
 <div style="text-align: center;">DIONYSOS.<br>
 </div>
-&nbsp;&nbsp;&nbsp; Foin de vous avec votre coax ! Vous n’avez pas autre
-chose que coax ?<br>
+&nbsp;&nbsp;&nbsp; Foin de vous avec votre coax&nbsp;! Vous n’avez pas
+autre chose que coax&nbsp;?<br>
 <br>
 <div style="text-align: center;">LES GRENOUILLES.<br>
 </div>
-&nbsp;&nbsp;&nbsp; Et c’est tout naturel, faiseur d’embarras ! car je
+&nbsp;&nbsp;&nbsp; Et c’est tout naturel, faiseur d’embarras&nbsp;! car
+je
 suis aimée des Muses à la lyre mélodieuse, de Pan aux pieds de corne,
 qui se plaît aux sons du chalumeau. Je suis chérie du Dieu de la
 kithare, Apollôn, à cause des roseaux que je nourris dans les marais,
-pour être les chevalets de la lyre. Brekekekex coax coax !"<br>
+pour être les chevalets de la lyre. Brekekekex coax coax&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -518,18 +550,20 @@ Barthélemy-Saint-Hilaire</a><br>
 href="https://remacle.org/bloodwolf/philosophes/Aristote/animaux9ab.htm#XXVII"
 target="_blank">Tome 3 Livre IX Chapitre XXVII</a><br>
 <br>
-"&nbsp;&nbsp;&nbsp; Il semble que les abeilles aiment le bruit ; et
+"&nbsp;&nbsp;&nbsp; Il semble que les abeilles aiment le bruit&nbsp;;
+et
 aussi, on les rassemble, dit-on, dans la ruche en frappant bruyamment
 des coquilles ou des vases de terre, les uns contre les autres.
 Toutefois on ne sait pas du tout si elles ont la faculté de l'ouïe, ou
-si elles ne l'ont pas ; et si quand elles se rassemblent ainsi, c'est
+si elles ne l'ont pas&nbsp;; et si quand elles se rassemblent ainsi,
+c'est
 par plaisir ou par peur.<br>
 ... Le matin, elles dorment en silence, jusqu'à ce que l'une d'elles
-réveille les autres en bourdonnant deux ou trois fois ; et
+réveille les autres en bourdonnant deux ou trois fois&nbsp;; et
 sur-le-champ, elles volent toutes à l'ouvrage. En rentrant, elles font
-d'abord grand bruit ; et petit à petit, elles en font de moins en
+d'abord grand bruit&nbsp;; et petit à petit, elles en font de moins en
 moins, jusqu'à ce que l'une d'entre elles bourdonne, comme pour le
-signal du sommeil ; et toutes alors gardent le silence à l'instant
+signal du sommeil&nbsp;; et toutes alors gardent le silence à l'instant
 même. On reconnaît la santé de la ruche au bruit énorme qu'elle fait,
 et au mouvement des entrées et des sorties des abeilles, parce que
 c'est à ce moment qu'elles font leur couvain."<br>
@@ -546,12 +580,15 @@ target="_blank">Idylle VII — Les Thalysies - Traduction (1925) de
 Philippe-Ernest Legrand </a><br>
 <br>
 "Au-dessus de nous, nombre de peupliers et d’ormes frissonnaient et
-inclinaient leurs feuilles vers nos têtes ; tout près, une eau sacrée
+inclinaient leurs feuilles vers nos têtes&nbsp;; tout près, une eau
+sacrée
 tombait en murmurant d’un antre consacré aux Nymphes. Contre les
 branches ombreuses, les cigales brûlées par le soleil se donnaient
-grand-peine à babiller ; la grenouille verte, au loin, faisait entendre
-son cri dans les fourrés de ronces épineuses ; les alouettes
-chantaient, et les chardonnerets ; la tourterelle gémissait ; les
+grand-peine à babiller&nbsp;; la grenouille verte, au loin, faisait
+entendre
+son cri dans les fourrés de ronces épineuses&nbsp;; les alouettes
+chantaient, et les chardonnerets&nbsp;; la tourterelle gémissait&nbsp;;
+les
 abeilles jaune d’or voletaient à l'entour des fontaines."<br>
 </div>
 <br>
@@ -568,7 +605,7 @@ target="_blank">Esther - Bible de Jerusalem</a><br>
 "Or, voici quel fut ce songe. Cris et fracas, le tonnerre gronde, le
 sol tremble, bouleversement sur toute la terre.<br>
 Deux énormes dragons s'avancent, l'un et l'autre prêts au combat. Ils
-poussent un hurlement ;<br>
+poussent un hurlement&nbsp;;<br>
 il n'a pas plus tôt retenti que toutes les nations se préparent à la
 guerre contre le peuple des justes."<br>
 </div>
@@ -585,7 +622,7 @@ target="_blank">Fou de Tch’ang-men - Traduction (1932) de Sung-Nien Hsu</a><br
 L’aquilon siffle.<br>
 Elle monte sur la terrasse d’Orchidée, regarde au loin,<br>
 ses pensées s’envolent.<br>
-Les nuages flottants s’épaississent, assombrissent le ciel ;<br>
+Les nuages flottants s’épaississent, assombrissent le ciel&nbsp;;<br>
 même à midi, il fait noir.<br>
 Le tonnerre gronde,<br>
 on le prendrait pour le bruit du char impérial.<br>
@@ -594,9 +631,9 @@ il soulève les rideaux.<br>
 Les branches de l’arbre kouei s’entrechoquent,<br>
 en semant le puissant arôme de ses fleurs.<br>
 ...<br>
-La grue blanche crie tristement ;<br>
+La grue blanche crie tristement&nbsp;;<br>
 sans compagnon, elle se dresse sur un saule mort.<br>
-Le crépuscule tombe, l’empereur n’est pas venu ;<br>
+Le crépuscule tombe, l’empereur n’est pas venu&nbsp;;<br>
 la belle s’attriste dans un salon vide.<br>
 La lune, suspendue au firmament, l’éclaire,<br>
 elle va passer la nuit dans sa chambre.<br>
@@ -635,8 +672,9 @@ target="_blank">Les Géorgiques - Traduction (1859) de Jean-Pierre
 Charpentier</a><br>
 30 av. J.-C.<br>
 &nbsp;<br>
-"Les vents sont-ils prêts à se lever ? aussitôt la mer s’agite et
-commence à enfler ses vagues : sur le sommet des montagnes un bruit sec
+"Les vents sont-ils prêts à se lever&nbsp;? aussitôt la mer s’agite et
+commence à enfler ses vagues&nbsp;: sur le sommet des montagnes un
+bruit sec
 éclate, les rivages retentissent au loin d’un sourd mugissement, et le
 murmure des forêts ne cesse de s’accroître."<br>
 <br>
@@ -644,12 +682,14 @@ murmure des forêts ne cesse de s’accroître."<br>
 les cris sinistres des oiseaux annoncèrent nos malheurs. Combien de
 fois nous vîmes l’Etna, brisant ses voûtes profondes, inonder les
 campagnes des Cyclopes, et rouler des tourbillons de flammes et des
-rochers liquéfiés ! La Germanie entendit de toutes parts retentir dans
+rochers liquéfiés&nbsp;! La Germanie entendit de toutes parts retentir
+dans
 les airs le bruit des armes. Les Alpes ressentirent des secousses
-jusque-là inconnues ; dans les bois sacrés, au milieu du silence de la
+jusque-là inconnues&nbsp;; dans les bois sacrés, au milieu du silence
+de la
 nuit, on entendit des voix lamentables. Des fantômes d’une effrayante
 pâleur se montrèrent à l’entrée de la nuit, et, pour comble d’horreur,
-les animaux parlèrent !"<br>
+les animaux parlèrent&nbsp;!"<br>
 <br>
 "... accoutume le cheval à la vue des armes et des combats, au bruit de
 la trompette, au roulement des roues qui crient sur le sable, et au
@@ -672,10 +712,13 @@ flamme rugit en fureur dans ses brasiers."<br>
 <br>
 "Un cri s’élève des remparts, et se prolonge au loin à l’entour des
 murailles. Soudain, les arcs meurtriers sont tendus, et les dards
-sifflent dans les airs : la plaine est jonchée de traits : l’airain des
-boucliers et les casques sonores retentissent de mille coups : la mort
+sifflent dans les airs&nbsp;: la plaine est jonchée de traits&nbsp;:
+l’airain des
+boucliers et les casques sonores retentissent de mille coups&nbsp;: la
+mort
 vole dans tous les rangs. Telle, vomie du couchant par les humides
-Chevreaux, une pluie orageuse bat la terre inondée : telles, condensées
+Chevreaux, une pluie orageuse bat la terre inondée&nbsp;: telles,
+condensées
 en grêle épaisse, les nues se précipitent sur les mers, quand, escorté
 des noirs autans, Jupiter en courroux déchaîne la tempête, et tonne
 dans les cieux au sein de la nuit profonde."<br>
@@ -687,10 +730,12 @@ des cygnes au chant rauque font retentir les bords poissonneux du
 fleuve et ses bruyants marais."<br>
 <br>
 "Tout à coup les vents ont apporté jusqu’à lui les cris tumultueux
-d’une aveugle terreur : il écoute ; et son oreille attentive frémit au
-bruit confus, au lugubre murmure de la ville en alarmes. « Dieux !
-qu’entends-je ? Pourquoi ce trouble affreux dans la triste Laurente ?
-Quelles horribles clameurs s’en élèvent de toutes parts ? »"
+d’une aveugle terreur&nbsp;: il écoute&nbsp;; et son oreille attentive
+frémit au
+bruit confus, au lugubre murmure de la ville en alarmes. « Dieux&nbsp;!
+qu’entends-je&nbsp;? Pourquoi ce trouble affreux dans la triste
+Laurente&nbsp;?
+Quelles horribles clameurs s’en élèvent de toutes parts&nbsp;? »"
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -740,10 +785,13 @@ href="https://archive.org/details/lermyanadev03valm">Vol III</a><br>
 3e siècle av. J.-C. .. 3e siècle ap. J.-C.<br>
 <br>
 "Le choc de ses eaux ressemblait à un bruyant éclat de rire&nbsp;; leur
-écume était comme un limpide sourire ; tantôt elles coulaient pareilles
+écume était comme un limpide sourire&nbsp;; tantôt elles coulaient
+pareilles
 à des tresses, tantôt elles brillaient en tourbillonnant.<br>
-Ici elles glissaient paisibles sur un lit profond ; là, elles étaient
-tumultueuses ; elles faisaient entendre tantôt un bruit sourd, tantôt
+Ici elles glissaient paisibles sur un lit profond&nbsp;; là, elles
+étaient
+tumultueuses&nbsp;; elles faisaient entendre tantôt un bruit sourd,
+tantôt
 d'horribles clameurs&nbsp;!"<br>
 <br>
 "Eh quoi&nbsp;! l'on n'entend plus comme autrefois, dans Ayodhyâ, le
@@ -772,16 +820,18 @@ target="_blank">Lettre 56 à Lucilius - Bruits divers d'un bain public
 Traduction (1861) de Joseph Baillard</a><br>
 64 ap. J.-C.<br>
 <br>
-"Voici mille cris divers qui de toute part retentissent autour de moi :
+"Voici mille cris divers qui de toute part retentissent autour de
+moi&nbsp;:
 j'habite juste au-dessus d'un bain. Imagine tout ce que le gosier
-humain peut produire de sons antipathiques à l'oreille : quand des
+humain peut produire de sons antipathiques à l'oreille&nbsp;: quand des
 forts du gymnase s'escriment et battent l'air de leurs bras chargés de
 plomb, qu'ils soient ou qu'ils feignent d'être à bout de forces, je les
-entends geindre ; et chaque fois que leur souffle longtemps retenu
+entends geindre&nbsp;; et chaque fois que leur souffle longtemps retenu
 s'échappe, c'est une respiration sifflante et saccadée, du mode le plus
 aigu. Quand le hasard m'envoie un de ces garçons maladroits qui se
 bornent à frictionner, vaille que vaille, les petites gens, j'entends
-claquer une lourde main sur des épaules ; et selon que le creux ou le
+claquer une lourde main sur des épaules&nbsp;; et selon que le creux ou
+le
 plat a porté, le son est différent. Mais qu'un joueur de paume
 survienne et se mette à compter les points, c'en est fait. Ajoutes-y un
 querelleur, un filou pris sur le fait, un chanteur qui trouve que dans
@@ -819,9 +869,9 @@ l'air au hasard, ou une pierre lancée à la fronde produisent un
 bruissement et des sifflements qui résonnent si fort, comment imaginer
 que de si grandes masses, dans l'élan de leurs révolutions du levant au
 couchant, puissent faire rouler leur char dans le silence, pour
-parcourir la route formidable qui leur est assignée ?<br>
+parcourir la route formidable qui leur est assignée&nbsp;?<br>
 &nbsp;&nbsp;&nbsp; Ces sons qui sans arrêt retentissent dans le ciel,
-nous ne les percevons pas : soit que nous y soyons habitués depuis
+nous ne les percevons pas&nbsp;: soit que nous y soyons habitués depuis
 notre plus tendre enfance, soit que la distance incommensurable qui
 nous en sépare fasse évanouir tout bruit dans l'espace.<br>
 &nbsp;&nbsp;&nbsp; Pythagore, pourtant, au dire de ses biographes... ,
@@ -843,9 +893,11 @@ Dubois et J. Mangeart</a><br>
 humble campagne de l'aride pays de Nomentum. C'est qu'à Rome, Sparsus,
 l'homme pauvre ne peut ni penser ni dormir. Comment vivre, dis-moi,
 avec les maîtres d'école le matin, les boulangers la nuit, et le
-marteau des chaudronniers pendant tout le jour ? Ici, c'est un changeur
+marteau des chaudronniers pendant tout le jour&nbsp;? Ici, c'est un
+changeur
 qui s'amuse à faire sonner sur son sale comptoir des pièces marquées au
-coin de Néron ; là, un batteur de chanvre dont le fléau luisant brise à
+coin de Néron&nbsp;; là, un batteur de chanvre dont le fléau luisant
+brise à
 coups redoublés sur la pierre le lin que nous fournit l'Espagne. A
 chaque instant du jour, vous entendez crier ou les prêtres fanatiques
 de Bellone ou le naufragé babillard qui porte avec lui sa tirelire ou
@@ -883,7 +935,8 @@ froid, et que plus tard, quand ils se dégelaient, on entendait en été
 ce qui avait été dit pendant l’hiver. Pareillement, ajoutait ce
 quelqu’un, les préceptes que l’on a entendus de la bouche de Platon
 quand on était jeune homme, on les comprend à grand-peine longtemps
-après lorsque l’on est devenu vieux ; et cet état subsiste, en général,
+après lorsque l’on est devenu vieux&nbsp;; et cet état subsiste, en
+général,
 à l’égard des études philosophiques jusqu’à ce que le jugement soit
 devenu sain."<br>
 </div>
@@ -906,7 +959,8 @@ target="_blank">Apocalypse 14 - Bible de Jerusalem</a><br>
 <br>
 "Et j'entendis un bruit venant du ciel, comme le mugissement des
 grandes eaux ou le grondement d'un orage violent, et ce bruit me
-faisait songer à des joueurs de harpe touchant de leurs instruments ; <br>
+faisait songer à des joueurs de harpe touchant de leurs
+instruments&nbsp;; <br>
 ils chantent un cantique nouveau devant le trône et devant les quatre
 Vivants et les Vieillards."<br>
 <br>
@@ -915,7 +969,8 @@ target="_blank">Apocalypse 19 - Bible de Jerusalem</a><br>
 <br>
 "Alors j'entendis comme le bruit d'une foule immense, comme le
 mugissement des grandes eaux, comme le grondement de violents tonnerres
-; on clamait : "Alleluia ! Car il a pris possession de son règne, le
+; on clamait&nbsp;: "Alleluia&nbsp;! Car il a pris possession de son
+règne, le
 Seigneur, le Dieu Maître-de-tout."
 </div>
 <br>
@@ -927,7 +982,8 @@ target="_blank">Florides - Traduction (1924) de Paul Vallette</a><br>
 2e siècle<br>
 <br>
 "Et je ne parle pas des nombreux animaux qui, sans l’avoir appris, ont
-chacun, admirables dans leur diversité, le cri qui leur est propre :
+chacun, admirables dans leur diversité, le cri qui leur est
+propre&nbsp;:
 tel le mugissement grave des taureaux, le hurlement aigu des loups, le
 triste barrissement des éléphants, le gai hennissement des chevaux, et
 les clameurs ravies des oiseaux, et les rugissements indignés des
@@ -959,7 +1015,7 @@ href="https://fr.wikipedia.org/wiki/Alexandre_de_Bernay"
 target="_blank">Alexandre de Paris</a><br>
 <a href="https://fr.wikipedia.org/wiki/Roman_d%27Alexandre"
 target="_blank">Roman d’Alexandre</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-1"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
@@ -979,20 +1035,21 @@ href="https://fr.wikipedia.org/wiki/Lu_Ji" target="_blank">Lu Ji (ou
 Lou Ki)</a> (261 .. 303)<br>
 <a
 href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOISE%20-%20BIBLIO%201932%20par%20SUNG%20NIEN%20HSU%20%28527%20pages%20-%204,9%20mo%29.pdf"
-target="_blank">Oh tristesse !&nbsp; - Traduction (1932) de Sung-Nien
-Hsu</a><br>
+target="_blank">Oh tristesse&nbsp;!&nbsp;- Traduction (1932) de
+Sung-Nien Hsu</a><br>
 <br>
 "Le voyageur flâne dans la forêt printanière, les fleurs printanières
 attristent le coeur du voyageur.<br>
-La douce brise emporte les bruits clairs ; quelques rares nuages
+La douce brise emporte les bruits clairs&nbsp;; quelques rares nuages
 mettent une ombre sur le ciel.<br>
-Les orchidées exhalent un arôme suave ; les oiseaux gazouillent
+Les orchidées exhalent un arôme suave&nbsp;; les oiseaux gazouillent
 mélodieusement.<br>
 Les pigeons roucoulent en volant, les loriots chantent en se répondant.<br>
-Les orchis pullulent dans le vallon ; les longues plantes escaladent
+Les orchis pullulent dans le vallon&nbsp;; les longues plantes
+escaladent
 les pics.<br>
 Et les cuscutes et les vrilles y trouvent leurs appuis, leurs soutiens.<br>
-Que la pensée mélancolique du voyageur est profonde !<br>
+Que la pensée mélancolique du voyageur est profonde&nbsp;!<br>
 Les plantes verdoyantes et le concert des oiseaux l’affligent."<br>
 </div>
 <br>
@@ -1006,11 +1063,13 @@ Corpet</a><br>
 XI. L'Écho à un peintre<br>
 <br>
 "Pourquoi, peintre insensé, essayer de fixer mes traits, et tenter
-l'image d'une déesse inconnue aux yeux ? Je suis fille de l'air et de
+l'image d'une déesse inconnue aux yeux&nbsp;? Je suis fille de l'air et
+de
 la voix, et mère d'un langage vain, car j'ai la parole sans
 l'intelligence. Ranimant les derniers bruits d'une phrase mourante, mon
 mot suit l'autre mot qu'il répète en jouant. J'habite en vos oreilles
-où pénètre l'écho ; et, si tu veux peindre ma ressemblance, peins un
+où pénètre l'écho&nbsp;; et, si tu veux peindre ma ressemblance, peins
+un
 son."<br>
 </div>
 <br>
@@ -1027,26 +1086,31 @@ Livre deuxième. — Au moine Stéléchius.<br>
 "&nbsp;&nbsp;&nbsp; C’est qu’en effet il y a ici-bas tant de choses qui
 obscurcissent la vue, tant d’objets qui assourdissent les oreilles et
 qui embarrassent la langue, qu’il faut nécessairement nous soustraire à
-ce tumulte, nous dérober à cette fumée ; puis ensuite, nous réfugier
+ce tumulte, nous dérober à cette fumée&nbsp;; puis ensuite, nous
+réfugier
 dans ce lieu solitaire où règne un calme profond, et une sérénité
-parfaite ; où l’on n’entend aucun bruit ; où les yeux demeurent fixés
-sur le grand Dieu, seul objet de leurs regards ; où les oreilles, que
+parfaite&nbsp;; où l’on n’entend aucun bruit&nbsp;; où les yeux
+demeurent fixés
+sur le grand Dieu, seul objet de leurs regards&nbsp;; où les oreilles,
+que
 rien ne trouble, ne sont attentives qu’à une seule chose, écouter les
 divins oracles, s’enivrer de la ravissante harmonie des célestes
 concerts, harmonie spirituelle qui exerce un tel empire sur l’âme que,
 quiconque en a une fois goûté les charmes, trouve désormais insipide et
-le manger, et le boire, et le dormir ; tant sont invincibles les
-attraits de cette divine mélodie ! Ni le fracas des affaires
+le manger, et le boire, et le dormir&nbsp;; tant sont invincibles les
+attraits de cette divine mélodie&nbsp;! Ni le fracas des affaires
 séculières, ni la multitude innombrable des choses corporelles ne
 saurait faire cesser cette sorte de ravissement. Le bruit des tempêtes
 qui règnent dans ce bas-monde, ne monte pas jusqu’à la hauteur où cette
 âme réside. De même que ceux qui se sont retirés sur les sommets des
 montagnes, ne voient et n’entendent plus rien de ce qui se passe ni de
 ce qui se dit dans la cité, excepté peut-être un bruit confus, et aussi
-peu agréable que des bourdonnements d’insectes : de même, ceux qui se
+peu agréable que des bourdonnements d’insectes&nbsp;: de même, ceux qui
+se
 sont dégagés des choses de cette vie, et qui, prenant un essor sublime,
 ont pu parvenir au sommet de la vraie philosophie, sont entièrement
-étrangers à tout, ce qui se passe parmi nous ; nul objet terrestre ne
+étrangers à tout, ce qui se passe parmi nous&nbsp;; nul objet terrestre
+ne
 les touche plus."<br>
 </div>
 <br>
@@ -1067,10 +1131,12 @@ attentivement que de coutume. Je trouvais tout à fait étrange que la
 même eau heurtant les mêmes cailloux, rendît un son tantôt plus doux et
 tantôt plus éclatant. Je commençai à m'en demander la cause, et rien,
 je l'avoue , ne se présentait. Mais Licentius frappant de son lit la
-boiserie voisine, effraya des souris qui l'importunaient ; je sus ainsi
+boiserie voisine, effraya des souris qui l'importunaient&nbsp;; je sus
+ainsi
 qu'il était éveillé. Licentius, lui dis-je, as-tu remarqué, car je vois
 que ta muse t'a allumé un flambeau pour travailler, le son inégal de
-cette eau ? Oui, dit-il, cela n'est point nouveau pour moi. Une nuit,
+cette eau&nbsp;? Oui, dit-il, cela n'est point nouveau pour moi. Une
+nuit,
 en m'éveillant, le désir du beau temps me faisait prêter l'oreille,
 j'écoutais si la pluie tombait, et cette eau murmurait comme à
 présent..."<br>
@@ -1098,9 +1164,11 @@ Jean-Baptiste Raulx</a><br>
 C’est alors qu’elles ont élevé leurs voix et leurs cris contre les
 chrétiens quand montaient leurs flots en courroux. Oui, ces montagnes
 furent ébranlées, et il se fit un grand bruit sur la terre et sur les
-flots. Mais contre qui toutes ces clameurs ? Contre cette ville bâtie
+flots. Mais contre qui toutes ces clameurs&nbsp;? Contre cette ville
+bâtie
 sur la pierre. Les eaux mugissent, les montagnes se troublent à la
-prédication de l’Évangile. Que deviens-tu, cité de Dieu ? Écoutez ce
+prédication de l’Évangile. Que deviens-tu, cité de Dieu&nbsp;? Écoutez
+ce
 qui suit.<br>
 « Les bonds du fleuve portent la joie dans la cité de Dieu ». Lorsque
 les montagnes sont ébranlées, et que la mer s’élève en courroux, Dieu
@@ -1121,13 +1189,15 @@ href="https://remacle.org/bloodwolf/historiens/sidoine/lettres2.htm"
 target="_blank">Traduction (1836) de Jean-François Grégoire et
 François-Zénon Collombet</a><br>
 <br>
-"Qu'il est doux ici d'entendre, vers le midi, le bruit des cigales ;
-sur le soir, le coassement des grenouilles ; dans le plus profond
+"Qu'il est doux ici d'entendre, vers le midi, le bruit des
+cigales&nbsp;;
+sur le soir, le coassement des grenouilles&nbsp;; dans le plus profond
 silence de la nuit, le chant des cygnes, des oies et des coqs, puis les
 cris des corbeaux, saluant trois fois le flambeau pompeux de la
 naissante aurore, et, au point du jour, la voix de Philomèle cachée
 sous le feuillage, les gazouillements de Progné sur les branches
-touffues ! A ce concert viennent se mêler encore les sons rustiques de
+touffues&nbsp;! A ce concert viennent se mêler encore les sons
+rustiques de
 la flûte à sept trous, avec laquelle les vigilants Tityres de nos
 montagnes se disputent le prix du chant durant la nuit, au milieu des
 troupeaux qui font retentir leurs sonnettes en beuglant dans la prairie
@@ -1143,7 +1213,7 @@ au début de la nuit le cri des cygnes et des oies, dans la nuit encore
 profonde les accords des coqs, le croassement trois fois répété des
 corbeaux prophétiques saluant, à son lever, la torche pourpre de
 l'Aurore, au point du jour enfin les roulades de Philomèle dans les
-buissons et le gazouillis de Procné sur les charpentes ! Encore
+buissons et le gazouillis de Procné sur les charpentes&nbsp;! Encore
 pourras-tu ajouter à ce concert la muse pastorale de la flûte à sept
 trous que tourmentent souvent, dans les contours nocturnes, les Tityres
 de nos montagnes oublieux du sommeil, au milieu de leurs troupeaux
@@ -1165,7 +1235,7 @@ Shui Jing Zhu (<a
 href="https://en.wikipedia.org/wiki/Commentary_on_the_Water_Classic"
 target="_blank">anglais</a>)<br>
 Commentaire du Livre des rivières<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://theses.hal.science/tel-03480904v1/file/2015EPHE4082.pdf"
 target="_blank">Représenter l’espace dans les textes du haut Moyen Âge
 chinois</a> d'Alexis Lycas<br>
@@ -1175,7 +1245,8 @@ dans un froid silence et les torrents restent cois. Souvent les gibbons
 hurlent depuis les hauteurs leur plainte tragique. C’est un cri
 particulièrement déchirant dont l’écho longtemps résonne dans la
 vallée, et qui ne s’estompe qu’au loin. Voilà pourquoi les pêcheurs
-chantaient : « haute est la gorge Wu des Trois gorges du Badong, les
+chantaient&nbsp;: « haute est la gorge Wu des Trois gorges du Badong,
+les
 trois cris mélodieux du gibbon font pleurer à s’en tremper les
 vêtements. »"<br>
 </div>
@@ -1208,7 +1279,7 @@ le Grand</a><br>
 <a href="https://sourceschretiennes.org/collection/SC-260"
 target="_blank">Dialogues - Traduction (1979) de Paul Antin</a>
 <br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://shs.cairn.info/revue-annales-2017-3-page-659"
 target="_blank">Le silencement du monde Paysages sonores au haut Moyen
 Âge et nouvelle culture aurale</a> de Nira Pancer<br>
@@ -1216,13 +1287,16 @@ target="_blank">Le silencement du monde Paysages sonores au haut Moyen
 <br>
 "Ainsi, au cours d'une nuit paisible où l’évêque Datius repose
 tranquillement, le diable fait entendre des cris prolongés et de
-bruyantes clameurs : le rugissement du lion, le bêlement de la brebis,
+bruyantes clameurs&nbsp;: le rugissement du lion, le bêlement de la
+brebis,
 le braiment de l’âne, le sifflement du serpent, le grognement du
 pourceau ou le cri perçant de la souris. L’évêque, réveillé par le
-bruit, au lieu de trembler de peur, crie plein de colère : « Voilà que
-ton orgueil t'a rendu semblable aux souris et aux pourceaux ! Toi qui
+bruit, au lieu de trembler de peur, crie plein de colère&nbsp;: « Voilà
+que
+ton orgueil t'a rendu semblable aux souris et aux pourceaux&nbsp;! Toi
+qui
 as refusé si indignement d'imiter Dieu, te voilà digne d'imiter les
-bêtes ! »"
+bêtes&nbsp;! »"
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -1232,7 +1306,7 @@ target="_blank">Isidore de Séville</a><br>
 href="https://www.librest.com/livres/traite-de-la-nature-isidore-de-seville_0-148866_9782851211958.html"
 target="_blank">Traité de la nature - Traduction (1982) de Jacques
 Fontaine</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://shs.cairn.info/revue-annales-2017-3-page-659"
 target="_blank">Le silencement du monde Paysages sonores au haut Moyen
 Âge et nouvelle culture aurale</a> de Nira Pancer<br>
@@ -1259,7 +1333,8 @@ Traduction (1959) de Muhammad Hamidullah</a><br>
 fort.<br>
 6 Et quant aux Aad, ils furent détruits par un vent mugissant et furieux<br>
 7 qu'[Allah] déchaîna contre eux pendant sept nuits et huit jours
-consécutifs ; tu voyais alors les gens renversés par terre comme des
+consécutifs&nbsp;; tu voyais alors les gens renversés par terre comme
+des
 souches de palmiers évidées.<br>
 ..."
 </div>
@@ -1272,11 +1347,11 @@ target="_blank">孟浩然</a><br>
 <a
 href="https://www.albin-michel.fr/entre-source-et-nuage-voix-de-poetes-dans-la-chine-dhier-et-daujourdhui-9782226131607"
 target="_blank">Aube de Printemps - Traduction (1990) de François
-Cheng dans : Entre source et nuage</a><br>
+Cheng dans&nbsp;: Entre source et nuage</a><br>
 <br>
 "Le sommeil printanier ignore l’aube<br>
 On se réveille aux appels des oiseaux.<br>
-Nuit passée, bruissement de vent, de pluie :<br>
+Nuit passée, bruissement de vent, de pluie&nbsp;:<br>
 Que de pétales, déjà, ont du tomber..."
 </div>
 <br>
@@ -1287,7 +1362,7 @@ Qi</a> (690 .. 751)<br>
 target="_blank">李颀</a><br>
 “Écoutant Dong jouer de la flûte jia des Hu...” - Traduction (1997) de
 Maurice Coyaud<br>
-cité dans : <a target="_blank"
+cité dans&nbsp;: <a target="_blank"
 href="https://shs.hal.science/halshs-01251599/document">De vent et
 d’eau. Quelques paysages à écouter dans la littérature chinoise</a> de
 Hervé Brunon<br>
@@ -1315,18 +1390,19 @@ en rêve - Traduction (1957) de Tchang Fou-jouei</a><br>
 singes.<br>
 Les pieds dans les sabots de Sie,<br>
 &nbsp;&nbsp;&nbsp; Je gravis l'échelle des nuages d'azur.<br>
-A mi-chemin de la falaise, je vois le soleil surgir de la mer ;<br>
+A mi-chemin de la falaise, je vois le soleil surgir de la mer&nbsp;;<br>
 &nbsp;&nbsp;&nbsp; Dans l’éther retentit le chant du Coq céleste.<br>
-Mille escarpements, dix mille détours : indécise est ma route...<br>
+Mille escarpements, dix mille détours&nbsp;: indécise est ma route...<br>
 &nbsp;&nbsp;&nbsp; Égaré par les fleurs, je m'appuie aux rochers, quand
 soudain la nuit tombe.<br>
-Un ours grogne, des dragons grondent ; les cascades tonnent sur les
-rocs.<br>
-&nbsp;&nbsp;&nbsp; Je tremble dans les bois profonds ; je m'alarme des
-pics accumulés.<br>
-Sombres, sombres sont les nuages : il va pleuvoir ;<br>
+Un ours grogne, des dragons grondent&nbsp;; les cascades tonnent sur
+les rocs.<br>
+&nbsp;&nbsp;&nbsp; Je tremble dans les bois profonds&nbsp;; je m'alarme
+des pics accumulés.<br>
+Sombres, sombres sont les nuages&nbsp;: il va pleuvoir&nbsp;;<br>
 &nbsp;&nbsp;&nbsp; Et la pluie tombe en trombe, le brouillard se répand.<br>
-Dans les éclairs et le tonnerre, les collines et les pics s'écroulent ;<br>
+Dans les éclairs et le tonnerre, les collines et les pics
+s'écroulent&nbsp;;<br>
 &nbsp;&nbsp;&nbsp; Le battant de roc qui clôt l’antre des cieux avec
 fracas se fend en deux."<br>
 <br>
@@ -1352,13 +1428,13 @@ href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOIS
 target="_blank">En écoutant la musique d’un prêtre bouddhiste -
 Traduction (1932) de Sung-Nien Hsu</a><br>
 <br>
-"Le prêtre bouddhiste de Chou possède une mandoline ;<br>
+"Le prêtre bouddhiste de Chou possède une mandoline&nbsp;;<br>
 Vers l’ouest, il descend de la Montagne des Sourcils<br>
 Et joue en mon honneur.<br>
 Les sons vibrants ressemblent au bruissement d’une forêt de pins agités.<br>
 Comme s’il était lavé dans l’eau de la rivière,<br>
 Mon coeur est purifié.<br>
-L’harmonieuse mélodie s’unit au tintement de la cloche lointaine ;<br>
+L’harmonieuse mélodie s’unit au tintement de la cloche lointaine&nbsp;;<br>
 Insensiblement, le crépuscule tombe,<br>
 Et les montagnes s’estompent dans le brouillard léger."<br>
 </div>
@@ -1391,14 +1467,14 @@ target="_blank">Devant les ruines d'un vieux palais - Traduction
 (1862) de Léon d'Hervey de Saint-Denys</a><br>
 <br>
 "Le ruisseau s'éloigne en bouillonnant, le vent mugit avec violence à
-travers les pins ;<br>
+travers les pins&nbsp;;<br>
 Les rats gris s'enfuient à mon approche et vont se cacher sous les
 vieilles tuiles.<br>
-Aujourd'hui sait-on quel prince éleva jadis ce palais ?<br>
-Sait-on qui nous légua ces ruines, au pied d'une montagne abrupte ?<br>
+Aujourd'hui sait-on quel prince éleva jadis ce palais&nbsp;?<br>
+Sait-on qui nous légua ces ruines, au pied d'une montagne abrupte&nbsp;?<br>
 <br>
 Sous forme de flammes bleuâtres, on y voit des esprits dans les
-profondeurs sombres ;<br>
+profondeurs sombres&nbsp;;<br>
 Et, sur la route défoncée, on entend des bruits qui ressemblent à des
 gémissements.<br>
 Ces dix mille voix de la nature ont un ensemble plein d'harmonie,<br>
@@ -1412,11 +1488,11 @@ poète passe la nuit au couvent de Tien-tcho - Traduction (1862) de Léon
 Hervey-Saint-Denys</a><br>
 8e siècle<br>
 <br>
-"La nuit vient ; les singes et les oiseaux se taisent,<br>
+"La nuit vient&nbsp;; les singes et les oiseaux se taisent,<br>
 Le son des cloches et le chant des bonzes pénètrent au-delà des nuages
 froids.<br>
 Je contemple les pics bleus, et la lune qui se mire dans les eaux du
-lac ;<br>
+lac&nbsp;;<br>
 J'écoute le bruit des sources, et le vent qui tourmente les feuilles
 sur les bords du torrent.<br>
 Mon âme s'est élancée en dehors des choses visibles,<br>
@@ -1428,9 +1504,10 @@ japonais<br>
 <a href="https://fr.wikipedia.org/wiki/Man%27y%C5%8Dsh%C5%AB"
 target="_blank">Man'yōshū</a><br>
 Chōka 3223 - Traduction de Claude Péronny<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="http://www.dominiquechipot.fr/haikus/historique/Manyoshu.html"
-target="_blank">Le haïku : le temps d'un instant </a>de Dominique
+target="_blank">Le haïku&nbsp;: le temps d'un instant </a>de
+Dominique
 Chipot<br>
 8e siècle<br>
 <br>
@@ -1458,7 +1535,7 @@ Pour les rompre,<br>
 Et, les portant, suis allée<br>
 Vers mon amant pour l'en parer."<br>
 <br>
-&nbsp;&nbsp;&nbsp; zelkovas : sorte d'orme<br>
+&nbsp;&nbsp;&nbsp; zelkovas&nbsp;: sorte d'orme<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;">
@@ -1466,7 +1543,7 @@ Anonyme japonais<br>
 <a href="https://fr.wikipedia.org/wiki/Man%27y%C5%8Dsh%C5%AB"
 target="_blank">Man'yōshū</a><br>
 Poème VI-1062 - Traduction de Jacqueline Pigeot<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://www.editions-hermann.fr/livre/la-mer-dans-la-litterature-japonaise-ancienne-viiie-xvie-siecles-jacqueline-pigeot"
 target="_blank">La mer dans la littérature japonaise ancienne (VIIIe –
 XVIe siècles)</a><br>
@@ -1476,16 +1553,16 @@ XVIe siècles)</a><br>
 résider<br>
 voisine la mer – la mer où l’on chasse la baleine –<br>
 Il est proche du rivage – le rivage où l’on ramasse de jolis galets.<br>
-Au matin souffle le vent : rumeur des vagues.<br>
-Accalmie du soir : on entend le bruit des rames.<br>
+Au matin souffle le vent&nbsp;: rumeur des vagues.<br>
+Accalmie du soir&nbsp;: on entend le bruit des rames.<br>
 Au réveil, à l’aurore, quand on prête l’oreille<br>
 sur la grève, avec la marée basse qui découvre les récifs,<br>
-les pluviers appellent leurs compagnons ;<br>
+les pluviers appellent leurs compagnons&nbsp;;<br>
 dans les roselières, tapage que fait le craquètement des grues.<br>
-Les gens qui regardent vont le racontant ;<br>
+Les gens qui regardent vont le racontant&nbsp;;<br>
 ceux qui les écoutent le voudraient voir.<br>
 Ce palais d’Adjifu où l’on porte redevance<br>
-on ne se lasse pas de le contempler !"<br>
+on ne se lasse pas de le contempler&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -1494,8 +1571,9 @@ href="https://fr.wikipedia.org/wiki/Jiaoran" target="_blank">Jiaoran</a>
 <a href="https://zh.wikipedia.org/wiki/%E7%9A%8E%E7%84%B6"
 target="_blank">皎然</a><br>
 Le son de la cloche - Traduction de Jean-Pierre Diény<br>
-cité dans : <a href="https://shs.hal.science/halshs-01251599/document"
-target="_blank">De vent et d’eau. Quelques paysages à écouter dans la
+cité dans&nbsp;: <a
+href="https://shs.hal.science/halshs-01251599/document" target="_blank">De
+vent et d’eau. Quelques paysages à écouter dans la
 littérature chinoise</a> de Hervé Brunon<br>
 <br>
 “Il est un temple ancien<br>
@@ -1525,27 +1603,29 @@ délaissées.) - Traduction (1932) de Sung-Nien Hsu</a><br>
 pluie, dans les ténèbres, bruissait et tambourinait contre la fenêtre.<br>
 Quand, au printemps, le soleil se lève tard, assise, solitaire,
 j’attendais impatiemment l’arrivée du soir.<br>
-Je m’ennuyais d’entendre les chants répétés des loriots du palais ;<br>
+Je m’ennuyais d’entendre les chants répétés des loriots du palais&nbsp;;<br>
 et, vieille, je prends garde à ne pas jalouser les couples
-d’hirondelles ;<br>
+d’hirondelles&nbsp;;<br>
 mais le départ des loriots et des hirondelles amène souvent un silence
-effroyable !"
+effroyable&nbsp;!"
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Ouyang_Xiu" target="_blank">Ouyang
 Xiu</a>&nbsp; (1007 .. 1072)<br>
 Oiseaux chanteurs<br>
-cité dans : <a href="https://shs.hal.science/halshs-01251599/document"
-target="_blank">De vent et d’eau. Quelques paysages à écouter dans la
+cité dans&nbsp;: <a
+href="https://shs.hal.science/halshs-01251599/document" target="_blank">De
+vent et d’eau. Quelques paysages à écouter dans la
 littérature chinoise</a> de Hervé Brunon<br>
 <br>
 “Sur les fleurs lointaines et les feuilles obscures rayonne le soleil
-du matin ;<br>
+du matin&nbsp;;<br>
 Dans sa tiédeur, toutes espèces d’oiseaux pépient et chantent.<br>
-Leur langue, comment la comprendrais-je ?<br>
+Leur langue, comment la comprendrais-je&nbsp;?<br>
 Mais j’aime leur ramage aux mélodies plaisantes.<br>
-À la fenêtre sud, sous le feu des étoiles, quel merveilleux printemps !<br>
+À la fenêtre sud, sous le feu des étoiles, quel merveilleux
+printemps&nbsp;!<br>
 Un merle avant l’aube exhorte le jour à la lumière.<br>
 Le loriot aux couleurs si charmantes<br>
 Babille de la pointe de sa langue, pareil à un poupon.<br>
@@ -1553,7 +1633,7 @@ Dans les bambouseraies de noirs bruants gazouillent,<br>
 En des lieux profonds, invisibles, on n’entend que leur voix.<br>
 Sur les rizières en terrasse, lointaines, vastes et en eau,<br>
 Des huppes chantent et invitent aux labours du printemps.<br>
-Pourquoi dit-on les tourterelles gauches et inutiles ?<br>
+Pourquoi dit-on les tourterelles gauches et inutiles&nbsp;?<br>
 Le mâle et la femelle savent l’un le ciel noir et l’autre le temps
 clair.<br>
 Comme pluie qui crépite, le chant des bambusicoles<br>
@@ -1575,7 +1655,8 @@ Tsen Tsonming<br>
 <br>
 "<a href="https://fr.wikipedia.org/wiki/Wang_Wei" target="_blank">Wang
 Wei</a> qui était connu également sous le nom de Wang Mo-khi doit sa
-notoriété à ses talents littéraires autant qu'à son génie de peintre ;
+notoriété à ses talents littéraires autant qu'à son génie de
+peintre&nbsp;;
 on disait de lui que « ses poèmes étaient des tableaux et ses tableaux
 des poésies ». Voici ce qu'en dit le poète Sou Tong-pho&nbsp;:<br>
 <div style="margin-left: 40px;">« Écoutez les odes de Mo-khi, et vous
@@ -1624,9 +1705,9 @@ Dans son lit tout rempli de fleurs et de verdure,<br>
 Tout cela qui respire et qui peint le bonheur,<br>
 Tout me rend à moi-même et me refait le cœur.<br>
 Qui pourrait vivre en soi, patient et tranquille<br>
-Au milieu du tumulte enivrant de la ville ?<br>
+Au milieu du tumulte enivrant de la ville&nbsp;?<br>
 Entraîné hors de soi, qui ne remplirait pas<br>
-Le vain écho du bruit de ses propres ébats ?"
+Le vain écho du bruit de ses propres ébats&nbsp;?"
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -1636,7 +1717,7 @@ target="_blank">Baudri de Bourgueil</a> (1045 .. 1130)<br>
 href="https://www.lesbelleslettres.com/livre/9782251336404/carmina-tome-ii"
 target="_blank">Poèmes - Traduction (2002) de Jean-Yves Tilliette et
 Jacques Fontaine</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-1"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
@@ -1656,14 +1737,15 @@ target="_blank">Beatus de Liébana ou San Beato</a> (8e siècle)<br>
 de Silos</a> - Commentaire sur l’Apocalypse<br>
 1109<br>
 <br>
-"Factum est silentium in celo." : "Il se fit un silence dans le ciel."<br>
+"Factum est silentium in celo."&nbsp;: "Il se fit un silence dans le
+ciel."<br>
 <br>
 <a href="images/beatosilos2.jpg"><img
-style="border: 2px solid ; width: 100%; max-width: 726px;"
+style="width: 100%; max-width: 726px;"
 alt="Apocalypse 8,1 - Le silence" src="images/ApocalypseSilence.jpg"></a>
 <br>
-"Sed partem silentii uidit.quia eadem" : "Mais il percevait une partie
-de ce silence, car..."<br>
+"Sed partem silentii uidit.quia eadem"&nbsp;: "Mais il percevait une
+partie de ce silence, car..."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -1677,10 +1759,11 @@ XXI<br>
 "I. J'aime quand la feuille paraît orgueilleuse sur la haute petite
 branche (?) et que le rossignolet s'épuise sous la ramille, car il lui
 plaît, au clair de lune, de faire vibrer son chant qui pétille.<br>
-II. Chaque oiseau qui a la voix saine se dispose à chanter ; la
+II. Chaque oiseau qui a la voix saine se dispose à chanter&nbsp;; la
 grenouille fait aussi ses efforts le long de la petite fontaine, et le
 hibou avec sa femelle, s'il ne peut autre chose, grogne.<br>
-III. Ces simples créatures s'accouplent pour l'amour ; leur joie suit
+III. Ces simples créatures s'accouplent pour l'amour&nbsp;; leur joie
+suit
 le droit chemin et la nôtre est chancelante, car nous trompons à qui
 mieux mieux; aussi chacun de nous bousille (ne fait rien qui vaille)."<br>
 <br>
@@ -1693,12 +1776,15 @@ mais j'ai entendu une clameur étrange c'est Joie qui se plaint, sans
 forfanterie, de la contrainte que lui impose Mauvaiseté."<br>
 <br>
 XXXVIII<br>
-"I. Le pic et la femelle du rossignol, au lieu de chanter, se taisent ;
+"I. Le pic et la femelle du rossignol, au lieu de chanter, se
+taisent&nbsp;;
 de même font le geai et la femelle du loriot, dont l'hiver fait ce
-qu'il veut ; et il est endigué (réfréné), l'orgueil des goujats
+qu'il veut&nbsp;; et il est endigué (réfréné), l'orgueil des
+goujats
 pleins de grognements, tandis qu'en été il montre les dents.<br>
 II. Crapaud et serpent qui se pelotonnent ne me font épouvante ni mal,
-non plus que la mouche et le taon qui volent ; les scarabées et les
+non plus que la mouche et le taon qui volent&nbsp;; les scarabées et
+les
 frelons, ces ailés maudits, je ne les entends bruire ni ne sens leur
 mauvaise odeur, car le franc hiver nous en délivre."
 </div>
@@ -1706,7 +1792,7 @@ mauvaise odeur, car le franc hiver nous en délivre."
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Bernard_de_Ventadour"
 target="_blank">Bernard de Ventadour</a> (1120 .. 1195)<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-1"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
@@ -1723,7 +1809,8 @@ target="_blank">Hildegarde de Bingen</a><br>
 Livre premier - Vision troisième<br>
 <br>
 " Et cette humidité s’étant amoncelée, une pluie soudaine tomba avec
-beaucoup de bruit ; et lorsqu’elle se fut épanchée doucement, une pluie
+beaucoup de bruit&nbsp;; et lorsqu’elle se fut épanchée doucement, une
+pluie
 fine tomba avec un léger bruissement. Alors un souffle (de vent) avec
 ses tourbillons sortit pour se répandre sur toute la sphère."<br>
 </div>
@@ -1731,7 +1818,7 @@ ses tourbillons sortit pour se répandre sur toute la sphère."<br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;">Anonyme<br>
 <a href="https://fr.wikipedia.org/wiki/Prise_d%27Orange" target="_blank">La
 Prise d’Orange</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-1"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
@@ -1747,21 +1834,21 @@ les Sarrasins se divertir et s’égayer."
 <div style="border-style: solid; border-width: 1px; padding: 10px;">Anonyme<br>
 <a href="https://fr.wikipedia.org/wiki/Renaud_de_Montauban"
 target="_blank">Renaud de Montauban</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-1"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
 12e siècle<br>
 <br>
 "Les chevaux parcourent la plaine fort rapidement,<br>
-dans un tel fracas que l’on n’y entendrait pas Dieu tonner ;<br>
+dans un tel fracas que l’on n’y entendrait pas Dieu tonner&nbsp;;<br>
 le monde en résonne et la vallée retentit."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;">Anonyme<br>
 <a href="https://fr.wikipedia.org/wiki/Charroi_de_N%C3%AEmes"
 target="_blank">Charroi de Nîmes</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-2"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
@@ -1777,7 +1864,7 @@ href="https://fr.wikipedia.org/wiki/Renaut" target="_blank">Renaut</a><br>
 <a
 href="https://www.honorechampion.com/fr/editions-honore-champion/7199-book-08531961-9782745319616.html"
 target="_blank">Galeran de Bretagne - Traduction de Jean Dufournet</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-2"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
@@ -1809,7 +1896,8 @@ frémit."<br>
 "Le craquement des lances et le froissement des clavains produisent un
 bruit semblable à la tempête, ou à des marteaux frappant sur l’enclume."<br>
 <br>
-"Et on entendait crier : Toulouse ! Montfort ! Craon ! et trompes et
+"Et on entendait crier&nbsp;: Toulouse&nbsp;! Montfort&nbsp;!
+Craon&nbsp;! et trompes et
 grêles font retentir le ciel, lances, dards, piques, masses, brandons,
 guizarmes, pierres, haches, javelots, flèches, carreaux, massues
 pleuvent de toutes parts, de sorte que les hauberts, les heaumes, les
@@ -1823,9 +1911,10 @@ ville rentrèrent à la dérobée, ..."
 href="https://fr.wikipedia.org/wiki/Carmina_Burana" target="_blank">Carmina
 Burana</a><br>
 Poème 132<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://shs.cairn.info/revue-societes-et-representations-2020-1-page-27"
-target="_blank">Crieurs, cloches, chants et voix d’outre-tombe : les
+target="_blank">Crieurs, cloches, chants et voix d’outre-tombe&nbsp;:
+les
 sons au Moyen Âge</a> de Jean-Claude Schmitt<br>
 1225 .. 1250<br>
 <br>
@@ -1845,7 +1934,7 @@ les armes retentissent<br>
 la cloche tinte<br>
 l’amphore qui s’écoule fait glouglou"<br>
 <br>
-Traduction de Wolff - cité dans : <a
+Traduction de Wolff - cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-3-1"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a>&nbsp; de Jean-Marie Fritz<br>
@@ -1863,7 +1952,8 @@ La Grande Riote (La Riote du monde)<br>
 13e siècle<br>
 <br>
 <a href="https://books.openedition.org/pur/47132" target="_blank">Traduction
-de Jean-Marie Fritz dans : Paysages sonores et littérature médiévale...</a><br>
+de Jean-Marie Fritz dans&nbsp;: Paysages sonores et littérature
+médiévale...</a><br>
 <br>
 "1 Concile de pape<br>
 &nbsp;2 Parlement de roi<br>
@@ -1893,7 +1983,7 @@ de Jean-Marie Fritz dans : Paysages sonores et littérature médiévale...</a><b
 ..."<br>
 <br>
 <a href="https://www.champ-vallon.com/leonard-dauphant-geographies/"
-target="_blank">Traduction de Léonard Dauphant dans : Géographies</a><br>
+target="_blank">Traduction de Léonard Dauphant dans&nbsp;: Géographies</a><br>
 <br>
 "1 Concile de pape<br>
 &nbsp;2 Parlement de roi<br>
@@ -1919,7 +2009,7 @@ target="_blank">Traduction de Léonard Dauphant dans : Géographies</a><br>
 66 Les sonneurs d’Angers<br>
 ..."<br>
 <br>
-&nbsp; Riote : Bagarre, Tumulte<br>
+&nbsp; Riote&nbsp;: Bagarre, Tumulte<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -1936,8 +2026,10 @@ target="_blank">Partie 3</a>&nbsp; <br>
 <br>
 "Marcellus vient de arcens malum a se, qui éloigne le mal de soi, ou de
 maria percellens qui frappe la mer, c'est-à-dire, qui éloigne et foule
-aux pieds les adversités du monde, le monde étant comparé à la mer ;
-car, comme dit saint Chrysostome sur saint Mathieu : « Sur la mer, il y
+aux pieds les adversités du monde, le monde étant comparé à la
+mer&nbsp;;
+car, comme dit saint Chrysostome sur saint Mathieu&nbsp;: « Sur la mer,
+il y
 a un bruit confus, une crainte continuelle, l’image de la mort, une
 véhémence infatigable des eaux, et une agitation constante »." </div>
 <br>
@@ -1950,21 +2042,21 @@ target="_blank">Les Crieries de Paris - Traduction de Madeleine Jeay</a><br>
 1265<br>
 <br>
 " ...<br>
-138. L’autre crie : “Du chaume ! J’ai du chaume !<br>
+138. L’autre crie&nbsp;: “Du chaume&nbsp;! J’ai du chaume&nbsp;!<br>
 139. J’ai du jonc préparé pour mettre dans les lampes,<br>
 140. De bonnes échalotes d’Etampes.<br>
 141. J’ai du savon d’au-delà la mer, du savon.<br>
 142. Nous avons des poires de Saint-Rieul.”<br>
-143. L’autre crie sans attendre :<br>
-144. ”J’offre des peignes pour faire des filets !”<br>
+143. L’autre crie sans attendre&nbsp;:<br>
+144. ”J’offre des peignes pour faire des filets&nbsp;!”<br>
 145. Quand il y a mort d’homme ou de femme,<br>
-146. Vous entendrez crier : “Priez pour son âme”,<br>
+146. Vous entendrez crier&nbsp;: “Priez pour son âme”,<br>
 147. A coups de sonnette par les rues.<br>
 148. Vous entendrez d’autres petites gens<br>
 149. Crier fort les poires d’angoisse.<br>
-150. L’autre : “Des pommes rouges pour qui en a besoin !”<br>
-151. On crie : “De l’églantier pour du pain,<br>
-152. Du verjus de grain pour la sauce à l’ail !”<br>
+150. L’autre&nbsp;: “Des pommes rouges pour qui en a besoin&nbsp;!”<br>
+151. On crie&nbsp;: “De l’églantier pour du pain,<br>
+152. Du verjus de grain pour la sauce à l’ail&nbsp;!”<br>
 ... "<br>
 </div>
 <br>
@@ -1981,7 +2073,7 @@ Dou flun des pierres jor et nuit<br>
 <br>
 <a
 href="https://gallica.bnf.fr/ark:/12148/bpt6k29595f.image.hl.r=herberie.f144.langFR"
-target="_blank">Traduction (1891) de Léon Clédat</a> :<br>
+target="_blank">Traduction (1891) de Léon Clédat</a>&nbsp;:<br>
 <br>
 "Jusqu'à la rivière qui bruit,<br>
 Roulant des pierres jour et nuit,<br>
@@ -1991,7 +2083,7 @@ Fus chercher pierres."<br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Gautier_d%27%C3%89pinal"
 target="_blank">Gautier d'Épinal</a> (? .. 1272)<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-1"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
@@ -2016,9 +2108,10 @@ de Adam</a> (1221 .. 1288)<br>
 href="https://www.honorechampion.com/gb/champion/8934-book-08532713-9782745327130.html"
 target="_blank">Chronique - Traduction (2016) sous la direction de
 Gisèle Besson et Michèle Brossard-Dandré</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://shs.cairn.info/revue-societes-et-representations-2020-1-page-27"
-target="_blank">Crieurs, cloches, chants et voix d’outre-tombe : les
+target="_blank">Crieurs, cloches, chants et voix d’outre-tombe&nbsp;:
+les
 sons au Moyen Âge</a> de Jean-Claude Schmitt<br>
 1283 .. 1285<br>
 <br>
@@ -2026,7 +2119,8 @@ sons au Moyen Âge</a> de Jean-Claude Schmitt<br>
 parlait d’abondance, d’une voix semblable à une trompette
 retentissante, au fracas du tonnerre ou au grondement des eaux qui se
 précipitent dans l’abîme. Jamais il ne marquait le pas, jamais il ne
-trébuchait ; il était toujours prêt à répondre à tout. Il disait des
+trébuchait&nbsp;; il était toujours prêt à répondre à tout. Il disait
+des
 merveilles de la cour céleste, c’est-à-dire de la gloire du paradis et
 des choses terrifiantes des peines de l’enfer."<br>
 </div>
@@ -2039,14 +2133,15 @@ href="https://psychaanalyse.com/pdf/ANTHOLOGIE%20DE%20LA%20LITTERATURE%20CHINOIS
 target="_blank">L’automne dans le palais des Han - Traduction (1932)
 de Sung-Nien Hsu</a><br>
 <br>
-"En poussant des « ya ! ya ! », elle passe par-dessus l’îlot aux
-poiriers d’eau fleuris ;<br>
+"En poussant des « ya&nbsp;! ya&nbsp;! », elle passe par-dessus l’îlot
+aux
+poiriers d’eau fleuris&nbsp;;<br>
 cette oie sauvage solitaire ne quittera pas la Cité des Phénix.<br>
 Sous la gouttière décorée, les chevaux en fer tintent, secoués par le
 vent.<br>
 A l’intérieur du palais précieux, sur ma couche, je sens l’étreinte de
-la solitude !<br>
-Qu’il fait froid !<br>
+la solitude&nbsp;!<br>
+Qu’il fait froid&nbsp;!<br>
 Les bruissements des feuilles qui tombent,<br>
 la bougie qui baisse et le
 silence qui enveloppe la longue porte, augmentent ma tristesse."<br>
@@ -2065,12 +2160,13 @@ XIIIe siècle - Publiés (1929) par Maurice Turpaud</a><br>
 reste en arrière et s’écarte pour dormir ou pour tout autre motif.
 Quand il veut rejoindre la caravane, il entend des voix qui lui
 semblent être celles de ses compagnons. Parfois elles l’appellent par
-son nom : il change ainsi de direction à plusieurs reprises et finit
+son nom&nbsp;: il change ainsi de direction à plusieurs reprises et
+finit
 par s’égarer complètement. De nombreux voyageurs ont péri de cette
 manière. Je vous dis que même de nos jours, ces voix ont été entendues.
 D’autres fois, on entend jouer des instruments de musique,
 particulièrement du tambour."<br>
-<div style="text-align: right;">Voir : <a
+<div style="text-align: right;">Voir&nbsp;: <a
 href="https://fr.wikipedia.org/wiki/Chant_des_dunes" target="_blank">Le
 chant des dunes</a><br>
 </div>
@@ -2083,7 +2179,7 @@ Traduction dans <a
 href="https://www.honorechampion.com/fr/editions-honore-champion/7050-book-08531745-9782745317452.html"
 target="_blank">La « Mesnie Hellequin » en conte et en rime</a> de
 Karin Ueltschi<br>
-cité dans : <a href="https://books.openedition.org/pur/47110"
+cité dans&nbsp;: <a href="https://books.openedition.org/pur/47110"
 target="_blank">Les paysages sonores - Oui ou non, les morts font-ils
 du bruit</a> de Karin Ueltschi<br>
 vers 1300<br>
@@ -2119,13 +2215,13 @@ vers 1317 .. 1321<br>
 "L'un brandissait une grande poêle,<br>
 L'autre un crochet de cuisine, un gril et<br>
 Un pilon, et le troisième un pot de cuivre,<br>
-Et tous contrefaisaient l'ivrogne ;<br>
+Et tous contrefaisaient l'ivrogne&nbsp;;<br>
 Un autre tenait une bassine, et ils frappaient dessus<br>
 Si fort qu'ils étourdissaient tout, comme le tonnerre.<br>
 L'un avait des clochettes de vaches<br>
 Cousues sur les cuisses et les fesses,<br>
 Et au-dessus de grands grelots qui rendaient<br>
-Quand on les secouait et faisait sonner, un son clair ;<br>
+Quand on les secouait et faisait sonner, un son clair&nbsp;;<br>
 Les autres avaient des tambours et des cymbales,<br>
 Et de grands instruments ignobles et sales,<br>
 Des castagnettes et des « macequotes »<br>
@@ -2150,11 +2246,11 @@ pareil au bruissement d'un grand essaim d'abeilles,<br>
 <br>
 "L'hiver, l'eau du Danube est couverte en Autriche<br>
 de voiles moins épais que ceux qu'on voit ici,<br>
-ou sous un ciel transi, là-bas, le Tanaïs ;<br>
+ou sous un ciel transi, là-bas, le Tanaïs&nbsp;;<br>
 <br>
 car si de Tambernic la masse tout entière<br>
 ou de Pietrapana s'écroulait au-dessus,<br>
-on n'entendrait pas même un petit : crac ! au bord.<br>
+on n'entendrait pas même un petit&nbsp;: crac&nbsp;! au bord.<br>
 <br>
 Et comme la grenouille a, lorsqu'elle coasse,<br>
 le museau hors de l'eau, pendant cette saison<br>
@@ -2183,7 +2279,7 @@ et sortait de son cou comme d’un tuyau d’orgue.<br>
 <br>
 Par la suite il devint une voix qui sortit<br>
 hors de son bec ouvert, sous forme de propos,<br>
-tels que les attendait mon coeur, où je les mis :<br>
+tels que les attendait mon coeur, où je les mis&nbsp;:<br>
 ..." </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;">Anonyme<br>
@@ -2195,7 +2291,8 @@ href="https://payot.ch/p/les-fioretti-de-saint-francois-d-assise-9782204101721"
 target="_blank">Traduction (2013) de Armelle Le Huërou</a><br>
 1327 .. 1337<br>
 <br>
-"Saint François dit aux oiseaux : « Vous êtes tenus à beaucoup envers
+"Saint François dit aux oiseaux&nbsp;: « Vous êtes tenus à beaucoup
+envers
 Dieu, oiseaux mes frères, et vous devez toujours et partout le louer
 pour la liberté de voler partout que vous avez, pour votre vêtement
 double et triple, pour votre habit coloré et orné, pour la nourriture
@@ -2208,11 +2305,13 @@ ouvrir le bec, déployer les ailes, tendre le cou, incliner la tête avec
 révérence jusqu’à terre et montrer par leurs chants et mouvements que
 les paroles qu'avait dites le saint père leur plaisaient à tous égards.<br>
 ... Alors tous les oiseaux s’élevèrent ensemble en altitude et firent
-ensemble en l’air un grand et merveilleux chant ; le chant terminé,
+ensemble en l’air un grand et merveilleux chant&nbsp;; le chant
+terminé,
 suivant la croix faite par le saint père, ils se répartirent en formant
 une croix et partirent en quatre directions. En s’élevant en hauteur
 avec un chant merveilleux, chaque groupe se dirigea vers une des quatre
-parties du monde : un vers l’orient, un vers l’occident, le troisième
+parties du monde&nbsp;: un vers l’orient, un vers l’occident, le
+troisième
 vers le midi et le quatrième vers le nord, ..."<br>
 <br>
 "... en excellent pasteur, il s’employait davantage à repaître
@@ -2223,9 +2322,10 @@ pas dans les choses extérieures mais dans les choses intimes."<br>
 "... des oiseaux, appelés corneilles, l’importunaient de la pire
 manière par leur très grande rumeur et leurs cris. Alors, au nom du
 Seigneur Jésus, il ordonna à ces oiseaux de ne plus venir. Merveilleux
-à dire ! Alors que le lieu de Brunforte, de la custodie de Fermo,
+à dire&nbsp;! Alors que le lieu de Brunforte, de la custodie de Fermo,
 existe depuis plus de cinquante ans, jamais on ne vit ni n’entendit de
-tels oiseaux dans tout le périmètre du lieu ni partout alentour ; ..."<br>
+tels oiseaux dans tout le périmètre du lieu ni partout alentour&nbsp;;
+..."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -2259,9 +2359,10 @@ produisent un doux murmure."<br>
 href="https://fr.wikisource.org/w/index.php?title=Page:P%C3%A9trarque_-_Lettres_de_Vaucluse,_trad._Develay,_1899.pdf/157&amp;action=edit&amp;redlink=1"
 target="_blank">A Francesco Nelli</a><br>
 <br>
-"Que dirai-je de mes oreilles ? Le chant et les délicieux accords
+"Que dirai-je de mes oreilles&nbsp;? Le chant et les délicieux accords
 de la flûte et du luth, qui ont coutume de me ravir hors de moi-même,
-n'existent plus pour moi ; tout ce charme s'est dissipé dans l'air. Ici
+n'existent plus pour moi&nbsp;; tout ce charme s'est dissipé dans
+l'air. Ici
 je n'entends absolument que les rares mugissements des boeufs, le
 bêlement des troupeaux, le&nbsp; chant des oiseaux et le murmure
 continuel des eaux. Et ma langue, avec laquelle j'ai souvent rendu le
@@ -2280,7 +2381,8 @@ solitaire - Traduction (1999) de Christophe Carraud</a><br>
 <br>
 "T’écrivant pour cela, j’avais l’âme ainsi disposée que le bruit des
 feuillages agités par le vent, le murmure des eaux qui sourdent
-alentour me semblaient faire entendre ces seuls mots : tes conseils
+alentour me semblaient faire entendre ces seuls mots&nbsp;: tes
+conseils
 sont bons, tes décisions sont droites, tes paroles sont vraies." </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -2294,7 +2396,7 @@ de Martine Vallette-Hémery</a><br>
 “&nbsp;&nbsp;&nbsp; La pluie, le vent, la rosée, le tonnerre sont
 d’origine céleste. On peut voir la pluie et la rosée, dont toute chose
 attend l’eau qui la vivifie. Le tonnerre, on ne le voit pas, on
-l’entend ; il en est de même pour le vent.<br>
+l’entend&nbsp;; il en est de même pour le vent.<br>
 &nbsp;&nbsp;&nbsp; Mais, à la différence du tonnerre, le vent ne peut
 produire de sons par lui-même, il dépend pour cela des choses. Les sons
 qu’il produit, faibles ou forts, purs ou troubles, agréables ou
@@ -2304,8 +2406,10 @@ profonde vallée, il mugit quand il soulève des eaux mouvantes et
 dociles. Ici comme là, il ne parvient pas à un accord paisible et fait
 trembler d’effroi ceux qui l’entendent. C’est seulement avec les
 plantes et les arbres que son accord est harmonieux. Mais si les
-feuilles sont trop grandes, le son est émoussé ; si elles sont trop
-sèches, le son est triste ; si elles sont malingres, le son est grêle.
+feuilles sont trop grandes, le son est émoussé&nbsp;; si elles sont
+trop
+sèches, le son est triste&nbsp;; si elles sont malingres, le son est
+grêle.
 Aussi rien ne s’accorde mieux au vent que les pins.<br>
 &nbsp;&nbsp;&nbsp; Les pins ont un tronc droit et des branches
 recourbées, aux rameaux déliés et aux feuilles effilées. ... Le vent
@@ -2327,7 +2431,8 @@ les autres. Il est couvert jusqu’à sa cime de pins qui semblent autant
 de colonnes ou de dais suspendus au-dessus de nos têtes. ... Quand ils
 bruissent, on entend comme un chant d’ocarina ou de flûte, une pluie
 battante, un jet d’eau sur une paroi rocheuse, un galop de chevaux
-cuirassés ; ou encore, comme un bourdonnement d’insectes cachés dans
+cuirassés&nbsp;; ou encore, comme un bourdonnement d’insectes cachés
+dans
 les herbes, tour à tour ample ou ténu, proche ou lointain. Je ne trouve
 pas de mots plus justes pour le décrire. À l’écouter, l’oreille se fait
 plus subtile.”<br>
@@ -2342,7 +2447,7 @@ href="https://fr.wikipedia.org/wiki/Zeami" target="_blank">Zeami</a>
 (Le Vent dans les pins)</a> - <a
 href="https://unesdoc.unesco.org/ark:/48223/pf0000032709"
 target="_blank">Traduction de René Sieffert</a><br>
-cité dans : <a href="https://dumas.ccsd.cnrs.fr/dumas-05413322v1/"
+cité dans&nbsp;: <a href="https://dumas.ccsd.cnrs.fr/dumas-05413322v1/"
 target="_blank">L’aspect musical dans les pièces de théâtre nô</a> de
 Sophie Girard<br>
 <br>
@@ -2381,14 +2486,14 @@ Sur le dur lit d’Ennuieuse Pensée."<br>
 &nbsp;
 &nbsp; <a href="https://www.cnrtl.fr/definition/livr%C3%A9e"
 target="_blank">livrée</a>: couleurs distinctes d'une chose<br>
-&nbsp;&nbsp;&nbsp; per : compagnon<br>
+&nbsp;&nbsp;&nbsp; per&nbsp;: compagnon<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Michault_Taillevent"
 target="_blank">Michault Taillevent</a><br>
 Dialogue de son voyage de Saint-Claude<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-2"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
@@ -2397,8 +2502,8 @@ vers 1430<br>
 "Parle-moi donc, au nom de Dieu,<br>
 de l’eau qui surgit de maintes roches.<br>
 – C’est une eau bruyante qui jaillit<br>
-plus rapidement qu’un trait d’arbalète ;<br>
-on l’entendrait bien de l’intérieur d’un coche :<br>
+plus rapidement qu’un trait d’arbalète&nbsp;;<br>
+on l’entendrait bien de l’intérieur d’un coche&nbsp;:<br>
 on croirait le tonnerre ou la tempête.<br>
 Un tel bruit fait mal à la tête" </div>
 <br>
@@ -2409,9 +2514,9 @@ target="_blank">Il fait bon voir ces hommes d’armes</a><br>
 15e siècle<br>
 <br>
 "Ruez, faucons, ruez, bombardes,<br>
-Serpentines et gros canons ;<br>
+Serpentines et gros canons&nbsp;;<br>
 Et montés sur chevaux et bardes,<br>
-Sonnez, trompettes et clairons ;<br>
+Sonnez, trompettes et clairons&nbsp;;<br>
 Afin que bon butin gagnons,<br>
 Et que puissions bon bruit acquerre.<br>
 Entre nous, gentils compagnons,<br>
@@ -2422,7 +2527,7 @@ Suivons la guerre."<br>
 href="https://fr.wikipedia.org/wiki/Martial_d%27Auvergne"
 target="_blank">Martial d'Auvergne</a> (vers 1420 .. 1508)<br>
 L'amant rendu cordelier à l’observance d’Amour<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://publications-romanes-francaises.droz.org/book/9782600014748/body-1-2"
 target="_blank">La Cloche et la lyre. Pour une poétique médiévale du
 paysage sonore</a> de Jean-Marie Fritz<br>
@@ -2444,10 +2549,12 @@ href="https://fr.wikisource.org/wiki/Textes_choisis_%28L%C3%A9onard_de_Vinci,_19
 target="_blank">Représentation du déluge - Traduction (1907) de
 Joséphin Péladan</a><br>
 <br>
-"&nbsp;&nbsp;&nbsp; Oh ! quelles rumeurs effrayantes on entend dans
+"&nbsp;&nbsp;&nbsp; Oh&nbsp;! quelles rumeurs effrayantes on entend
+dans
 l’air obscur, déchiré
 par la fureur du tonnerre et les fulgurances de ces secousses qui
-dévastent et passent, frappant tout ce qui leur fait obstacle ! Oh !
+dévastent et passent, frappant tout ce qui leur fait obstacle&nbsp;!
+Oh&nbsp;!
 combien vous en auriez vu boucher leurs oreilles avec leurs mains pour
 ne pas entendre l’immense rumeur qui emplit l’air ténébreux de la
 fureur des vents mêlés a la pluie, aux tonnerres célestes et à la
@@ -2470,7 +2577,7 @@ rochers, arbres, plaines, larges vallées et collines de toutes sortes.
 Tu pourras y voir aussi des batailles et des figures aux gestes vifs et
 d’étranges visages et costumes et une infinité de choses que tu
 pourras ramener à une forme nette et compléter. Et il en va de ces murs
-et couleurs comme du son des cloches ; dans leurs battements tu
+et couleurs comme du son des cloches&nbsp;; dans leurs battements tu
 trouveras tous les sons et les mots que tu voudras imaginer."<br>
 </div>
 <br>
@@ -2489,7 +2596,8 @@ Michel Jourde
 style="font-style: italic;">Liber de sensibus</span>
 , qui vise à montrer la supériorité de l’ouïe sur la vue, au nom
 d’arguments empruntant à la fois à Aristote, aux symboles et à
-l’analogie, ou à la physiologie : les organes de l’ouïe sont « plus
+l’analogie, ou à la physiologie&nbsp;: les organes de l’ouïe sont «
+plus
 secrets, et plus profonds en la teste que la bouche et les yeulx ». La
 foi elle-même, selon saint Paul, naît de l’écoute. Seule l’oreille,
 pour Bovelles, est capable d’entendre la voix de Dieu dans l’invisible.
@@ -2503,7 +2611,7 @@ Dans un des diagrammes proposés par Bovelles dans son <span
 style="font-style: italic;">Liber de sensibus</span> , la <span
 style="font-style: italic;">Lectio</span> est une ligne droite qui
 unit les yeux aux mains et l’<span style="font-style: italic;">Auditio</span>
-une courbe intermittente qui unit les oreilles à la bouche : du
+une courbe intermittente qui unit les oreilles à la bouche&nbsp;: du
 croisement de cette droite et de cette courbe peuvent naître de
 nombreuses figures, qui serviront à décrire la relation que les organes
 de la sensation organisent entre l’esprit de l’homme et ce qui
@@ -2527,12 +2635,12 @@ La victoire du noble roy Françoys.<br>
 Et orrez, si bien escoutez,<br>
 Des coups ruez de tous costez.<br>
 Phiffres, soufflez, Frappez.<br>
-Tambours toujours !<br>
+Tambours toujours&nbsp;!<br>
 ...<br>
-Haquebutiers, faites vos sons !<br>
+Haquebutiers, faites vos sons&nbsp;!<br>
 Armes bouclez, frisques mignons.<br>
 ...<br>
-Suivez la couronne !<br>
+Suivez la couronne&nbsp;!<br>
 Sonnez trompettes et clarons,<br>
 Pour resjouyr les compagnons."<br>
 <br>
@@ -2561,7 +2669,7 @@ Donnez des horions.<br>
 Chipe, chope, torche, lorgne,<br>
 Pa ti pa toc,<br>
 Tric, trac zin zin,<br>
-Tue ! à mort ; serre,<br>
+Tue&nbsp;! à mort&nbsp;; serre,<br>
 Courage prenez,<br>
 Frappez, tuez.<br>
 ..."<br>
@@ -2611,14 +2719,14 @@ comme diables, comme Mars, quand il fut blessé par Diomèdes devant
 Troie, Homère dit avoir crié en plus haut ton et plus horrifique
 effroi que ne feraient dix-mille hommes ensemble. Mais quoi&nbsp;? Nous
 parlons de harnois fourbis et d’épées resplendissantes."<br>
-&nbsp;&nbsp;&nbsp; hurtis : choc<br>
-&nbsp;&nbsp;&nbsp; harnois : armures<br>
-&nbsp;&nbsp;&nbsp; bardes : armures de cheval<br>
-&nbsp;&nbsp;&nbsp; chaplis : fracas<br>
-&nbsp;&nbsp;&nbsp; navrés : blessés<br>
-&nbsp;&nbsp;&nbsp; ullement : hurlement<br>
-&nbsp;&nbsp;&nbsp; pâtissent : souffrent<br>
-&nbsp;&nbsp;&nbsp; ullent : hurlent </div>
+&nbsp;&nbsp;&nbsp; hurtis&nbsp;: choc<br>
+&nbsp;&nbsp;&nbsp; harnois&nbsp;: armures<br>
+&nbsp;&nbsp;&nbsp; bardes&nbsp;: armures de cheval<br>
+&nbsp;&nbsp;&nbsp; chaplis&nbsp;: fracas<br>
+&nbsp;&nbsp;&nbsp; navrés&nbsp;: blessés<br>
+&nbsp;&nbsp;&nbsp; ullement&nbsp;: hurlement<br>
+&nbsp;&nbsp;&nbsp; pâtissent&nbsp;: souffrent<br>
+&nbsp;&nbsp;&nbsp; ullent&nbsp;: hurlent </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais"
@@ -2677,15 +2785,15 @@ vocables du hourt et hennissement des chevaux à l’heure qu’on
 choque. Puis en oumes d’autres grosses, et rendaient son en dégelant,
 les unes comme de tambours et fifres, les autres comme de clairons et
 trompettes."<br>
-&nbsp;&nbsp;&nbsp; chaplis : cliquetis<br>
-&nbsp;&nbsp;&nbsp; hurtis : chocs<br>
-&nbsp;&nbsp;&nbsp; harnois : armures<br>
-&nbsp;&nbsp;&nbsp; orée : le long<br>
-&nbsp;&nbsp;&nbsp; sable : noirs (en blason)<br>
-&nbsp;&nbsp;&nbsp; tre : après l’être<br>
-&nbsp;&nbsp;&nbsp; entommées : entamées<br>
-&nbsp;&nbsp;&nbsp; on : au<br>
-&nbsp;&nbsp;&nbsp; hourt : choc </div>
+&nbsp;&nbsp;&nbsp; chaplis&nbsp;: cliquetis<br>
+&nbsp;&nbsp;&nbsp; hurtis&nbsp;: chocs<br>
+&nbsp;&nbsp;&nbsp; harnois&nbsp;: armures<br>
+&nbsp;&nbsp;&nbsp; orée&nbsp;: le long<br>
+&nbsp;&nbsp;&nbsp; sable&nbsp;: noirs (en blason)<br>
+&nbsp;&nbsp;&nbsp; tre&nbsp;: après l’être<br>
+&nbsp;&nbsp;&nbsp; entommées&nbsp;: entamées<br>
+&nbsp;&nbsp;&nbsp; on&nbsp;: au<br>
+&nbsp;&nbsp;&nbsp; hourt&nbsp;: choc </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Joachim_du_Bellay" target="_blank">Joachim
@@ -2711,7 +2819,7 @@ de Ronsard</a><br>
 target="_blank">Pièces retranchées des amours</a> - XXV<br>
 1560<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Hé ! que me sert, Pasquier, ceste belle verdure<br>
+"&nbsp;&nbsp;&nbsp; Hé&nbsp;! que me sert, Pasquier, ceste belle verdure<br>
 Qui rit parmy les prez, et d'ouïr les oiseaux,<br>
 D'ouïr en-contre-val le gazouillis des eaux,<br>
 Et des vents printanniers le gracieux murmure,<br>
@@ -2747,15 +2855,15 @@ triballement de poêles, chaudrons, bassins, cymbales corybantiques
 de Cybèle, mère grande des dieux. Entendons. » Approchants davantage,
 entendîmes, entre la perpétuelle sonnerie des cloches, chant
 infatigable des hommes là résidants, comme était notre avis."<br>
-&nbsp;&nbsp;&nbsp; doutions : craignions<br>
-&nbsp;&nbsp;&nbsp; révoquer : rappeler<br>
-&nbsp;&nbsp;&nbsp; triballement : agitation<br>
+&nbsp;&nbsp;&nbsp; doutions&nbsp;: craignions<br>
+&nbsp;&nbsp;&nbsp; révoquer&nbsp;: rappeler<br>
+&nbsp;&nbsp;&nbsp; triballement&nbsp;: agitation<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Cherchants donc par ledit pays si viandes aucunes
 trouverions,
 entendîmes un bruit strident et divers, comme si fussent femmes lavant
 la buée ou traquets du moulin du Bazacle-lez-Toulouse."<br>
-&nbsp;&nbsp;&nbsp; buée : lessive<br>
+&nbsp;&nbsp;&nbsp; buée&nbsp;: lessive<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Soudainement les deux portes, sans que personne y
 touchât, de soi-même
@@ -2775,13 +2883,14 @@ de la sacrée bouteille issit un bruit tel que font les abeilles
 naissantes de la chair d’un jeune taureau occis et accoutré selon
 l’art et invention d’Aristéus, ou tel que fait un garot
 débandant l’arbalète, ou en été une forte pluie soudainement
-tombant. Lors fut ouï ce mot : <span style="font-style: italic;">Trinc.</span>
+tombant. Lors fut ouï ce mot&nbsp;: <span style="font-style: italic;">Trinc.</span>
 « Elle est, s’écria Panurge, par
-la vertu Dieu, rompue ou fêlée, que je ne mente : ainsi parlent les
+la vertu Dieu, rompue ou fêlée, que je ne mente&nbsp;: ainsi parlent
+les
 bouteilles cristallines de nos pays, quand elles près du feu
 éclatent. »"<br>
-&nbsp;&nbsp;&nbsp; issit : sortit<br>
-&nbsp;&nbsp;&nbsp; garot : gros trait<br>
+&nbsp;&nbsp;&nbsp; issit&nbsp;: sortit<br>
+&nbsp;&nbsp;&nbsp; garot&nbsp;: gros trait<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -2792,7 +2901,7 @@ target="_blank">Eglogue 1 - Bergerie</a><br>
 1567<br>
 <br>
 "Icy le gazouillis enroué des ruisseaux<br>
-S’accorde doucement aux plaintes des oiseaux ;<br>
+S’accorde doucement aux plaintes des oiseaux&nbsp;;<br>
 Icy entre les pins les Zéphyres s’entendent.<br>
 &nbsp;&nbsp;&nbsp; Nos flutes cependant trop paresseuses pendent<br>
 A nos cols endormis, et semble que ce temps<br>
@@ -2810,9 +2919,9 @@ Michel Jourde<br>
 1581<br>
 <br>
 "La force en l’Œil semble plus terrienne,<br>
-Et de l’Oreille est plus aérienne ;<br>
+Et de l’Oreille est plus aérienne&nbsp;;<br>
 L’Œil seulement voit la couleur des corps,<br>
-L’Oreille en prend les esprits et accords :<br>
+L’Oreille en prend les esprits et accords&nbsp;:<br>
 L’Œil pour mieux voir, deçà delà se jette,<br>
 L’Oreille n’est à tant de tours sujette.<br>
 L'Œil ne voit rien si la clarté ne luit,<br>
@@ -2864,15 +2973,16 @@ target="_blank">De la voix des demons - Chap. X - p27</a><br>
 "... car si la voix se fait par une agitation et battement d’air, il
 s’ensuit que Satan s’en peut former une en cette façon, vu qu’il se
 compose bien un corps d’air. L’exemple de l’Echo nous servira en cet
-endroit : car nous voyons des vallées qui répondent articulément à la
+endroit&nbsp;: car nous voyons des vallées qui répondent articulément à
+la
 voix de l’homme, si bien qu’il est avis qu’elles parlent et imitent
 notre parole. Et de là, il est aisé de colliger [déduire] que la voix
 humaine se peut bien feindre sans poumon, sans langue, sans dents."<br>
 <br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://univ-montpellier3-paul-valery.hal.science/hal-03806460/document"
-target="_blank">Histoire de l'écho : le son, le temps et la lumière</a>
-de François Baskevitch <br>
+target="_blank">Histoire de l'écho&nbsp;: le son, le temps et la
+lumière</a> de François Baskevitch <br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -2927,7 +3037,7 @@ target="_blank">Tome 2</a><br>
 <br>
 "Écoute donc, et prête une oreille attentive, non pas au son
 harmonieux, mais au bruit confus qui, pour ma satisfaction et pour ton
-dépit, s’exhale du fond de ma poitrine amère :<br>
+dépit, s’exhale du fond de ma poitrine amère&nbsp;:<br>
 &nbsp;&nbsp;&nbsp; « Que le rugissement du lion, le féroce hurlement du
 loup, le
 sifflement horrible du serpent écailleux, l’effroyable cri de quelque
@@ -2935,7 +3045,8 @@ monstre, le croassement augural de la corneille, le vacarme du vent qui
 agite la mer, l’implacable mugissement du taureau vaincu, le plaintif
 roucoulement de la tourterelle veuve, le chant sinistre du hibou, et
 les gémissements de toute la noire troupe de l’enfer accompagnent la
-plainte de mon âme, et se mêlent en un son qui trouble tous les sens ;
+plainte de mon âme, et se mêlent en un son qui trouble tous les
+sens&nbsp;;
 car la peine qui me déchire a besoin, pour être contée, de moyens
 nouveaux. »"<br>
 <br>
@@ -3002,20 +3113,20 @@ Satyres françoises - cité dans <a
 href="https://obtic.huma-num.fr/obvil-web/corpus/ecole/marcou_morceaux-classes-superieures-poetes_1881"
 target="_blank">Morceaux choisis des classiques français</a> de
 François-Léopold Marcou<br>
-1605 ?<br>
+1605&nbsp;?<br>
 <br>
 La vie champêtre<br>
 <br>
 "Il oit dans les forests des vents le doux murmure,<br>
-Qui semble caqueter avecques la verdure ;<br>
+Qui semble caqueter avecques la verdure&nbsp;;<br>
 Il oit le gazouillis de ces mille ruisseaux<br>
-Dont les Naïades font parler les claires eaux ;<br>
+Dont les Naïades font parler les claires eaux&nbsp;;<br>
 Il oit mille oisillons qui sans cesse jargonnent,<br>
-Et les gais rossignols qui par dessus fredonnent ;<br>
+Et les gais rossignols qui par dessus fredonnent&nbsp;;<br>
 Il oit un escadron, un essaim bourdonnant<br>
-D’abeilles qui là vont un grand bruit demenant ;<br>
-Il oit sourdre à bouillons les sources fontainieres ;<br>
-Il contemple le cours des bruyantes rivieres :<br>
+D’abeilles qui là vont un grand bruit demenant&nbsp;;<br>
+Il oit sourdre à bouillons les sources fontainieres&nbsp;;<br>
+Il contemple le cours des bruyantes rivieres&nbsp;:<br>
 Ce qui lui fait alors un tel desir venir<br>
 De sommeiller un peu, qu’il ne s’en peut, tenir..."<br>
 </div>
@@ -3035,13 +3146,13 @@ Acte II Scène II<br>
 <br>
 "&nbsp;&nbsp;&nbsp; MACBETH<br>
 <br>
-J'ai fait l’action... Pas entendu de bruit ?<br>
+J'ai fait l’action... Pas entendu de bruit&nbsp;?<br>
 <br>
 &nbsp;&nbsp;&nbsp; LADY MACBETH<br>
 <br>
 J'ai entendu<br>
 La chouette ululer et les criquets crier.<br>
-N’avez-vous pas parlé ?"<br>
+N’avez-vous pas parlé&nbsp;?"<br>
 <br>
 Acte V Scène V<br>
 <br>
@@ -3049,7 +3160,7 @@ Acte V Scène V<br>
 <br>
 La vie n’est qu’une ombre en marche, un pauvre acteur<br>
 Qui s’agite pendant une heure sur la scène<br>
-Et alors on ne l’entend plus ; c’est un récit<br>
+Et alors on ne l’entend plus&nbsp;; c’est un récit<br>
 Conté par un idiot, plein de son et furie,<br>
 Ne signifiant rien."<br>
 </div>
@@ -3072,18 +3183,24 @@ Nous composons des harmonies dont l’usage est inconnu parmi vous, dans
 lesquelles nous joignons à votre bécarre, à votre bémol, quelques
 tremblements fort doux, et certains quarts de tons. Nous avons des
 instruments de musique que vous ne connaissez pas encore, dont
-quelques-uns sont meilleurs que les vôtres pour la symphonie ; nous
-avons aussi des cloches et des clochettes d’un son très agréable ; nous
-donnons aux sons aigus le même corps que s’ils étaient graves ; et aux
+quelques-uns sont meilleurs que les vôtres pour la symphonie&nbsp;;
+nous
+avons aussi des cloches et des clochettes d’un son très agréable&nbsp;;
+nous
+donnons aux sons aigus le même corps que s’ils étaient graves&nbsp;; et
+aux
 graves, le même éclat que s’ils étaient aigus. Nous formons des
 tremblements avec des sons qui dans leur première origine sont pleins
-et entiers ; nous imitons tous les sons articulés, la puissance des
+et entiers&nbsp;; nous imitons tous les sons articulés, la puissance
+des
 lettres, les voix des animaux, et le chant des oiseaux. Nous faisons
 des instruments qui approchés de l’oreille, fortifient l’ouïe et
 ramassent les sons d’une manière merveilleuse. Nous avons de ces
-réflexions à qui vous donnez le nom d’écho, d’un artifice surprenant ;
-car non seulement elles multiplient la voix en la renvoyant ; mais
-aussi il y en a qui l’augmentent : d’autres la rendent toute différente
+réflexions à qui vous donnez le nom d’écho, d’un artifice
+surprenant&nbsp;;
+car non seulement elles multiplient la voix en la renvoyant&nbsp;; mais
+aussi il y en a qui l’augmentent&nbsp;: d’autres la rendent toute
+différente
 de ce qu’elle était en elle-même pour l’articulation. Nous avons, en
 dernier lieu, des trompettes et d’autres instruments creux qui portent
 les sons à une grande distance, suivant des lignes tordues."<br>
@@ -3106,10 +3223,12 @@ espace de temps.</span><br>
 <br>
 "... le Son ne peut remplir la sphère de son activité que dans un
 espace de temps qui est d'autant plus long que le lieu où se fait le
-Son est plus éloigné de l'oreille ; comme on l’expérimente de plusieurs
+Son est plus éloigné de l'oreille&nbsp;; comme on l’expérimente de
+plusieurs
 manières, et particulièrement lorsque l'on voit que la hache ou le
 maillet du bûcheron et des autres qui frappent sur quelque corps, a
-déjà frappé deux coups lorsque l'on ouï le premier coup : ce qui arrive
+déjà frappé deux coups lorsque l'on ouï le premier coup&nbsp;: ce qui
+arrive
 quand on est éloigné de cinq ou six cent pas ou davantage.<br>
 ...<br>
 &nbsp;&nbsp;&nbsp; Le Son d'une pièce portant le boulet de douze
@@ -3128,7 +3247,7 @@ href="https://fr.wikipedia.org/wiki/Georg_Philipp_Harsd%C3%B6rffer"
 target="_blank">Georg Philipp Harsdörffer</a><br>
 Frauenzimmer Gesprächspiele<br>
 Causeries badines pour les dames<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://www.leslibraires.fr/livre/1143367-vertiges-de-la-liste-umberto-eco-flammarion"
 target="_blank">Vertige de la liste</a> de Umberto Eco<br>
 1641<br>
@@ -3149,8 +3268,10 @@ target="_blank">L’Autre monde ou les États et Empires de la Lune</a><br>
 1650<br>
 <br>
 "C’est un Livre à la vérité, mais c’est un Livre miraculeux qui n’a ni
-feuillets ni caractères ; enfin c’est un Livre où pour apprendre les
-yeux sont inutiles ; on n’a besoin que des oreilles. Quand quelqu’un
+feuillets ni caractères&nbsp;; enfin c’est un Livre où pour apprendre
+les
+yeux sont inutiles&nbsp;; on n’a besoin que des oreilles. Quand
+quelqu’un
 donc souhaite lire, il bande avec grande quantité de toutes sortes de
 petits nerfs cette machine, puis il tourne l’aiguille sur le chapitre
 qu’il désire écouter, et au même temps il en sort comme de la bouche
@@ -3168,21 +3289,22 @@ target="_blank">Satires</a><br>
 Satire VI - Les embarras de Paris<br>
 1660<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Qui frappe l’air, bon Dieu ! de ces lugubres cris ?<br>
-Est-ce donc pour veiller qu’on se couche à Paris ?<br>
+"&nbsp;&nbsp;&nbsp; Qui frappe l’air, bon Dieu&nbsp;! de ces lugubres
+cris&nbsp;?<br>
+Est-ce donc pour veiller qu’on se couche à Paris&nbsp;?<br>
 Et quel fâcheux démon, durant les nuits entières,<br>
-Rassemble ici les chats de toutes les gouttières ?<br>
+Rassemble ici les chats de toutes les gouttières&nbsp;?<br>
 J’ai beau sauter du lit, plein de trouble et d’effroi,<br>
-Je pense qu’avec eux tout l’enfer est chez moi :<br>
-L’un miaule en grondant comme un tigre en furie ;<br>
+Je pense qu’avec eux tout l’enfer est chez moi&nbsp;:<br>
+L’un miaule en grondant comme un tigre en furie&nbsp;;<br>
 L’autre roule sa voix comme un enfant qui crie.<br>
-Ce n’est pas tout encor : les souris et les rats<br>
+Ce n’est pas tout encor&nbsp;: les souris et les rats<br>
 Semblent, pour m’éveiller, s’entendre avec les chats,<br>
 Plus importuns pour moi, durant la nuit obscure,<br>
 Que jamais, en plein jour, ne fut l’abbé de Pure.<br>
 <br>
 &nbsp;&nbsp;&nbsp; Tout conspire à la fois à troubler mon repos,<br>
-Et je me plains ici du moindre de mes maux :<br>
+Et je me plains ici du moindre de mes maux&nbsp;:<br>
 Car à peine les coqs, commençant leur ramage,<br>
 Auront de cris aigus frappé le voisinage,<br>
 Qu’un affreux serrurier, laborieux Vulcain,<br>
@@ -3190,9 +3312,9 @@ Qu’éveillera bientôt l’ardente soif du gain,<br>
 Avec un fer maudit, qu’à grand bruit il apprête,<br>
 De cent coups de marteau me va fendre la tête.<br>
 J’entends déjà partout les charrettes courir,<br>
-Les maçons travailler, les boutiques s’ouvrir :<br>
+Les maçons travailler, les boutiques s’ouvrir&nbsp;:<br>
 Tandis que dans les airs mille cloches émues<br>
-D’un funèbre concert font retentir les nues ;<br>
+D’un funèbre concert font retentir les nues&nbsp;;<br>
 Et, se mêlant au bruit de la grêle et des vents,<br>
 Pour honorer les morts font mourir les vivans."
 </div>
@@ -3209,7 +3331,8 @@ ne soit sujet à être troublé par le premier tintamarre qui se fait
 autour de lui. Il ne faut pas le bruit d'un canon pour empêcher ses
 pensées. Il ne faut que le bruit d'une girouette ou d'une poulie. Ne
 vous étonnez point s'il ne raisonne pas bien à présent, une mouche
-bourdonne à ses oreilles : c'en est assez pour le rendre incapable de
+bourdonne à ses oreilles&nbsp;: c'en est assez pour le rendre incapable
+de
 bon conseil. Si vous voulez qu'il puisse trouver la vérité chassez cet
 animal qui tient sa raison en échec et trouble cette puissante
 intelligence qui gouverne les villes et les royaumes.<br>
@@ -3253,7 +3376,7 @@ target="_blank">Fourmis sans ombre - Le livre du haïku - Maurice Coyaud</a><br>
 <br>
 "Bananier. Tempête automnale<br>
 La pluie dans le baquet<br>
-J’écoute : c’est la nuit"<br>
+J’écoute&nbsp;: c’est la nuit"<br>
 <br>
 <a href="https://www.haikuspirit.org/bashoFR.html" target="_blank">Traduction
 de Gilles Fabre</a><br>
@@ -3261,13 +3384,13 @@ de Gilles Fabre</a><br>
 <br>
 "silence du vieil étang ~<br>
 une grenouille saute<br>
-plouf !"<br>
+plouf&nbsp;!"<br>
 <br>
 <a
 href="https://www.librairie-gallimard.com/livre/9782070413065-haiku-anthologie-du-poeme-court-japonais-collectif/"
 target="_blank">Haiku - Anthologie du poème court japonais -
 Traduction (2002) de Corinne Atlan</a><br>
-Date ?<br>
+Date&nbsp;?<br>
 <br>
 "Nuit d’été&nbsp;—<br>
 le bruit de mes socques<br>
@@ -3301,21 +3424,26 @@ href="https://fr.wikisource.org/wiki/Les_Caract%C3%A8res/Texte_entier"
 target="_blank">Les Caractères</a><br>
 1688<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Diphile commence par un oiseau et finit par mille ;
+"&nbsp;&nbsp;&nbsp; Diphile commence par un oiseau et finit par
+mille&nbsp;;
 sa maison n’en est
-pas égayée, mais empestée : la cour, la salle, l’escalier, le
-vestibule, les chambres, le cabinet, tout est volière ; ce n’est plus
+pas égayée, mais empestée&nbsp;: la cour, la salle, l’escalier, le
+vestibule, les chambres, le cabinet, tout est volière&nbsp;; ce n’est
+plus
 un ramage, c’est un vacarme, les vents d’automne et les eaux dans leurs
-plus grandes crues ne font pas un bruit si perçant et si aigu : on ne
+plus grandes crues ne font pas un bruit si perçant et si aigu&nbsp;: on
+ne
 s’entend non plus parler les uns et les autres que dans ces chambres où
 il faut attendre, pour faire le compliment d’entrée, que les petits
 chiens aient aboyé."<br>
 <br>
-"... Les cloches sonnent dans une nuit tranquille ; et leur mélodie,
+"... Les cloches sonnent dans une nuit tranquille&nbsp;; et leur
+mélodie,
 qui
 réveille les chantres et les enfants de choeur, endort les chanoines,
 les plonge dans un sommeil doux et facile, et qui ne leur procure que
-de beaux songes : ils se lèvent tard, et vont à l’église se faire payer
+de beaux songes&nbsp;: ils se lèvent tard, et vont à l’église se faire
+payer
 d’avoir dormi."<br>
 </div>
 <br>
@@ -3331,7 +3459,8 @@ Sung-Nien Hsu</a><br>
 "HIUAN TSONG.<br>
 <div style="margin-left: 40px;">... J’ignore où le vent souffle, sous
 la pluie, en faisant tinter les clochettes qui déchirent mes entrailles.<br>
-Écoutez, là-bas ; ces tintements sans arrêt suscitent en moi l’ennui.
+Écoutez, là-bas&nbsp;; ces tintements sans arrêt suscitent en moi
+l’ennui.
 Kao Li che, allez voir ce qu’il en est.
 </div>
 KAO LI-CHE. <br>
@@ -3340,7 +3469,8 @@ le bois qui se mêlent à ceux des clochettes suspendues sous la
 gouttière et secouées par le vent.
 </div>
 HIUAN TSONG.<br>
-<div style="margin-left: 40px;">— Combien ces clochettes m’importunent !<br>
+<div style="margin-left: 40px;">— Combien ces clochettes
+m’importunent&nbsp;!<br>
 <span style="font-style: italic;">Goutte à goutte, tintement par
 tintement, ces bruits lugubres effrayent
 mon coeur.</span><br style="font-style: italic;">
@@ -3349,16 +3479,17 @@ montagnes et ces forêts, les bruits
 de guerre mêlés à ceux du vent et de la pluie, tantôt fort, tantôt
 doucement.</span><br style="font-style: italic;">
 <span style="font-style: italic;">Une goutte, puis une autre, puis un
-tintement !</span><br style="font-style: italic;">
+tintement&nbsp;!</span><br style="font-style: italic;">
 <span style="font-style: italic;">Une goutte, puis une autre, puis un
-tintement !</span><br style="font-style: italic;">
+tintement&nbsp;!</span><br style="font-style: italic;">
 <span style="font-style: italic;">Ces bruits accompagnent les larmes de
 l’affligé.</span><br style="font-style: italic;">
 <span style="font-style: italic;">Devant ce spectacle mélancolique, je
-songe à la tombe abandonnée :</span><br style="font-style: italic;">
+songe à la tombe abandonnée&nbsp;:</span><br style="font-style: italic;">
 <span style="font-style: italic;">au-dessus d’elle, les branches des
 saules blancs s’entrecroisent sous
-les fils emmêlés de la pluie ;</span><br style="font-style: italic;">
+les fils emmêlés de la pluie&nbsp;;</span><br
+style="font-style: italic;">
 <span style="font-style: italic;">alors, l’âme de ma belle se plaint de
 la solitude, des lueurs
 phosphorescentes voltigent ainsi que des lucioles mouillées parmi les
@@ -3376,7 +3507,7 @@ target="_blank">Lettre à Madame de Grignan</a><br>
 <br>
 "Sa jeunesse lui fait du bruit, il n’entend pas."<br>
 <br>
-Cité dans : <a
+Cité dans&nbsp;: <a
 href="https://fr.wikisource.org/wiki/Les_Plaisirs_et_les_Jours/La_Mort_de_Baldassare_Silvande"
 target="_blank">Les Plaisirs et les Jours</a> de Marcel Proust </div>
 <br>
@@ -3393,7 +3524,8 @@ bouillons pleins d’écume, et s’enfuyait au travers de la prairie."<br>
 <br>
 "... on entendit tout à coup un bruit confus de chariots, de chevaux
 hennissants, d’hommes qui poussaient des hurlements épouvantables, et
-de trompettes qui remplissaient l’air d’un son belliqueux. On s’écrie :
+de trompettes qui remplissaient l’air d’un son belliqueux. On
+s’écrie&nbsp;:
 Voilà les ennemis..."<br>
 <br>
 "... on entend tout à coup un bruit effroyable de chariots, d’armes, de
@@ -3406,7 +3538,7 @@ avec leurs profondes racines, les moissons, les granges, les étables et
 les troupeaux."<br>
 <br>
 "Les oiseaux ne chantaient jamais dans cette terre hérissée de ronces
-et d’épines, et n’y trouvaient aucun bocage pour se retirer : ils
+et d’épines, et n’y trouvaient aucun bocage pour se retirer&nbsp;: ils
 allaient chanter leurs amours sous un ciel plus doux. Là, on
 n’entendait que le croassement des corbeaux et la voix lugubre des
 hiboux..."<br>
@@ -3417,7 +3549,8 @@ ils s’élancent des plus hauts rochers dans le fond des abîmes, faisait
 qu’on ne pouvait rien entendre distinctement dans ces tristes lieux."<br>
 <br>
 "Toute la côte était couverte d’hommes, d’armes, de chevaux, et de
-chariots en mouvement : c’était un bruit confus, semblable à celui des
+chariots en mouvement&nbsp;: c’était un bruit confus, semblable à celui
+des
 flots en courroux, quand Neptune excite, au fond de ses abîmes, les
 noires tempêtes. Ainsi Mars commençait par le bruit des armes et par
 l’appareil frémissant de la guerre, à semer la rage dans tous les
@@ -3444,7 +3577,7 @@ href="https://fr.wikisource.org/wiki/M%C3%A9moires_%28Saint-Simon%29/Tome_6/10"
 target="_blank">Mémoires du duc de Saint-Simon - Tome 6 - Chapitre X</a><br>
 1708<br>
 <br>
-"« Eh ! quand cela seroit, interrompit le roi tout d’un coup avec
+"« Eh&nbsp;! quand cela seroit, interrompit le roi tout d’un coup avec
 colère... »<br>
 Un silence à entendre une fourmi marcher succéda à cette espèce de
 sortie. On baissoit les yeux, à peine osoit-on respirer. Chacun demeura
@@ -3462,7 +3595,7 @@ target="_blank">Le Crocheteur borgne</a><br>
 "« Frappe sans crainte. » Il frappa, et aussitôt les portes s’ouvrirent
 d’elles-mêmes avec un grand bruit. Les deux amants entrèrent, au son de
 mille voix et de mille instruments, dans un vestibule de marbre de
-Paros ; ..."
+Paros&nbsp;; ..."
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -3474,7 +3607,8 @@ target="_blank">Lettres philosophiques</a><br>
 <br>
 "... parce que des meurtriers vêtus de rouge, avec un bonnet haut de
 deux pieds, enrôlent des citoyens en faisant du bruit avec deux petits
-bâtons sur une peau d'âne bien tendue ; et lorsque après des batailles
+bâtons sur une peau d'âne bien tendue&nbsp;; et lorsque après des
+batailles
 gagnées tout Londres brille d'illuminations, que le ciel est enflammé
 de fusées, que l'air retentit du bruit des actions de grâces, des
 cloches, des orgues, des canons, nous gémissons en silence sur ces
@@ -3524,7 +3658,7 @@ target="_blank">Traduction de Daniel Py</a><br>
 le pivert<br>
 et le bruit de la hache"<br>
 <br>
-Date ?<br>
+Date&nbsp;?<br>
 <br>
 "le son d’une souris<br>
 marchant sur une assiette<br>
@@ -3534,7 +3668,7 @@ est froid"<br>
 href="https://www.librairie-gallimard.com/livre/9782070413065-haiku-anthologie-du-poeme-court-japonais-collectif/"
 target="_blank">Haiku - Anthologie du poème court japonais -
 Traduction (2002) de Corinne Atlan</a><br>
-Date ?<br>
+Date&nbsp;?<br>
 <br>
 "Si frais<br>
 le souffle de la cloche&nbsp;—<br>
@@ -3548,19 +3682,24 @@ Diderot</a><br>
 target="_blank">Discours sur la Poésie dramatique</a><br>
 1758<br>
 <br>
-"Qu'est-ce qu'il faut au poète ? Est-ce une nature brute ou cultivée,
-paisible ou troublée ? Préférera-t-il la beauté d'un jour pur et serein
+"Qu'est-ce qu'il faut au poète&nbsp;? Est-ce une nature brute ou
+cultivée,
+paisible ou troublée&nbsp;? Préférera-t-il la beauté d'un jour pur et
+serein
 à l'horreur d'une nuit obscure, où le sifflement interrompu des vents
 se mêle par intervalles au murmure sourd et continu d'un tonnerre
-éloigné, et où il voit l'éclair allumer le ciel sur sa tête ?
+éloigné, et où il voit l'éclair allumer le ciel sur sa tête&nbsp;?
 Préférera-t-il le spectacle d'une mer tranquille à celui des flots
-agités ? Le muet et froid aspect d'un palais, à la promenade parmi des
-ruines ? Un édifice construit, un espace planté de la main des hommes,
-au touffu d'une antique forêt, au creux ignoré d'une roche déserte ?
+agités&nbsp;? Le muet et froid aspect d'un palais, à la promenade parmi
+des
+ruines&nbsp;? Un édifice construit, un espace planté de la main des
+hommes,
+au touffu d'une antique forêt, au creux ignoré d'une roche
+déserte&nbsp;?
 Des nappes d'eau, des bassins, des cascades, à la vue d'une cataracte
 qui se brise en tombant à travers des rochers, et dont le bruit se fait
 entendre au loin du berger qui a conduit son troupeau dans la montagne,
-et qui l'écoute avec effroi ?"<br>
+et qui l'écoute avec effroi&nbsp;?"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -3573,14 +3712,14 @@ Martine Vallette-Hémery</a><br>
 "Le grondement de l’eau, le claquement des pièces sur l’échiquier, le
 murmure des pins, le chant des oiseaux, tous les sons s’unissent
 confusément. Peu après, un son différent, le heurt d’un bâton sur le
-sol, nous parvient des nuages ; c’est le vieux moine Huaiyuan qui
+sol, nous parvient des nuages&nbsp;; c’est le vieux moine Huaiyuan qui
 arrive en
 serrant contre lui un volumineux recueil de poèmes, pour me demander
 une préface. Alors, un autre son monte encore avec ampleur, ce sont nos
 voix qui psalmodient ces poèmes. Les chants de la nature et les voix
 des hommes se fondent en une musique nouvelle. Je n’imaginais pas que
 j’éprouverais, à contempler la cascade, un plaisir aussi fort. Ce
-Kiosque doit recéler quelque sortilège !”
+Kiosque doit recéler quelque sortilège&nbsp;!”
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -3628,12 +3767,13 @@ le rauque son des instruments rustiques qui les anime au travail&nbsp;;
 l’aimable et touchant tableau d’une allégresse générale qui semble en
 ce moment étendue sur la face de la terre&nbsp;; enfin le voile de
 brouillard que le soleil élève au matin comme une toile de théâtre pour
-découvrir à l’oeil un si charmant spectacle : tout conspire à lui
+découvrir à l’oeil un si charmant spectacle&nbsp;: tout conspire à lui
 donner un air de fête&nbsp;; et cette fête n’en devient que plus belle
 à la
 réflexion, quand on songe qu’elle est la seule où les hommes aient su
 joindre l’agréable à l’utile."<br>
-&nbsp;&nbsp;&nbsp; Légrefass : Sorte de foudre ou de grand tonneau du
+&nbsp;&nbsp;&nbsp; Légrefass&nbsp;: Sorte de foudre ou de grand tonneau
+du
 pays. </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -3669,7 +3809,7 @@ Livre VI<br>
 "Mes artères se mirent à battre d’une si grande force, que non
 seulement je sentais leur battement, mais que je l’entendais même, et
 surtout celui des carotides. Un grand bruit d’oreilles se joignit à
-cela, et ce bruit était triple ou plutôt quadruple, savoir : un
+cela, et ce bruit était triple ou plutôt quadruple, savoir&nbsp;: un
 bourdonnement grave et sourd, un murmure plus clair comme d’une eau
 courante, un sifflement très aigu et le battement que je viens de dire,
 et dont je pouvais aisément compter les coups sans me tâter le pouls ni
@@ -3696,9 +3836,10 @@ target="_blank">Salon de 1767 - Promenade Vernet</a><br>
 1767<br>
 <br>
 "&nbsp;&nbsp;&nbsp; La nuit dérobe les formes, donne de l’horreur aux
-bruits ; ne fût-ce
+bruits&nbsp;; ne fût-ce
 que celui d’une feuille, au fond d’une forêt, il met l’imagination en
-jeu ; l’imagination secoue vivement les entrailles ; tout s’exagère." <br>
+jeu&nbsp;; l’imagination secoue vivement les entrailles&nbsp;; tout
+s’exagère." <br>
 <br>
 "Les grands bruits ouïs au loin, la chute des eaux qu’on entend sans
 les voir, le silence, la solitude, le désert, les ruines, les cavernes,
@@ -3707,7 +3848,8 @@ intervalles, les coups d’une cloche interrompus et qui se font
 attendre, le cri des oiseaux nocturnes, celui des bêtes féroces en
 hiver, pendant la nuit, surtout s’il se mêle au murmure des vents, la
 plainte d’une femme qui accouche, toute plainte qui cesse et qui
-reprend, qui reprend avec éclat, et qui finit en s’éteignant ; il y a,
+reprend, qui reprend avec éclat, et qui finit en s’éteignant&nbsp;; il
+y a,
 dans toutes ces choses, je ne sais quoi de terrible, de grand et
 d’obscur." </div>
 <br>
@@ -3724,13 +3866,15 @@ target="_blank">Tome 5 Oiseaux - Discours sur la nature des oiseaux</a><br>
 <br>
 "J’ai souvent passé des jours entiers dans les forêts, où l’on est
 obligé de s’appeler de loin et d’écouter avec attention pour entendre
-le son du cor et la voix des chiens ou des hommes ; j’ai remarqué que,
+le son du cor et la voix des chiens ou des hommes&nbsp;; j’ai remarqué
+que,
 dans le temps de la plus grande chaleur du jour, c’est à dire depuis
 dix heures jusqu’à quatre, on ne peut entendre que d’assez près les
 mêmes voix, les mêmes sons que l’on entend de loin le matin, le soir,
 et surtout la nuit, dont le silence ne fait rien ici, parce qu’à
 l’exception des cris de quelques reptiles ou de quelques oiseaux
-nocturnes, il n’y avait pas le moindre bruit dans ces forêts ; j’ai de
+nocturnes, il n’y avait pas le moindre bruit dans ces forêts&nbsp;;
+j’ai de
 plus observé qu’à toutes les heures du jour et de la nuit on entendait
 plus loin en hiver par la gelée que par le plus beau temps de toute
 autre saison."
@@ -3747,17 +3891,20 @@ jamais</a><br>
 <br>
 "L’acoustique n’était pas moins miraculeuse. On avait su imiter tous
 les sons articulés de la voix humaine, du cri des animaux, du chant
-varié des oiseaux : on faisait jouer certains ressorts, &amp; l’on se
+varié des oiseaux&nbsp;: on faisait jouer certains ressorts, &amp; l’on
+se
 croyait tout-à-coup transporté dans une forêt sauvage. On entendait le
 rugissement des lions, des tigres &amp; des ours, qui semblaient se
 dévorer entre eux. L’oreille était déchirée, on eut dit que l’écho,
 plus formidable encore, répétait au loin ces sons discordants &amp;
 barbares. Mais voici que le chant des rossignols succédait à ces tons
 discordants. Sous leurs gosiers harmonieux, chaque particule d’air
-devenait mélodieuse ; l’oreille saisissait jusqu’aux frémissements de
+devenait mélodieuse&nbsp;; l’oreille saisissait jusqu’aux frémissements
+de
 leurs ailes amoureuses, &amp; ces sons flattés &amp; doux que le gosier
 de l’homme n’a jamais pu imiter qu’imparfaitement. À l’ivresse du
-plaisir se joignait la douce surprise : &amp; la volupté qui naissait
+plaisir se joignait la douce surprise&nbsp;: &amp; la volupté qui
+naissait
 de ce mélange heureux descendait dans tous les coeurs." </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -3783,11 +3930,13 @@ target="_blank">Supplément au voyage de Bougainville</a><br>
 <br>
 "« ... et que ces indignes étrangers n’entendent à leur départ que le
 flot qui mugit, et ne voient que l’écume dont sa fureur blanchit une
-rive déserte ! »<br>
+rive déserte&nbsp;! »<br>
 &nbsp;&nbsp;&nbsp; À peine eut-il achevé, que la foule des habitants
-disparut : un vaste silence régna dans toute l’étendue de l’île ; et
+disparut&nbsp;: un vaste silence régna dans toute l’étendue de
+l’île&nbsp;; et
 l’on n’entendit que le sifflement aigu des vents et le bruit sourd des
-eaux sur toute la longueur de la côte : on eût dit que l’air et la mer,
+eaux sur toute la longueur de la côte&nbsp;: on eût dit que l’air et la
+mer,
 sensibles à la voix du vieillard, se disposaient à lui obéir."<br>
 </div>
 <br>
@@ -3824,11 +3973,11 @@ Cinquième promenade <br>
 aiment à s’enivrer à loisir des charmes de la nature, &amp; à se
 recueillir dans un silence que ne trouble aucun autre bruit que le cri
 des aigles, le ramage entrecoupé de quelques oiseaux, &amp; le
-roulement des torrents qui tombent de la montagne !"<br>
+roulement des torrents qui tombent de la montagne&nbsp;!"<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Quand le soir approchoit je descendais des
 cimes de l’île &amp; j’allois volontiers m’asseoir au bord du lac sur
-la grève dans quelque asile caché ; là le bruit des vagues &amp;
+la grève dans quelque asile caché&nbsp;; là le bruit des vagues &amp;
 l’agitation de l’eau fixant mes sens &amp; chassant de mon ame toute
 autre agitation la plongeoient dans une rêverie délicieuse où la nuit
 me surprenoit souvent sans que je m’en fusse aperçu. Le flux &amp;
@@ -3841,7 +3990,8 @@ de penser."<br>
 Septième promenade <br>
 <br>
 "... j’entendis peu loin de moi un certain cliquetis que je crus
-reconnoître ; j’écoute : le même bruit se répete &amp; se multiplie.
+reconnoître&nbsp;; j’écoute&nbsp;: le même bruit se répete &amp; se
+multiplie.
 Surpris &amp; curieux je me leve, je perce à travers un fourré de
 broussailles du côté d’où venoit le bruit, &amp; dans une combe à vingt
 pas du lieu même où je croyois être parvenu le premier j’aperçois une
@@ -3866,14 +4016,18 @@ moins la portée de la voix humaine."<br>
 La fauvette à tête noire<br>
 <br>
 "La fauvette à tête noire est, de toutes les fauvettes, celle qui a le
-chant le plus agréable et le plus continu ; il tient un peu de celui du
+chant le plus agréable et le plus continu&nbsp;; il tient un peu de
+celui du
 rossignol, et l'on en jouit bien plus longtemps, car plusieurs semaines
 après que ce chantre du printemps s'est tu, l'on entend les bois
-résonner partout du chant de ces fauvettes ; leur voix est facile, pure
+résonner partout du chant de ces fauvettes&nbsp;; leur voix est facile,
+pure
 et légère, et leur chant s'exprime par une suite de modulations peu
-étendues, mais agréables, flexibles et nuancées ; ce chant semble tenir
-de la fraîcheur des lieux où il se fait entendre ; il en peint la
-tranquillité, il en exprime même le bonheur ; car les coeurs sensibles
+étendues, mais agréables, flexibles et nuancées&nbsp;; ce chant semble
+tenir
+de la fraîcheur des lieux où il se fait entendre&nbsp;; il en peint la
+tranquillité, il en exprime même le bonheur&nbsp;; car les coeurs
+sensibles
 n'entendent pas, sans une douce émotion, les accents inspirés par la
 nature aux êtres qu'elle rend heureux."<br>
 </div>
@@ -3891,7 +4045,7 @@ L'eau qui tombe à grand bruit.<br>
 Voici, venir l'orage,<br>
 Voici l'éclair qui luit.<br>
 <br>
-Entends-tu le tonnerre ?<br>
+Entends-tu le tonnerre&nbsp;?<br>
 Il roule en approchant.<br>
 Prends un abri bergère,<br>
 ... " </div>
@@ -3920,7 +4074,7 @@ la ville.</a><br>
 <br>
 "C’est le rendez-vous de tous les enrhumés, de tous les cracheurs, de
 tous les moucheurs, de tous les rousseurs, de tous les polissons qui
-aiment à entendre et à faire du bruit !" </div>
+aiment à entendre et à faire du bruit&nbsp;!" </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Jean-Baptiste_Mercier_Dupaty"
@@ -3933,23 +4087,26 @@ Lettre LII. A Tivoli.<br>
 <br>
 "&nbsp;&nbsp;&nbsp; J'aime ce bruit, qui ébranle mon ame, comme cette
 montagne. J'aime à écouter l'Anio. Il mugit, il tombe, il tone, il
-tombe ! La nuit ici n'a point de silence.<br>
+tombe&nbsp;! La nuit ici n'a point de silence.<br>
 &nbsp;&nbsp;&nbsp;&nbsp; Comme ce fleuve, en se précipitant, se brise
-tout entier en écume !"<br>
+tout entier en écume&nbsp;!"<br>
 <br>
 Lettre LIV. A Tivoli. <span style="font-style: italic;">La grande
 cascade</span>.<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Écoutons bien les tonnerres que roulent ces flots
-bondissans ; écoutons bien ce retentissement universel, et,
+bondissans&nbsp;; écoutons bien ce retentissement universel, et,
 tout-à-l'entour, ce silence. <br>
 &nbsp;&nbsp;&nbsp; Ces flots, cette hauteur, cet abîme, ce fracas, ces
 rocs pendans en précipice, les uns noircis par les siècles, d'autres
 verdis par de longues mousses, ceux-là hérissés de ronces et de plantes
-sauvages de toute espèce ; ces rayons égarés du soleil, qui se brisent,
-qui se jouent sur le roc, dans les eaux, parmi les fleurs ; ces oiseaux
+sauvages de toute espèce&nbsp;; ces rayons égarés du soleil, qui se
+brisent,
+qui se jouent sur le roc, dans les eaux, parmi les fleurs&nbsp;; ces
+oiseaux
 que le bruit et le vent des ondes effrayent et repoussent, dont on ne
-peut entendre la voix ; tout cela m'émeut, me trouble, m'enchante !"<br>
+peut entendre la voix&nbsp;; tout cela m'émeut, me trouble,
+m'enchante&nbsp;!"<br>
 <br>
 Lettre LVII. A Rome. <span style="font-style: italic;">Incendie</span>
 del borgo, <span style="font-style: italic;">par Raphaël</span>.<br>
@@ -3958,7 +4115,8 @@ del borgo, <span style="font-style: italic;">par Raphaël</span>.<br>
 causoit le plus d'horreur, c'étoit, dans les intervalles où le vent se
 taisoit, le silence. Alors, il en sortoit, de toutes parts, des soupirs
 étouffés, des gémissemens profonds, le bruissement de la flamme qui
-dévore, le fracas des édifices qui, de moment en moment, croulent : les
+dévore, le fracas des édifices qui, de moment en moment,
+croulent&nbsp;: les
 cris des mères."<br>
 </div>
 <br>
@@ -4005,22 +4163,25 @@ affreux, infernal.
 Toutes les rues sont embarrassées, toutes les voitures roulent en tous
 sens, volent aux différents spectacles ou se rendent aux promenades.
 Les cafés se remplissent.<br>
-&nbsp;&nbsp;&nbsp; À sept heures le calme recommence : calme profond
+&nbsp;&nbsp;&nbsp; À sept heures le calme recommence&nbsp;: calme
+profond
 &amp; presque
 universel. Tous les chevaux frappent en vain du pied le pavé. La ville
 est silencieuse, &amp; le tumulte paraît enchaîné par une main
 invisible.<br>
 ...<br>
-&nbsp;&nbsp;&nbsp; À neuf heures du soir le bruit recommence : c’est le
+&nbsp;&nbsp;&nbsp; À neuf heures du soir le bruit recommence&nbsp;:
+c’est le
 défilé des
-spectacles. Les maisons sont ébranlées par le roulis des voitures ;
+spectacles. Les maisons sont ébranlées par le roulis des
+voitures&nbsp;;
 mais ce bruit est passager.<br>
 ...<br>
 &nbsp;&nbsp;&nbsp; Le marteau du forgeron &amp; du maréchal-ferrant
 trouble quelquefois le
 sommeil du matin, pour les paresseux qui sont encore au lit. Si l’on en
 croyait nos Sybarites, on reléguerait hors des villes tous les artisans
-qui font frémir la lime mordante ; il ne serait plus permis au
+qui font frémir la lime mordante&nbsp;; il ne serait plus permis au
 chaudronnier de battre sa marmite, au charron de cercler la roue d’un
 fer durable, aux différentes professions qui courent les rues, d’élever
 ces voix aigres &amp; retentissantes qui se font entendre au sommet
@@ -4040,7 +4201,7 @@ target="_blank">Mimes d’un genre nouveau</a><br>
 bruit léger d’une mouche qui vole &amp; bourdonne, d’une porte qui se
 ferme &amp; de la clef qui tombe, d’un pot qui se casse. Vous entendez
 ensuite le chant de vingt religieuses, où vous distinguez les voix
-jeunes &amp; les voix cassées ; une procession, un enterrement que
+jeunes &amp; les voix cassées&nbsp;; une procession, un enterrement que
 coupe un embarras, la voix mesurée des prêtres &amp; la voix rauque des
 voituriers. L’oeil voit l’auteur qui crée tous ces tons différents,
 &amp; l’oreille s’étonne de leur vérité &amp; de leur précision.<br>
@@ -4048,7 +4209,8 @@ voituriers. L’oeil voit l’auteur qui crée tous ces tons différents,
 plusieurs
 personnages, pleure, rit, chante, sanglote, éternue, tousse, fait le
 sourd, le niais, l’aveugle, le goutteux. Chaque tableau passe comme un
-éclair ; ce sont des nuances fines, délicates, promptes, qui donnent à
+éclair&nbsp;; ce sont des nuances fines, délicates, promptes, qui
+donnent à
 sa physionomie des physionomies diverses, &amp; qui lui impriment une
 prodigieuse &amp; incroyable mobilité."<br>
 <br>
@@ -4061,14 +4223,14 @@ target="_blank">Rue Plâtriere</a><br>
 "&nbsp;&nbsp;&nbsp; Qui l’eût dit que J. J. Rousseau aurait passé les
 dix dernières années
 de sa vie dans les fanges &amp; le tumulte de la capitale, tandis que
-l’auteur de la Pucelle a vécu trente années sans y mettre le pied ?<br>
+l’auteur de la Pucelle a vécu trente années sans y mettre le pied&nbsp;?<br>
 &nbsp;&nbsp;&nbsp; Quoi, celui qui avait entendu le cri des aigles
 planants sur les forêts
 de sapin, le rugissement des torrents bleuâtres, lime sourde &amp;
 éternelle qui fend les rocs, creuse des vallons, nourrit les lacs &amp;
 les fleuves, est venu habiter un plancher étroit, resserré, où
 parvenaient sans cesse à son oreille les jurements des forts de la
-halle, &amp; les glapissements des crieuses de vieux chapeaux ! Et
+halle, &amp; les glapissements des crieuses de vieux chapeaux&nbsp;! Et
 Voltaire qui travaillait incessamment pour les petits soupers de Paris,
 demeurait au pied du mont Jura."<br>
 <br>
@@ -4082,9 +4244,10 @@ target="_blank">Rumeurs théâtrales</a><br>
 d’acclamations ou
 d’applaudissements. La première s’appelait <span
 style="font-style: italic;">bombi</span>, parce qu’ils imitaient le
-bourdonnement des abeilles ; la seconde était appelée <span
+bourdonnement des abeilles&nbsp;; la seconde était appelée <span
 style="font-style: italic;">imbrices</span>, parce qu’ils rendaient un
-son semblable au bruit que fait la pluie en tombant sur les tuiles ;
+son semblable au bruit que fait la pluie en tombant sur les
+tuiles&nbsp;;
 &amp; la troisième se nommait <span style="font-style: italic;">testæ</span>,
 parce qu’ils imitaient le son des coquilles &amp; des castagnettes.
 Tous ces applaudissements, comme les acclamations, se donnaient en
@@ -4121,18 +4284,19 @@ blés, et qui aime à s'élever à perte de vue, se fait entendre en l'air,
 lors même qu'on ne l'aperçoit plus. L'Hirondelle qui frise, en volant,
 les parois de nos maisons, et qui se repose sur nos cheminées, a un
 petit gazouillement doux, qui n'est point étourdissant, comme serait
-celui des oiseaux de bocages ; mais le Rossignol solitaire se fait ouïr
+celui des oiseaux de bocages&nbsp;; mais le Rossignol solitaire se fait
+ouïr
 à plus d'une demi-lieue. L'homme seul, de son côté, est attentif aux
 accents des oiseaux. Jamais le Cerf, qui verse des larmes sur ses
 propres malheurs, ne soupire à ceux de la plaintive Philomèle."<br>
 <br>
-"Les bruits mêmes des plantes ne sont pas à dédaigner ; car
+"Les bruits mêmes des plantes ne sont pas à dédaigner&nbsp;; car
 lorsqu'elles sont agitées par les vents, la plupart rendent des sons
 qui leur sont propres, et qui produisent des Convenances ou Contrastes
 fort agréables, avec les sites où elles ont coutume de naître. Aux
 Indes, les cannes creuses de Bambou, qui ombragent les rivages des
 fleuves, imitent, en se froissant les unes contre les autres, le
-gémissement des manoeuvres d'un vaisseau ; et les siliques du
+gémissement des manoeuvres d'un vaisseau&nbsp;; et les siliques du
 Caneficier
 agitées par le vent sur le haut d'une montagne, le tic-tac d'un moulin.
 Les feuilles mobiles des Peupliers font entendre, au milieu de nos
@@ -4146,32 +4310,39 @@ target="_blank">12e étude - Harmonies générales</a><br>
 <br>
 "Quelquefois un vieux Chêne élève au milieu d'eux ses larges bras
 dépouillés de feuilles, et immobiles. Comme un vieillard, il ne prend
-plus part aux agitations qui l'environnent ; il a vécu dans un autre
+plus part aux agitations qui l'environnent&nbsp;; il a vécu dans un
+autre
 siècle.<br>
 &nbsp;&nbsp;&nbsp; Cependant ces grands corps insensibles font entendre
 des bruits profonds et mélancoliques. Ce ne sont point des accents
 distincts, ce sont des murmures confus, comme ceux d'un peuple qui
 célèbre au loin une fête par des acclamations. Il n'y a point de voix
-dominantes ; ce sont des sons monotones, parmi lesquels se font
+dominantes&nbsp;; ce sont des sons monotones, parmi lesquels se font
 entendre des bruits sourds et profonds, qui nous jettent dans une
 tristesse pleine de douceur. C'est un fond de concerts qui fait
 ressortir les chants éclatants des oiseaux, comme la douce verdure est
 un fond de couleur, sur lequel se détache l'éclat des fleurs et des
 fruits.<br>
 &nbsp;&nbsp;&nbsp; Ce bruissement des prairies, ces gazouillements des
-bois ont des charmes que je préfère aux plus brillants accords ; mon
-âme s'y abandonne ; elle se berce avec les feuillages ondoyants des
-arbres ; elle s'élève avec leurs cimes vers les cieux ; elle se
+bois ont des charmes que je préfère aux plus brillants accords&nbsp;;
+mon
+âme s'y abandonne&nbsp;; elle se berce avec les feuillages ondoyants
+des
+arbres&nbsp;; elle s'élève avec leurs cimes vers les cieux&nbsp;; elle
+se
 transporte dans les temps qui les ont vus naître, et dans ceux qui les
-verront mourir ; ils étendent dans l'infini mon existence circonscrite
+verront mourir&nbsp;; ils étendent dans l'infini mon existence
+circonscrite
 et fugitive. Il me semble qu'ils me parlent, comme ceux de Dodone, un
-langage mystérieux ; ils me plongent dans d'ineffables rêveries, qui
+langage mystérieux&nbsp;; ils me plongent dans d'ineffables rêveries,
+qui
 souvent ont fait tomber de mes mains les livres des philosophes.
 Majestueuses forêts, paisibles solitudes, qui plus d'une fois avez
 calmé mes passions, puissent les cris de la guerre ne troubler jamais
-vos résonnantes clairières ! N'accompagnez de vos religieux murmures
+vos résonnantes clairières&nbsp;! N'accompagnez de vos religieux
+murmures
 que les chants des oiseaux, ou les doux entretiens des amis, qui
-viennent se reposer sous vos ombrages !"<br>
+viennent se reposer sous vos ombrages&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -4188,7 +4359,8 @@ href="https://archive.org/download/voyagedelapro04lap/voyagedelapro04lap.pdf"
 target="_blank">Tome 4</a><br>
 1797<br>
 <br>
-"Je n'ai jamais vu un souffle de vent rider la surface de cette eau ;
+"Je n'ai jamais vu un souffle de vent rider la surface de cette
+eau&nbsp;;
 elle n'est troublée que par la chute d'énormes morceaux de glace qui se
 détachent très fréquemment de cinq différents glaciers, et qui font, en
 tombant, un bruit qui retentit au loin dans les montagnes. L'air y est
@@ -4207,14 +4379,15 @@ target="_blank">Atala</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; Si tout est silence et repos dans les savanes de
 l'autre côté du
-fleuve, tout ici, au contraire, est mouvement et murmure : des coups de
+fleuve, tout ici, au contraire, est mouvement et murmure&nbsp;: des
+coups de
 bec contre le tronc des chênes, des froissement d'animaux qui marchent,
 broutent ou broient entre leurs dents les noyaux des fruits, des
 bruissements d'ondes, de faibles gémissements, de sourds meuglements,
 de doux roucoulements, remplissent ces déserts d'une tendre et sauvage
 harmonie. Mais quand une brise vient à animer ces solitudes, à balancer
 ces corps flottants, à confondre ces masses de blanc, d'azur, de vert,
-de rose, à mêler toutes les couleurs, à réunir tous les murmures ;
+de rose, à mêler toutes les couleurs, à réunir tous les murmures&nbsp;;
 alors
 il sort de tels bruits du fond des forêts, il se passe de telles choses
 aux yeux, que j'essaierais en vain de les décrire à ceux qui n'ont
@@ -4240,24 +4413,24 @@ dans l’asile des cavernes, tu me révèles à moi-même, et je vois se
 découvrir les merveilles secrètes cachées dans mon propre sein."<br>
 <br>
 "Vois ces arbres qui se pressent<br>
-Se froisser rapidement ;<br>
+Se froisser rapidement&nbsp;;<br>
 Vois ces rochers qui s’abaissent<br>
 Trembler dans leur fondement.<br>
 Partout le vent souffle et crie.<br>
 <br>
 Dans ces rocs, avec furie,<br>
-Se mêlent fleuve et ruisseau ;<br>
+Se mêlent fleuve et ruisseau&nbsp;;<br>
 J’entends là le bruit de l’eau,<br>
-Si cher à la rêverie !<br>
+Si cher à la rêverie&nbsp;!<br>
 Les soupirs, les voeux flottants,<br>
 Ce qu’on plaint, ce qu’on adore...<br>
 Et l’écho résonne encore<br>
 Comme la voix des vieux temps.<br>
 <br>
-<span style="font-style: italic;">Ou hou ! chou hou !</span>
-retentissent ;<br>
+<span style="font-style: italic;">Ou hou&nbsp;! chou hou&nbsp;!</span>
+retentissent&nbsp;;<br>
 Hérons et hiboux gémissent,<br>
-Mêlant leur triste chanson ; ..."<br>
+Mêlant leur triste chanson&nbsp;; ..."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -4273,15 +4446,17 @@ target="_blank">Frankenstein ou le Prométhée moderne - Traduction
 1818<br>
 <br>
 "Je pensais au Switzerland, si peu semblable à ce cap désolé et
-effrayant ; ... à ses beaux lacs qui réfléchissent un ciel pur et azuré
+effrayant&nbsp;; ... à ses beaux lacs qui réfléchissent un ciel pur et
+azuré
 ; et au bruit de leurs vagues agitées par les vents, égal au plus à
 celui d’un enfant qui joue, en comparaison des mugissements du vaste
 Océan."<br>
 <br>
-"J’entendis un craquement dans la mer ; ce bruit, qui croissait à
+"J’entendis un craquement dans la mer&nbsp;; ce bruit, qui croissait à
 mesure que les eaux roulaient et grossissaient sous moi, devenait à
 tout moment plus menaçant et plus terrible. J’avançai, mais en vain. Le
-vent s’éleva ; la mer rugit ; et, semblable à un fort tremblement de
+vent s’éleva&nbsp;; la mer rugit&nbsp;; et, semblable à un fort
+tremblement de
 terre, se fendit, et éclata avec un bruit affreux et effrayant."<br>
 </div>
 <br>
@@ -4299,12 +4474,12 @@ target="_blank">mélodie de André Messager</a><br>
 1824<br>
 <br>
 "Un réseau d'ombres emprisonne <br>
-Les prés, les champs et la forêt ;<br>
+Les prés, les champs et la forêt&nbsp;;<br>
 L'azur pâlit, le vent frissonne, <br>
 La lune à l'orient paraît.<br>
 <br>
 Un grillon de sa chanson vive<br>
-Lutine le ruisseau qui dort :<br>
+Lutine le ruisseau qui dort&nbsp;:<br>
 Un clapotement bat la rive,<br>
 Un bruit léger de l'onde sort.<br>
 <br>
@@ -4325,7 +4500,7 @@ C'est là qu’il faut s’asseoir, c’est là qu'il faut entendre<br>
 Les airs lointains d'un Cor mélancolique et tendre.<br>
 <br>
 Souvent un voyageur, lorsque l'air est sans bruit,<br>
-De cette voix d’airain fait retentir la nuit ;<br>
+De cette voix d’airain fait retentir la nuit&nbsp;;<br>
 A ses chants cadencés autour de lui se mêle<br>
 L'harmonieux grelot du jeune agneau qui bêle.<br>
 <br>
@@ -4362,16 +4537,19 @@ target="_blank">La Mer du Nord - Traduction (1847) de Gérard de Nerval</a><br>
 <br>
 Salut à la mer<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Les flots s’agitaient et mugissaient ; le soleil
-versait sur la mer ses clartés roses ; des volées de mouettes
-s’enfuyaient effarouchées en poussant des cris aigus ; les chevaux
-piaffaient ; les boucliers résonnaient d’un cliquetis joyeux. Comme un
+"&nbsp;&nbsp;&nbsp; Les flots s’agitaient et mugissaient&nbsp;; le
+soleil
+versait sur la mer ses clartés roses&nbsp;; des volées de mouettes
+s’enfuyaient effarouchées en poussant des cris aigus&nbsp;; les chevaux
+piaffaient&nbsp;; les boucliers résonnaient d’un cliquetis joyeux.
+Comme un
 chant de victoire, retentissait alors le cri des fils de Hellas, la
-reine des flots : Thalatta ! Thalatta !<br>
+reine des flots&nbsp;: Thalatta&nbsp;! Thalatta&nbsp;!<br>
 ... et j’entends le tendre soupir des arbres chargés d’une neige
 parfumée, et les jeunes fleurs me regardent avec leurs yeux odorants et
 bariolés, et l’atmosphère pleure et bruit, et respire et sourit, et
-dans l’azur du ciel les oiseaux chantent : Thalatta ! Thalatta !"<br>
+dans l’azur du ciel les oiseaux chantent&nbsp;: Thalatta&nbsp;!
+Thalatta&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -4387,7 +4565,7 @@ fixaient sur les
 siens. Tout à coup ils comprirent un certain bruit qui depuis quelque
 temps frappait leur oreille sans attirer leur attention."<br>
 <br>
-"Le moindre bruit attirait son attention ; mais peu à peu tous les
+"Le moindre bruit attirait son attention&nbsp;; mais peu à peu tous les
 bruits cessèrent. Ce parfait silence, en le laissant tout entier à
 lui-même, lui parut ajouter encore à l’horreur de sa position.
 L’extrême fatigue lui procurait-elle un instant de demi-repos, le
@@ -4403,7 +4581,7 @@ target="_blank">Voyage en Italie</a><br>
 1827<br>
 <br>
 "Nous, il nous faut des fenêtres sur des rues, sur des marchés et des
-carrefours. Tout ce qui s’agite et fait du bruit nous plaît ; le
+carrefours. Tout ce qui s’agite et fait du bruit nous plaît&nbsp;; le
 recueillement, la gravité, le silence, nous ennuient."<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Je retrouve ici ce silence absolu que j’ai observé
@@ -4412,7 +4590,8 @@ dans les forêts de l’Amérique, lorsque, retenant mon haleine, je
 n’entendais que le bruit de mes artères dans mes tempes et le battement
 de mon coeur. Quelquefois seulement des bouffées de vent, tombant du
 haut du cône au fond du cratère, mugissent dans mes vêtements ou
-sifflent dans mon bâton ; j’entends aussi rouler quelques pierres que
+sifflent dans mon bâton&nbsp;; j’entends aussi rouler quelques pierres
+que
 mon guide fait fuir sous ses pas en gravissant les cendres. Un écho
 confus, semblable au frémissement du métal ou du verre, prolonge le
 bruit de la chute, et puis tout se tait. Comparez ce silence de mort
@@ -4425,14 +4604,16 @@ pins, le bruit des torrents qui tombent dans les glaciers, par
 intervalle la chute de l’avalanche, et quelquefois le sifflement de la
 marmotte effrayée qui a vu l’épervier dans la nue.<br>
 <br>
-"Je vous dirai plus : j’ai été importuné du bruit des eaux, de ce bruit
+"Je vous dirai plus&nbsp;: j’ai été importuné du bruit des eaux, de ce
+bruit
 qui m’a tant de fois charmé dans les forêts américaines. Je me souviens
 encore du plaisir que j’éprouvais lorsque, la nuit, au milieu du
 désert, mon bûcher à demi éteint, mon guide dormant, mes chevaux
 paissant à quelque distance, j’écoutais la mélodie des eaux et des
 vents dans la profondeur des bois. Ces murmures, tantôt plus forts,
 tantôt plus faibles, croissant et décroissant à chaque instant, me
-faisaient tressaillir ; chaque arbre était pour moi une espèce de lyre
+faisaient tressaillir&nbsp;; chaque arbre était pour moi une espèce de
+lyre
 harmonieuse dont les vents tiraient d’ineffables accords." </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -4465,7 +4646,7 @@ De la nuit.<br>
 Elle brame<br>
 Comme une âme<br>
 Qu’une flamme<br>
-Toujours suit !
+Toujours suit&nbsp;!
 </div>
 <br>
 <div style="margin-left: 100px;">La voix plus haute<br>
@@ -4481,15 +4662,15 @@ Au bout d’un flot.
 <div style="margin-left: 80px;">La rumeur approche.<br>
 L’écho la redit.<br>
 C’est comme la cloche<br>
-D’un couvent maudit ;<br>
+D’un couvent maudit&nbsp;;<br>
 Comme un bruit de foule,<br>
 Qui tonne et qui roule,<br>
 Et tantôt s’écroule,<br>
 Et tantôt grandit.
 </div>
 <br>
-<div style="margin-left: 60px;">Dieu ! la voix sépulcrale<br>
-Des Djinns !... Quel bruit ils font !<br>
+<div style="margin-left: 60px;">Dieu&nbsp;! la voix sépulcrale<br>
+Des Djinns&nbsp;!... Quel bruit ils font&nbsp;!<br>
 Fuyons sous la spirale<br>
 De l’escalier profond.<br>
 Déjà s’éteint ma lampe,<br>
@@ -4499,7 +4680,7 @@ Monte jusqu’au plafond.
 </div>
 <br>
 <div style="margin-left: 40px;">C’est l’essaim des Djinns qui passe,<br>
-Et tourbillonne en sifflant !<br>
+Et tourbillonne en sifflant&nbsp;!<br>
 Les ifs, que leur vol fracasse,<br>
 Craquent comme un pin brûlant.<br>
 Leur troupeau, lourd et rapide,<br>
@@ -4508,43 +4689,44 @@ Semble un nuage livide<br>
 Qui porte un éclair au flanc.
 </div>
 <br>
-<div style="margin-left: 20px;">Ils sont tout près ! — Tenons fermée<br>
+<div style="margin-left: 20px;">Ils sont tout près&nbsp;! — Tenons
+fermée<br>
 Cette salle, où nous les narguons.<br>
-Quel bruit dehors ! Hideuse armée<br>
-De vampires et de dragons !<br>
+Quel bruit dehors&nbsp;! Hideuse armée<br>
+De vampires et de dragons&nbsp;!<br>
 La poutre du toit descellée<br>
 Ploie ainsi qu’une herbe mouillée,<br>
 Et la vieille porte rouillée<br>
-Tremble, à déraciner ses gonds !
+Tremble, à déraciner ses gonds&nbsp;!
 </div>
 <br>
-Cris de l’enfer ! voix qui hurle et qui pleure !<br>
+Cris de l’enfer&nbsp;! voix qui hurle et qui pleure&nbsp;!<br>
 L’horrible essaim, poussé par l’aquilon,<br>
-Sans doute, ô ciel ! s’abat sur ma demeure.<br>
+Sans doute, ô ciel&nbsp;! s’abat sur ma demeure.<br>
 Le mur fléchit sous le noir bataillon.<br>
 La maison crie et chancelle penchée,<br>
 Et l’on dirait que, du sol arrachée,<br>
 Ainsi qu’il chasse une feuille séchée,<br>
-Le vent la roule avec leur tourbillon !<br>
+Le vent la roule avec leur tourbillon&nbsp;!<br>
 <br>
-<div style="margin-left: 20px;">Prophète ! si ta main me sauve<br>
+<div style="margin-left: 20px;">Prophète&nbsp;! si ta main me sauve<br>
 De ces impurs démons des soirs,<br>
 J’irai prosterner mon front chauve<br>
-Devant tes sacrés encensoirs !<br>
+Devant tes sacrés encensoirs&nbsp;!<br>
 Fais que sur ces portes fidèles<br>
 Meure leur souffle d’étincelles,<br>
 Et qu’en vain l’ongle de leurs ailes<br>
-Grince et crie à ces vitraux noirs !
+Grince et crie à ces vitraux noirs&nbsp;!
 </div>
 <br>
-<div style="margin-left: 40px;">Ils sont passés ! — Leur cohorte<br>
+<div style="margin-left: 40px;">Ils sont passés&nbsp;! — Leur cohorte<br>
 S’envole, et fuit, et leurs pieds<br>
 Cessent de battre ma porte<br>
 De leurs coups multipliés.<br>
 L’air est plein d’un bruit de chaînes,<br>
 Et dans les forêts prochaines<br>
 Frissonnent tous les grands chênes,<br>
-Sous leur vol de feu pliés !
+Sous leur vol de feu pliés&nbsp;!
 </div>
 <br>
 <div style="margin-left: 60px;">De leurs ailes lointaines<br>
@@ -4558,7 +4740,7 @@ Sur le plomb d’un vieux toit.
 </div>
 <br>
 <div style="margin-left: 80px;">D’étranges syllabes<br>
-Nous viennent encor ;<br>
+Nous viennent encor&nbsp;;<br>
 Ainsi, des arabes<br>
 Quand sonne le cor,<br>
 Un chant sur la grève<br>
@@ -4570,8 +4752,8 @@ Fait des rêves d’or.
 <div style="margin-left: 100px;">Les Djinns funèbres,<br>
 Fils du trépas,<br>
 Dans les ténèbres<br>
-Pressent leurs pas ;<br>
-Leur essaim gronde :<br>
+Pressent leurs pas&nbsp;;<br>
+Leur essaim gronde&nbsp;:<br>
 Ainsi, profonde,<br>
 Murmure une onde<br>
 Qu’on ne voit pas.
@@ -4580,7 +4762,7 @@ Qu’on ne voit pas.
 <div style="margin-left: 120px;">Ce bruit vague<br>
 Qui s’endort,<br>
 C’est la vague<br>
-Sur le bord ;<br>
+Sur le bord&nbsp;;<br>
 C’est la plainte,<br>
 Presque éteinte,<br>
 D’une sainte<br>
@@ -4589,9 +4771,9 @@ Pour un mort.
 <br>
 <div style="margin-left: 140px;">On doute<br>
 La nuit...<br>
-J’écoute : —<br>
+J’écoute&nbsp;: —<br>
 Tout fuit,<br>
-Tout passe ;<br>
+Tout passe&nbsp;;<br>
 L’espace<br>
 Efface<br>
 Le bruit.
@@ -4605,12 +4787,12 @@ target="_blank">Eugène-François Vidocq</a><br>
 target="_blank">Mémoires de Vidocq Tome 2</a><br>
 1828<br>
 <br>
-"Bientôt nous entendîmes aller et venir les portes ; c’est un
+"Bientôt nous entendîmes aller et venir les portes&nbsp;; c’est un
 mouvement, un bruit inconcevables, c’est une servante qui se plaint en
 termes grossiers d’une familiarité indécente, ce sont des éclats d’un
-rire bruyant ; des bouteilles s’entrechoquent. Les plats, les
+rire bruyant&nbsp;; des bouteilles s’entrechoquent. Les plats, les
 assiettes, les verres remués précipitamment, le tournebroche qu’on
-remonte, concourent à ce charivari ; l’argenterie résonne, et des
+remonte, concourent à ce charivari&nbsp;; l’argenterie résonne, et des
 jurons anglais et français, jetés pêle-mêle au milieu du vacarme, font
 retentir les airs." </div>
 <br>
@@ -4665,8 +4847,10 @@ Edouard-Auguste Spoll</a><br>
 1830<br>
 <br>
 "... ces voix semblaient s’élever, non en plein air, mais dans une
-chambre, et les murs en renvoyaient l’écho ; on entendait trépider les
-vitres sous l’effort du vent ; l’oscillation régulière du balancier
+chambre, et les murs en renvoyaient l’écho&nbsp;; on entendait trépider
+les
+vitres sous l’effort du vent&nbsp;; l’oscillation régulière du
+balancier
 d’une horloge et le bruit que font les morceaux de coke embrasé,
 tombant d’eux-mêmes dans le cendrier, donnaient l’apparence de la
 réalité à cette scène dont le tableau se déroulait à ses yeux." </div>
@@ -4698,19 +4882,19 @@ target="_blank">Premières Poésies</a><br>
 <a href="https://fr.wikisource.org/wiki/Le_Coin_du_feu" target="_blank">Le
 coin du feu</a><br>
 <br>
-"Que la pluie à déluge au long des toits ruisselle !<br>
+"Que la pluie à déluge au long des toits ruisselle&nbsp;!<br>
 Que l’orme du chemin penche, craque et chancelle<br>
-Au gré du tourbillon dont il reçoit le choc !<br>
-Que du haut des glaciers l’avalanche s’écroule !<br>
+Au gré du tourbillon dont il reçoit le choc&nbsp;!<br>
+Que du haut des glaciers l’avalanche s’écroule&nbsp;!<br>
 Que le torrent aboie au fond du gouffre, et roule<br>
-Avec ses flots fangeux de lourds quartiers de roc !<br>
+Avec ses flots fangeux de lourds quartiers de roc&nbsp;!<br>
 <br>
-Qu’il gèle ! et qu’à grand bruit, sans relâche, la grêle<br>
-De grains rebondissants fouette la vitre frêle !<br>
-Que la bise d’hiver se fatigue à gémir !<br>
-Qu’importe ? n’ai-je pas un feu clair dans mon âtre,<br>
+Qu’il gèle&nbsp;! et qu’à grand bruit, sans relâche, la grêle<br>
+De grains rebondissants fouette la vitre frêle&nbsp;!<br>
+Que la bise d’hiver se fatigue à gémir&nbsp;!<br>
+Qu’importe&nbsp;? n’ai-je pas un feu clair dans mon âtre,<br>
 Sur mes genoux un chat qui se joue et folâtre,<br>
-Un livre pour veiller, un fauteuil pour dormir ?"<br>
+Un livre pour veiller, un fauteuil pour dormir&nbsp;?"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -4723,7 +4907,7 @@ href="https://ru.wikisource.org/wiki/%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_
 target="_blank">Евгений Онегин</a><br>
 <a href="https://fr.wikipedia.org/wiki/Eug%C3%A8ne_On%C3%A9guine"
 target="_blank">Eugène Onéguine</a><br>
-cité dans : Montage 1938 dans : <a
+cité dans&nbsp;: Montage 1938 dans&nbsp;: <a
 href="https://pdfcoffee.com/qdownload/eisenstein-le-film-sa-forme-son-sens-pdf-free.html"
 target="_blank">Le Film, sa forme, son sens </a>de Sergueï Eisenstein<br>
 1831<br>
@@ -4731,10 +4915,10 @@ target="_blank">Le Film, sa forme, son sens </a>de Sergueï Eisenstein<br>
 "Le théâtre est bondé, les loges scintillent<br>
 Les stalles s'agitent, le parterre gronde<br>
 Les galeries applaudissent et trépignent, impatientes.<br>
-Le rideau bruit comme il s'élève ;<br>
+Le rideau bruit comme il s'élève&nbsp;;<br>
 Une lumière magique jouant autour d'elle,<br>
 L’enchantement des archets dociles,<br>
-Une foule de nymphes autour d’elle, — enfin !<br>
+Une foule de nymphes autour d’elle, — enfin&nbsp;!<br>
 Istomina sur ses pointes..."<br>
 </div>
 <br>
@@ -4748,14 +4932,14 @@ target="_blank">Les feuilles d’automne</a><br>
 <br>
 Pan<br>
 <br>
-"Allez dans les forêts, allez dans les vallées !<br>
-Faites-vous un concert des notes isolées !<br>
+"Allez dans les forêts, allez dans les vallées&nbsp;!<br>
+Faites-vous un concert des notes isolées&nbsp;!<br>
 Cherchez dans la nature, étalée à vos yeux,<br>
 Soit que l’hiver l'attriste ou que l’été l’égaye,<br>
-Le mot mystérieux que chaque voix bégaye ;<br>
-Écoutez ce que dit la foudre dans les cieux !<br>
+Le mot mystérieux que chaque voix bégaye&nbsp;;<br>
+Écoutez ce que dit la foudre dans les cieux&nbsp;!<br>
 ...<br>
-Enivrez-vous de tout ! enivrez-vous, poètes,<br>
+Enivrez-vous de tout&nbsp;! enivrez-vous, poètes,<br>
 Des gazons, des ruisseaux, des feuilles inquiètes,<br>
 Du voyageur de nuit dont on entend la voix,<br>
 De ces premières fleurs dont février s’étonne,<br>
@@ -4777,33 +4961,37 @@ target="_blank">Second Faust - Traduction (1850) de Gérard de Nerval</a><br>
 soleil.<br>
 </div>
 Ariel.<br>
-<div style="margin-left: 40px;">Écoutez, écoutez ! La tempête des Heures<br>
-Résonne déjà pour les oreilles des esprits ;<br>
+<div style="margin-left: 40px;">Écoutez, écoutez&nbsp;! La tempête des
+Heures<br>
+Résonne déjà pour les oreilles des esprits&nbsp;;<br>
 ﻿&nbsp;&nbsp;&nbsp; Déjà le nouveau jour est né.<br>
-Les portes du rocher grincent en ronflant ;<br>
+Les portes du rocher grincent en ronflant&nbsp;;<br>
 Les roues de Phébus craquent en roulant.<br>
-Quel bruissement la lumière apporte !<br>
-C’est le bruit du tambour, le son de la trompette ;<br>
-L’oeil sourcille et l’oreille s’étonne ;<br>
+Quel bruissement la lumière apporte&nbsp;!<br>
+C’est le bruit du tambour, le son de la trompette&nbsp;;<br>
+L’oeil sourcille et l’oreille s’étonne&nbsp;;<br>
 ﻿&nbsp;&nbsp;&nbsp; On ne peut ouïr l’inouï.<br>
 Cachez-vous dans les couronnes de fleurs.<br>
-Plus avant, plus avant ; restez tranquilles<br>
-Dans les rochers, sous les feuillages ;<br>
+Plus avant, plus avant&nbsp;; restez tranquilles<br>
+Dans les rochers, sous les feuillages&nbsp;;<br>
 Si ce bruit vous frappait, vous en resteriez sourds."<br>
 </div>
 <br>
 "Le choeur.<br>
 <div style="margin-left: 40px;">... nous écoutons et prêtons l’oreille
-à chaque son, le chant des oiseaux, les bruits des roseaux ; que cela
+à chaque son, le chant des oiseaux, les bruits des roseaux&nbsp;; que
+cela
 soit la voix formidable de Pan, notre réponse est toute prête. Si le
-vent souffle, nous soufflons aussi en réponse ; s’il tonne, nos
-tonnerres roulent et redoublent effroyablement ; trois fois, dix fois,
+vent souffle, nous soufflons aussi en réponse&nbsp;; s’il tonne, nos
+tonnerres roulent et redoublent effroyablement&nbsp;; trois fois, dix
+fois,
 nous y répondons."<br>
 </div>
 <br>
 "Le choeur.<br>
 <div style="margin-left: 40px;">... aussitôt tout s’anime encore, et
-chaque feuillage remue ; un bruit sourd se fait entendre de cep à cep.
+chaque feuillage remue&nbsp;; un bruit sourd se fait entendre de cep à
+cep.
 Des corbeilles craquent, des seaux clapotent, des hottes gémissent de
 toutes parts vers la grande cuve, pour la danse vigoureuse des
 vignerons."<br>
@@ -4822,10 +5010,11 @@ déterrer sa valise d’écorce, et elle s’assit
 dessus, silencieuse, tremblante, écoutant le vent qui sifflait, la
 vague qui râlait en mourant à ses pieds, et la satanite qui gémissait
 d’une voix aigre dans les grandes algues marines pendues aux parois des
-rochers ; mais tous ces bruits étaient dominés par les battements de
+rochers&nbsp;; mais tous ces bruits étaient dominés par les battements
+de
 son coeur, qui résonnaient dans ses oreilles comme le son d’une cloche
 funèbre."<br>
-&nbsp;&nbsp;&nbsp; satanite : espèce de <a
+&nbsp;&nbsp;&nbsp; satanite&nbsp;: espèce de <a
 href="https://fr.wikipedia.org/wiki/Hydrobatidae" target="_blank">pétrel-tempête</a><br>
 </div>
 <br>
@@ -4847,7 +5036,7 @@ Metzengerstein<br>
 lacérées, qu’il mordait d’outre en outre dans l’intensité de sa
 terreur. En un instant, le choc des sabots retentit avec un bruit aigu
 et perçant, plus haut que le mugissement des flammes et le glapissement
-du vent ; — un instant encore, et, franchissant d’un seul bond la
+du vent&nbsp;; — un instant encore, et, franchissant d’un seul bond la
 grande porte et le fossé, le coursier s’élança sur les escaliers
 branlants du palais et disparut avec son cavalier dans le tourbillon de
 ce feu chaotique."<br>
@@ -4869,12 +5058,12 @@ sans entendre d’autre bruit que le vol d’un merle effarouché à votre
 approche, ou le saut d’une petite grenouille verte et brillante comme
 une émeraude, qui dormait dans son hamac de joncs entrelacés. Ce fossé
 lui-même renferme tout un monde d’habitants, toute une forêt de
-végétations ; son eau limpide court sans bruit en s’épurant sur la
+végétations&nbsp;; son eau limpide court sans bruit en s’épurant sur la
 glaise, et caresse mollement des bordures de cresson, de baume et
-d’hépatiques ; les fontinales, les longues herbes appelées <span
+d’hépatiques&nbsp;; les fontinales, les longues herbes appelées <span
 style="font-style: italic;">rubans d’eau</span>, les mousses
 aquatiques pendantes et chevelues, tremblent incessamment dans ses
-petits remous silencieux ; ..."<br>
+petits remous silencieux&nbsp;; ..."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -4886,7 +5075,7 @@ target="_blank">Les voix intérieures</a><br>
 Une nuit qu'on entendait la mer sans la voir<br>
 1836<br>
 <br>
-"Quels sont ces bruits sourds ?<br>
+"Quels sont ces bruits sourds&nbsp;?<br>
 Ecoutez vers l'onde<br>
 Cette voix profonde<br>
 Qui pleure toujours<br>
@@ -4907,7 +5096,7 @@ target="_blank">Incompatibilité</a><br>
 <br>
 "... <br>
 On rencontre un lac sombre encaissé dans l’abîme<br>
-Que forment quelques pics désolés et neigeux ;<br>
+Que forment quelques pics désolés et neigeux&nbsp;;<br>
 L’eau, nuit et jour, y dort dans un repos sublime,<br>
 Et n’interrompt jamais son silence orageux.<br>
 <br>
@@ -4989,7 +5178,8 @@ navire le Beagle de 1831 à 1836 - Traduction (1875) de Edmond Barbier</a><br>
 "Un étrange mélange de bruit et de silence règne dans toutes les
 parties couvertes du bois. Les insectes font un tel bruit, qu’on peut
 les entendre du vaisseau qui a jeté l’ancre à plusieurs centaines de
-mètres de la côte ; cependant, à l’intérieur de la forêt, il semble
+mètres de la côte&nbsp;; cependant, à l’intérieur de la forêt, il
+semble
 régner un silence universel."<br>
 <br>
 "... une bécasse solitaire fait entendre son cri plaintif. Le
@@ -5008,11 +5198,13 @@ grande distance, le bruit des pierres qui se heurtent les unes contre
 les autres, et cela nuit et jour et sur tout le parcours du torrent.
 Quelle éloquence pour le géologue que ce bruit triste et uniforme de
 milliers et de milliers de pierres se heurtant les unes contre les
-autres et se précipitant toutes dans la même direction ! Malgré soi, ce
+autres et se précipitant toutes dans la même direction&nbsp;! Malgré
+soi, ce
 spectacle vous fait penser au temps, on se dit que la minute qui vient
-de s’écouler est perdue à jamais ! L’Océan, n’est-ce pas l’éternité
+de s’écouler est perdue à jamais&nbsp;! L’Océan, n’est-ce pas
+l’éternité
 pour ces pierres, et chaque note de cette musique sauvage n’est-elle
-pas le signe que chacune d’elles a fait un pas vers sa destinée ?"
+pas le signe que chacune d’elles a fait un pas vers sa destinée&nbsp;?"
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -5022,9 +5214,11 @@ target="_blank">La Chartreuse de Parme</a><br>
 1839<br>
 <br>
 "L’imagination est touchée par le son lointain de la cloche de quelque
-petit village caché sous les arbres : ces sons portés sur les eaux qui
+petit village caché sous les arbres&nbsp;: ces sons portés sur les eaux
+qui
 les adoucissent prennent une teinte de douce mélancolie et de
-résignation, et semblent dire à l’homme : La vie s’enfuit, ne te montre
+résignation, et semblent dire à l’homme&nbsp;: La vie s’enfuit, ne te
+montre
 donc point si difficile envers le bonheur qui se présente, hâte-toi de
 jouir."<br>
 <br>
@@ -5050,7 +5244,7 @@ long des rivages, et l’on entendait de temps en temps le bruit d’une
 branche qui, agitée par le vent, en touchait une autre. Aucun des sons
 appartenant à la vie ne se faisait plus entendre. Une fois, à la
 vérité, Pathfinder avait cru entendre le hurlement d’un loup dans le
-lointain, car il y en avait qui rôdaient dans cette forêt ; mais
+lointain, car il y en avait qui rôdaient dans cette forêt&nbsp;; mais
 c’était un son douteux et momentané et qui pouvait n’être que l’effet
 de l’imagination. Cependant quand il recommanda le silence à ses
 compagnons, son oreille toujours vigilante venait d’entendre le bruit
@@ -5101,7 +5295,7 @@ style="font-style: italic;">Djinns</span> me revenait en mémoire.<br>
 Tout fuit.<br>
 On doute,<br>
 La nuit,<br>
-Tout passe ;<br>
+Tout passe&nbsp;;<br>
 L’espace<br>
 Efface<br>
 Le bruit.
@@ -5122,7 +5316,8 @@ turent. Puis le pagès, pour se rendormir apparemment, se mit à réciter
 son rosaire d’une voix lugubre, qui, à mesure que le sommeil venait et
 se dissipait, s’éteignait ou se ranimait comme le murmure lointain des
 vagues. De temps en temps encore les cochons laissaient échapper un cri
-sauvage ; le pagès élevait alors la voix sans interrompre sa prière, et
+sauvage&nbsp;; le pagès élevait alors la voix sans interrompre sa
+prière, et
 les dociles animaux, calmés par un <span style="font-style: italic;">Ora
 pro nobis</span> ou un <span style="font-style: italic;">Ave Maria</span>
 prononcé d’une certaine façon, se taisaient aussitôt. Quant à l’enfant,
@@ -5153,7 +5348,8 @@ Une descente dans le Maelstrom<br>
 <br>
 "Pendant que le vieil homme parlait, j’eus la perception d’un bruit
 très fort et qui allait croissant, comme le mugissement d’un immense
-troupeau de buffles dans une prairie d’Amérique ; et, au moment même,
+troupeau de buffles dans une prairie d’Amérique&nbsp;; et, au moment
+même,
 je vis ce que les marins appellent le caractère <span
 style="font-style: italic;">clapoteux</span> de la mer se changer
 rapidement en un courant qui se faisait vers l’est."<br>
@@ -5240,7 +5436,7 @@ le feuillage immobile des grands arbres exotiques.<br>
 &nbsp;&nbsp;&nbsp; Involontairement, on parlait à voix basse dans ce
 jardin, on y
 entendait à peine le bruit léger des pas et le frôlement des robes de
-satin ; cet air à la fois léger, tiède et embaumé des mille suaves
+satin&nbsp;; cet air à la fois léger, tiède et embaumé des mille suaves
 senteurs des plantes aromatiques, cette musique vague, lointaine,
 jetaient tous les sens dans une douce et molle quiétude."<br>
 <br>
@@ -5324,13 +5520,15 @@ perpétuel des milliards de papillons dont les ailes bruissaient comme
 des éventails. De gigantesques fleurs au calice de cristal, d’énormes
 passeroses, des lis d’or et d’argent montaient et s’épanouissaient
 autour de moi avec une crépitation pareille à celle des bouquets de
-feux d’artifices. Mon ouïe s’était prodigieusement développée ;
+feux d’artifices. Mon ouïe s’était prodigieusement développée&nbsp;;
 j’entendais le bruit des couleurs. Des sons verts, rouges, bleus,
 jaunes, m’arrivaient par ondes parfaitement distinctes. Un verre
 renversé, un craquement de fauteuil, un mot prononcé bas, vibraient et
-retentissaient en moi comme des roulements de tonnerre ; ma propre voix
+retentissaient en moi comme des roulements de tonnerre&nbsp;; ma propre
+voix
 me semblait si forte que je n’osais parler, de peur de renverser les
-murailles ou de me faire éclater comme une bombe ; plus de cinq cents
+murailles ou de me faire éclater comme une bombe&nbsp;; plus de cinq
+cents
 pendules me chantaient l’heure de leurs voix flûtées, cuivrées,
 argentines. Chaque objet effleuré rendait une note d’harmonica ou de
 harpe éolienne. Je nageais dans un océan de sonorité où flottaient
@@ -5366,9 +5564,10 @@ style="font-style: italic;">bel oignon</span> et la
 <span style="font-style: italic;">violett' qu'embaum'</span>, la motte
 à brûler, la mort-aux-rats, <span style="font-style: italic;">l'z'hann'tons</span>
 (pour un liard), l'assourdissant coco (<span style="font-style: italic;">à
-la fraîch', qui veut boire ?</span>),
+la fraîch', qui veut boire&nbsp;?</span>),
 mais par-dessus tout, les vieux chapeaux, les vieux bas, les vieux
-souliers à vendre, clament et bruissent de toutes parts : voix aiguës
+souliers à vendre, clament et bruissent de toutes parts&nbsp;: voix
+aiguës
 ou
 graves, soudaines ou lentement prolongées, jeunes et perçantes, ou
 cassées, vieilles et raboteuses."
@@ -5416,11 +5615,12 @@ désert, comme les éclats de ses rugissements sourds, qui parfois
 échappent avec sa respiration du fond de sa poitrine, accompagnent bien
 le bruit de la houle qui monte, gronde, mugit et vient se briser, comme
 un désespoir éternel et impuissant, contre les rochers sur lesquels est
-bâti ce château sombre et orgueilleux !"<br>
+bâti ce château sombre et orgueilleux&nbsp;!"<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Enfin elle entendit le grincement des grilles qu’on
 ouvrait, le bruit
-des bottes et des éperons retentit par les escaliers ; il se faisait un
+des bottes et des éperons retentit par les escaliers&nbsp;; il se
+faisait un
 grand murmure de voix qui allaient se rapprochant, et au milieu
 desquelles il lui semblait entendre prononcer son nom.<br>
 &nbsp;&nbsp;&nbsp; Tout à coup elle jeta un grand cri de joie et
@@ -5460,26 +5660,29 @@ Corbeau</a><br>
 <tbody>
 <tr>
 <td style="width: 50%; text-align: left; vertical-align: top;">Traduction
-(1853) de Charles Baudelaire : <br>
+(1853) de Charles Baudelaire&nbsp;: <br>
 <br>
 "&nbsp;&nbsp;&nbsp; Et
 le soyeux, triste et vague bruissement des rideaux pourprés me
 pénétrait, me remplissait de terreurs fantastiques, inconnues pour moi
-jusqu’à ce jour ; si bien qu’enfin, pour apaiser le battement de mon
-cœur, je me dressai, répétant : « C’est quelque visiteur qui sollicite
+jusqu’à ce jour&nbsp;; si bien qu’enfin, pour apaiser le battement de
+mon
+cœur, je me dressai, répétant&nbsp;: « C’est quelque visiteur qui
+sollicite
 l’entrée à la porte de ma chambre, quelque visiteur attardé sollicitant
-l’entrée à la porte de ma chambre ; — c’est cela même, et rien de
+l’entrée à la porte de ma chambre&nbsp;; — c’est cela même, et rien de
 plus.&nbsp;»" </td>
 <td style="width: 50%; text-align: left; vertical-align: top;">Traduction
-(1875) de Stéphane Mallarmé : <br>
+(1875) de Stéphane Mallarmé&nbsp;: <br>
 <br>
 "&nbsp;&nbsp;&nbsp; Et de la soie l’incertain et triste bruissement en
 chaque rideau
 purpural me traversait — m’emplissait de fantastiques terreurs
-pas senties encore : si bien que, pour calmer le battement de mon cœur,
+pas senties encore&nbsp;: si bien que, pour calmer le battement de mon
+cœur,
 je demeurais maintenant à répéter « C’est quelque visiteur qui
 sollicite l’entrée, à la porte de ma chambre — quelque visiteur
-qui sollicite l’entrée, à la porte de ma chambre ; c’est cela et
+qui sollicite l’entrée, à la porte de ma chambre&nbsp;; c’est cela et
 rien de plus.&nbsp;»" </td>
 </tr>
 </tbody>
@@ -5514,7 +5717,7 @@ target="_blank">La Mare au diable</a><br>
 recommença à parcourir le bois en appelant Pierre de toutes ses forces,
 et en sifflant, faisant claquer son fouet, cassant les branches pour
 remplir la forêt du bruit de sa marche, écoutant ensuite si quelque
-voix lui répondait ; mais il n’entendait que la cloche des vaches
+voix lui répondait&nbsp;; mais il n’entendait que la cloche des vaches
 éparses dans les taillis, et le cri sauvage des porcs qui se
 disputaient la glandée."
 </div>
@@ -5528,7 +5731,8 @@ target="_blank">
 Le Comte de Monte-Cristo</a><br>
 1846<br>
 <br>
-"... presque au même instant un bruit sourd retentit dans l'escalier ;
+"... presque au même instant un bruit sourd retentit dans
+l'escalier&nbsp;;
 le
 retentissement d'un pas pesant, une rumeur confuse de voix mêlées à un
 cliquetis d'armes couvrirent les exclamations des convives, si
@@ -5536,7 +5740,8 @@ bruyantes qu'elles fussent, et attirèrent l'attention générale, qui se
 manifesta à l'instant même par un silence inquiet.<br>
 &nbsp;&nbsp;&nbsp; Le bruit s'approcha
 :
-trois coups retentirent dans le panneau de la porte ; chacun regarda
+trois coups retentirent dans le panneau de la porte&nbsp;; chacun
+regarda
 son
 voisin d'un air étonné."<br>
 <br>
@@ -5560,7 +5765,8 @@ les charmilles, de
 ses pieds faisant crier le sable... "<br>
 <br>
 "Villefort, de son cabinet, entendit les bruits successifs qui
-constituent pour ainsi dire la vie de la maison : les portes mises en
+constituent pour ainsi dire la vie de la maison&nbsp;: les portes mises
+en
 mouvement, le tintement de la sonnette de Mme de Villefort qui appelait
 sa femme de chambre, les premiers cris de l’enfant, qui se levait
 joyeux comme on se lève d’habitude à cet âge.<br>
@@ -5578,7 +5784,8 @@ target="_blank"> Splendeurs et misères des courtisanes</a><br>
 "Certaines portes entrebâillées se mettent à rire aux éclats. Il tombe
 dans l’oreille de ces paroles que Rabelais prétend s’être gelées et qui
 fondent. Des ritournelles sortent d’entre les pavés. Le bruit n’est pas
-vague, il signifie quelque chose : quand il est rauque, c’est une voix
+vague, il signifie quelque chose&nbsp;: quand il est rauque, c’est une
+voix
 ; mais s’il ressemble à un chant, il n’a plus rien d’humain, il
 approche du sifflement. Il part souvent des coups de sifflet. Enfin les
 talons de botte ont je ne sais quoi de provoquant et de moqueur. Cet
@@ -5619,7 +5826,8 @@ des porcelaines, au moment où l’on apportait les rafraîchissements dans
 le salon. Quelquefois même, lorsque la porte s’ouvrait, le murmure
 interrompu de la conversation arrivait jusqu’à moi."<br>
 <br>
-"... le château changea d’aspect : il ne fut plus silencieux comme une
+"... le château changea d’aspect&nbsp;: il ne fut plus silencieux comme
+une
 église&nbsp;; toutes les heures on entendait frapper à la porte, tirer
 la
 sonnette ou traverser la salle. Des voix nouvelles résonnaient
@@ -5659,7 +5867,7 @@ encore absent du feuillage estival qui, autour de la Grange, étouffe la
 musique de l’eau quand les arbres ont revêtu leur parure. À Hurle-Vent,
 on entendait toujours cette musique dans les jours calmes qui suivaient
 un grand dégel ou une période de pluie continue. Et c’est à Hurle-Vent
-que Catherine pensait en écoutant : si tant est qu’elle pensât ou
+que Catherine pensait en écoutant&nbsp;: si tant est qu’elle pensât ou
 qu’elle écoutât, car elle avait ce vague et lointain regard dont j’ai
 déjà parlé, qui n’exprimait aucune perception des choses matérielles ni
 par l’oreille ni par les yeux."<br>
@@ -5699,9 +5907,12 @@ vigoureux étalon bondit."<br>
 <br>
 "... de loin, on entendit le bruit des rames battant contre les flancs
 de la carène.<br>
-... les bancs du navire craquèrent, ses courbes frissonnèrent ; les
-avirons en bois de sorbier grincèrent ; leurs manches caquetèrent comme
-des gelinottes, leurs palettes crièrent comme des coqs de bruyères ;
+... les bancs du navire craquèrent, ses courbes frissonnèrent&nbsp;;
+les
+avirons en bois de sorbier grincèrent&nbsp;; leurs manches caquetèrent
+comme
+des gelinottes, leurs palettes crièrent comme des coqs de
+bruyères&nbsp;;
 la proue chanta comme un cygne, la poupe croassa comme un corbeau, les
 supports des rames gloussèrent comme des oies."<br>
 <br>
@@ -5750,7 +5961,7 @@ Au bruit des carillons qui chantent dans la brume.<br>
 Bienheureuse la cloche au gosier vigoureux<br>
 Qui, malgré sa vieillesse, alerte et bien portante,<br>
 Jette fidèlement son cri religieux,<br>
-Ainsi qu’un vieux soldat qui veille sous la tente !"<br>
+Ainsi qu’un vieux soldat qui veille sous la tente&nbsp;!"<br>
 <br>
 LIX Spleen<br>
 1851<br>
@@ -5761,7 +5972,7 @@ Aux pâles habitants du voisin cimetière<br>
 Et la mortalité sur les faubourgs brumeux.<br>
 <br>
 Mon chat sur le carreau cherchant une litière<br>
-Agite sans repos son corps maigre et galeux ;<br>
+Agite sans repos son corps maigre et galeux&nbsp;;<br>
 L’âme d’un vieux poète erre dans la gouttière<br>
 Avec la triste voix d’un fantôme frileux.<br>
 <br>
@@ -5836,7 +6047,8 @@ Préface de Auguste Dietrich<br>
 "A Scutari, ville turque de 80.000 âmes, défense absolue aux cochers de
 faire claquer leur fouet et d’échanger entre eux les aménités dont les
 nôtres sont si prodigues, aux camelots et marchands ambulants
-d’annoncer à grands cris leurs objets à vendre ; dans cette enceinte
+d’annoncer à grands cris leurs objets à vendre&nbsp;; dans cette
+enceinte
 privilégiée, point de trompes d’autos beuglant aux carrefours, point de
 bruits de ferrailles tressautant sur le pavé, point de monologues ou de
 chansons d'ivrognes.<br>
@@ -5844,12 +6056,14 @@ chansons d'ivrognes.<br>
 Sur le bruit et le vacarme<br>
 <br>
 "Les coups de marteau, les aboiements des chiens et les cris d’enfants
-sont épouvantables ; mais le véritable meurtrier de la pensée est le
+sont épouvantables&nbsp;; mais le véritable meurtrier de la pensée est
+le
 claquement du fouet. Son rôle est d’anéantir chaque bon moment de
 réflexion que tout être humain peut avoir par hasard çà et là. Si, pour
 exciter les bêtes de trait, il n’existait pas d’autre moyen que ce
 bruit, le plus abominable de tous, il serait excusable. Mais tout au
-contraire : ce maudit claquement de fouet, loin d’être nécessaire, ne
+contraire&nbsp;: ce maudit claquement de fouet, loin d’être nécessaire,
+ne
 sert à rien."<br>
 <br>
 <a
@@ -5927,7 +6141,8 @@ profonde et silencieuse entend quelquefois, sous l’effort du vent qui
 se lève, un gémissement se produire, ainsi le monde a des voix qui
 sortent de ses générations, et chacun de nous, enfant perdu de la
 foule, peut écouter dans sa pensée le bruit de ses pères et de ses
-contemporains. Quel est-il ? Est-ce une plainte ? est-ce un cantique ?
+contemporains. Quel est-il&nbsp;? Est-ce une plainte&nbsp;? est-ce un
+cantique&nbsp;?
 Dites-le-moi vous-mêmes, vous, partie de ce monde, dites-moi le son que
 rend la vie dans le secret de votre conscience."<br>
 </div>
@@ -5966,7 +6181,8 @@ bois, telle part du bruit que les éléments avaient reprise, modulée,
 répétée en écho de vallée en vallée. L’écho, jusqu’à un certain point,
 est un bruit original, d’où sa magie et son charme. Ce n’est pas
 simplement une répétition de ce qui valait la peine d’être répété dans
-la cloche, mais en partie la voix du bois ; les mêmes mots et notes
+la cloche, mais en partie la voix du bois&nbsp;; les mêmes mots et
+notes
 vulgaires chantés par une nymphe des bois."<br>
 </div>
 <br>
@@ -5988,13 +6204,15 @@ target="_blank">Livre IV</a><br>
 cité qui venaient comme un râle expirant se mêler aux bruits rustiques
 du faubourg. Dès que le jour paraissait, les bruits du couvent
 s’éveillaient et couvraient fièrement ces mourantes clameurs. Nos coqs
-se mettaient à chanter, nos cloches sonnaient matines ; les merles du
-jardin répétaient à satiété leur phrase matinale ; puis les voix
+se mettaient à chanter, nos cloches sonnaient matines&nbsp;; les merles
+du
+jardin répétaient à satiété leur phrase matinale&nbsp;; puis les voix
 monotones des religieuses psalmodiaient l’office et montaient jusqu’à
 moi à travers les couloirs et les mille fissures de la masure sonore.
 Les pourvoyeurs de la maison élevaient dans la cour, située en
 précipice au dessous de moi, des voix rauques et rudes qui
-contrastaient avec celles des nonnes ; et enfin l’appel strident de
+contrastaient avec celles des nonnes&nbsp;; et enfin l’appel strident
+de
 l’éveilleuse Marie-Josèphe courant de chambre en chambre et faisant
 grincer les verrous des dortoirs, mettait fin à ma contemplation
 auditive."
@@ -6011,7 +6229,7 @@ target="_blank">Les Fleurs du mal (1857)</a><br>
 LXVII Le crépuscule du soir<br>
 <br>
 "On entend çà et là les cuisines siffler,<br>
-Les théâtres glapir, les orchestres ronfler ;"
+Les théâtres glapir, les orchestres ronfler&nbsp;;"
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -6030,7 +6248,7 @@ s’éloignaient, le roulement des
 charrettes, le tumulte des voix, le jappement des chiens sur le pont
 des navires."<br>
 <br>
-"Les avirons carrés sonnaient entre les tolets de fer ; et cela
+"Les avirons carrés sonnaient entre les tolets de fer&nbsp;; et cela
 marquait dans le silence comme un battement de métronome, tandis qu’à
 l’arrière, la bauce qui traînait ne discontinuait pas son petit
 clapotement doux dans l’eau."<br>
@@ -6071,9 +6289,11 @@ bruit de fenêtre, un
 frou-frou de robe, et chaque fois je me lève en sursaut, j’écoute comme
 un voleur... "<br>
 <br>
-"... le cri de la caille, de l’autre côté de l’étang ; la voix d’un
-homme qui passe sur la grande route ; le bruit léger, presque
-imperceptible, que font deux vieux bouleaux en se frôlant ; la chanson
+"... le cri de la caille, de l’autre côté de l’étang&nbsp;; la voix
+d’un
+homme qui passe sur la grande route&nbsp;; le bruit léger, presque
+imperceptible, que font deux vieux bouleaux en se frôlant&nbsp;; la
+chanson
 d’un moustique qui s’est glissé sous ma couverture, près de mon oreille
 ; ..."<br>
 </div>
@@ -6101,9 +6321,9 @@ Les choses où le son se mêle à la lumière."<br>
 XLIII Harmonie du soir<br>
 <br>
 "Voici venir les temps où vibrant sur sa tige<br>
-Chaque fleur s'évapore ainsi qu'un encensoir ;<br>
-Les sons et les parfums tournent dans l'air du soir ;<br>
-Valse mélancolique et langoureux vertige !"<br>
+Chaque fleur s'évapore ainsi qu'un encensoir&nbsp;;<br>
+Les sons et les parfums tournent dans l'air du soir&nbsp;;<br>
+Valse mélancolique et langoureux vertige&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -6118,9 +6338,11 @@ target="_blank">Обломов</a><br>
 target="_blank">Oblomov - Traduction (1877) de Piotr Artamov</a><br>
 1859<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Ni arbre ni eau, rien ne remue ; sur le village et
+"&nbsp;&nbsp;&nbsp; Ni arbre ni eau, rien ne remue&nbsp;; sur le
+village et
 les champs plane un
-silence que rien ne trouble : on dirait que tout est mort. Dans le vide
+silence que rien ne trouble&nbsp;: on dirait que tout est mort. Dans le
+vide
 résonne au loin la voix humaine.<br>
 &nbsp;&nbsp;&nbsp; À quarante mètres on distingue le vol et le
 bourdonnement du hanneton,
@@ -6151,7 +6373,7 @@ target="_blank">À Travers Chants</a><br>
 <br>
 À MM. les membres de l’Académie des beaux-arts de l’Institut<br>
 <br>
-"Nuit paisible et sereine !<br>
+"Nuit paisible et sereine&nbsp;!<br>
 La lune, douce reine<br>
 Qui plane en souriant,<br>
 L’insecte des prairies<br>
@@ -6160,22 +6382,22 @@ En secret bruissant,<br>
 &nbsp;&nbsp;&nbsp; Philomèle,<br>
 &nbsp;&nbsp;&nbsp; Qui mêle<br>
 Au murmure du bois<br>
-Les splendeurs de sa voix ;<br>
+Les splendeurs de sa voix&nbsp;;<br>
 &nbsp;&nbsp;&nbsp; L’hirondelle<br>
 &nbsp;&nbsp;&nbsp; Fidèle<br>
 Caressant sous nos toits<br>
-Sa nichée en émois ;<br>
+Sa nichée en émois&nbsp;;<br>
 Dans sa coupe de marbre<br>
 Ce jet d’eau retombant<br>
-&nbsp;&nbsp;&nbsp; Écumant ;<br>
+&nbsp;&nbsp;&nbsp; Écumant&nbsp;;<br>
 L’ombre de ce grand arbre<br>
 En spectre se mouvant<br>
-&nbsp;&nbsp;&nbsp; Sous le vent ;<br>
+&nbsp;&nbsp;&nbsp; Sous le vent&nbsp;;<br>
 &nbsp;&nbsp;&nbsp; Harmonies<br>
 &nbsp;&nbsp;&nbsp; Infinies,<br>
 Que vous avez d’attraits<br>
 Et de charmes secrets<br>
-Pour les âmes attendries !"<br>
+Pour les âmes attendries&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -6209,30 +6431,38 @@ Demailly</a><br>
 caressant le bronze pour qu'il soit le murmure confus d'une foule, le
 glas lointain d'un tocsin, le bruit sourd, la nuit, d'une capitale dont
 les pavés se lèvent... et tantôt je le flagelle pour qu'il rugisse et
-tonne... Tu as déjà vu un gong : un fond de casserole où Jupiter aurait
-caché ses foudres, n'est-ce pas ?"<br>
+tonne... Tu as déjà vu un gong&nbsp;: un fond de casserole où Jupiter
+aurait
+caché ses foudres, n'est-ce pas&nbsp;?"<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Je suis triste, et j'entends sur le marbre d'une
 cheminée tomber une à une avec un bruit sourd, - une chute à voix
-basse, - les feuilles d'un gros bouquet de pivoines ; - et au-dessus et
+basse, - les feuilles d'un gros bouquet de pivoines&nbsp;; - et
+au-dessus et
 au-dessous de ma chambre des éclats de rire de femmes."<br>
 <br>
-"Dans le silence qui bourdonne, un bruit tombe goutte à goutte : c'est
-le ruisseau qui coule le long des chanlattes ; ou bien un glouglou
+"Dans le silence qui bourdonne, un bruit tombe goutte à goutte&nbsp;:
+c'est
+le ruisseau qui coule le long des chanlattes&nbsp;; ou bien un glouglou
 monte dans les cannelles de bois d'où bave une mousse rose où le soleil
 jette un rubis. C'est le raisin foulé qui fait du vin. - Ainsi, dans le
 bourdonnement du sang, dans l'ivresse du cerveau, l'idée foulée fait un
 livre." <br>
 <br>
 "Nous avions la sonnette, qui participait de l'homme, la sonnette, le
-premier mouvement d'une visite ! une chanson familière, un peu fêlée,
-qui vous criait de la porte : retour ! amour ! le vieil ami ou la jeune
-Madeleine !... Nous avons le timbre, un bruit anglican, mécanique et
+premier mouvement d'une visite&nbsp;! une chanson familière, un peu
+fêlée,
+qui vous criait de la porte&nbsp;: retour&nbsp;! amour&nbsp;! le vieil
+ami ou la jeune
+Madeleine&nbsp;!... Nous avons le timbre, un bruit anglican, mécanique
+et
 net, qui n'a pas de pouls, qui ne dit rien, qui sonne comme un rasoir
-coupe ! la détente d'un ressort de cuivre qui tombe dans le vide de
-votre attente, de votre coeur, de vos espérances : ça fera une parfaite
-sonnette de phalanstère ! L'humanité des choses s'en va, monsieur,
-c'est un grand signe !..."<br>
+coupe&nbsp;! la détente d'un ressort de cuivre qui tombe dans le vide
+de
+votre attente, de votre coeur, de vos espérances&nbsp;: ça fera une
+parfaite
+sonnette de phalanstère&nbsp;! L'humanité des choses s'en va, monsieur,
+c'est un grand signe&nbsp;!..."<br>
 <br>
 "Comme cette heure voilée qui entre sans bruit à la fin du jour dans un
 atelier, endormant lentement le mur, le bruit des tons, l'éclair des
@@ -6267,23 +6497,24 @@ href="https://fr.wikisource.org/wiki/Les_Paradis_artificiels/Un_mangeur_d%E2%80%
 target="_blank">Un mangeur d’opium - II Confessions préliminaires</a><br>
 <br>
 "La maison était vaste, et l’absence de meubles et de tapisseries la
-rendait plus sonore ; le fourmillement des rats remplissait de bruit
+rendait plus sonore&nbsp;; le fourmillement des rats remplissait de
+bruit
 les salles et l’escalier."<br>
 <br>
 <a
 href="https://fr.wikisource.org/wiki/Les_Paradis_artificiels/Un_mangeur_d%E2%80%99opium/VII"
 target="_blank">Un mangeur d’opium - VII Chagrins d’enfance</a><br>
 <br>
-"... et pendant qu’immobile il la regardait, un vent solennel s’éleva
-et se mit à souffler violemment, « le vent le plus mélancolique,
-dit-il, que j’aie jamais entendu. » Bien des fois, depuis lors, pendant
-les journées d’été, au moment où le soleil est le plus chaud, il a ouï
-s’élever le même vent, « enflant sa même voix profonde, solennelle,
-memnonienne, religieuse. » C’est, ajoute-t-il, le seul symbole de
-l’éternité qu’il soit donné à l’oreille humaine de percevoir. Et trois
-fois dans sa vie il a entendu le même son, dans les mêmes
-circonstances, entre une fenêtre ouverte et le cadavre d’une personne
-morte un jour d’été."
+"... et pendant qu’immobile il la regardait, un vent solennel
+s’éleva et se mit à souffler violemment, « le vent le plus
+mélancolique, dit-il, que j’aie jamais entendu. » Bien des fois, depuis
+lors, pendant les journées d’été, au moment où le soleil est le plus
+chaud, il a ouï s’élever le même vent, « enflant sa même voix profonde,
+solennelle, memnonienne, religieuse. » C’est, ajoute-t-il, le seul
+symbole de l’éternité qu’il soit donné à l’oreille humaine de
+percevoir. Et trois fois dans sa vie il a entendu le même son, dans les
+mêmes circonstances, entre une fenêtre ouverte et le cadavre d’une
+personne morte un jour d’été."
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -6296,10 +6527,12 @@ target="_blank">La Mer</a><br>
 "Elle grinçait d'écume blanche, et comme d'exécrables sourires, à
 la
 férocité des laves qui, sans pitié, la brisaient. C'étaient des bruits
-insensés, absurdes ; jamais rien de suivi ; c'étaient des tonnerres
+insensés, absurdes&nbsp;; jamais rien de suivi&nbsp;; c'étaient des
+tonnerres
 discordants, de si aigres sifflements comme ceux des machines à vapeur,
 qu'on se bouchait les oreilles. Abasourdi d'un spectacle qui hébétait
-tous les sens, j'essayai de me ravoir ;&nbsp; m'appuyant bien à un mur
+tous les sens, j'essayai de me ravoir&nbsp;;&nbsp; m'appuyant bien à un
+mur
 qui rentrait et n'eût pas permis à la furieuse de me prendre, je
 compris mieux ce tapage. Rude et courte était la lame, et le plus dur
 du combat tenait à cette côte étrange, découpée si sèchement, à ces
@@ -6336,14 +6569,14 @@ Ce bruit mystérieux sonne comme un départ."<br>
 <br>
 LXXIX Obsession<br>
 <br>
-"Grands bois, vous m’effrayez comme des cathédrales ;<br>
-Vous hurlez comme l’orgue ; et dans nos coeurs maudits,<br>
+"Grands bois, vous m’effrayez comme des cathédrales&nbsp;;<br>
+Vous hurlez comme l’orgue&nbsp;; et dans nos coeurs maudits,<br>
 Chambres d’éternel deuil où vibrent de vieux râles,<br>
 Répondent les échos de vos <span style="font-style: italic;">De
 profundis</span>.<br>
 <br>
-Je te hais, Océan ! tes bonds et tes tumultes,<br>
-Mon esprit les retrouve en lui ; ce rire amer<br>
+Je te hais, Océan&nbsp;! tes bonds et tes tumultes,<br>
+Mon esprit les retrouve en lui&nbsp;; ce rire amer<br>
 De l’homme vaincu, plein de sanglots et d’insultes,<br>
 Je l’entends dans le rire énorme de la mer."<br>
 <br>
@@ -6396,7 +6629,8 @@ cuirasses, le cliquetis des sabres, et une sorte de grand souffle
 farouche. Il y eut un silence redoutable, puis, subitement, une longue
 file de bras levés brandissant des sabres apparut au-dessus de la
 crête, et les casques, et les trompettes, et les étendards, et trois
-mille têtes à moustaches grises criant : vive l’empereur&nbsp;! toute
+mille têtes à moustaches grises criant&nbsp;: vive l’empereur&nbsp;!
+toute
 cette
 cavalerie déboucha sur le plateau, et ce fut comme l’entrée d’un
 tremblement de terre."<br>
@@ -6427,9 +6661,10 @@ cours, arrivaient jusqu’à lui."<br>
 <br>
 "Il y avait à peine au loin quelques rares roulements de voitures. On
 écoutait, sur le pas des portes, les rumeurs, les cris, les tumultes,
-les bruits sourds et indistincts, des choses dont on disait : <span
+les bruits sourds et indistincts, des choses dont on disait&nbsp;: <span
 style="font-style: italic;">C’est la
-cavalerie</span>, ou : <span style="font-style: italic;">Ce sont des
+cavalerie</span>, ou&nbsp;: <span style="font-style: italic;">Ce sont
+des
 caissons qui galopent</span>, les clairons, les
 tambours, la fusillade, et surtout ce lamentable tocsin de Saint-Merry.
 On attendait le premier coup de canon."<br>
@@ -6482,7 +6717,7 @@ bruit d’ailes."<br>
 "Quoique l’heure fût avancée, il entendait vaguement bruire autour de
 lui ce murmure sourd d’une grande ville qui, de même que l’Océan, ne se
 tait jamais alors même qu’elle semble reposer. C’était le pas d’un
-cheval, le roulement d’un carrosse s’éteignant dans le lointain ;
+cheval, le roulement d’un carrosse s’éteignant dans le lointain&nbsp;;
 quelque chanson d’ivrogne attardé, quelque cliquetis de rapières
 froissées l’une contre l’autre, un cri de passant assailli par les
 tire-laine du Pont-Neuf, un hurlement de chien perdu ou toute autre
@@ -6519,11 +6754,13 @@ target="_blank">Chapters on language</a><br>
 "La légende estonienne...<br>
 Le dieu du chant, Wannemunne, descendit sur le Domberg, où se dresse un
 bois sacré, et là, il joua et chanta. Toutes les créatures furent
-invitées à l’écouter, et chacune apprit un fragment de ce son céleste ;
+invitées à l’écouter, et chacune apprit un fragment de ce son
+céleste&nbsp;;
 le bois qui écoutait apprit son bruissement, le ruisseau son grondement
 ; le vent capta et apprit à faire écho aux notes les plus aiguës, et
 les oiseaux, au prélude du chant. Les poissons sortirent la tête hors
-de l’eau jusqu’aux yeux, mais laissèrent leurs oreilles sous l’eau ;
+de l’eau jusqu’aux yeux, mais laissèrent leurs oreilles sous
+l’eau&nbsp;;
 ils virent les mouvements de la bouche du dieu et les imitèrent, mais
 restèrent muets. Seul l’homme saisit tout cela, et c’est pourquoi son
 chant pénètre jusqu’au plus profond du cœur et s’élève jusqu’aux
@@ -6571,7 +6808,7 @@ XCVII Le Jet d’eau<br>
 "Ô toi, que la nuit rend si belle,<br>
 Qu’il m’est doux, penché vers tes seins,<br>
 D’écouter la plainte éternelle<br>
-Qui sanglote dans les bassins !<br>
+Qui sanglote dans les bassins&nbsp;!<br>
 Lune, eau sonore, nuit bénie,<br>
 Arbres qui frissonnez autour,<br>
 Votre pure mélancolie<br>
@@ -6585,10 +6822,11 @@ Hugo</a><br>
 target="_blank">Les Travailleurs de la mer</a><br>
 1866<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Le vaste trouble des solitudes a une gamme ;
+"&nbsp;&nbsp;&nbsp; Le vaste trouble des solitudes a une gamme&nbsp;;
 crescendo redoutable
 : le grain, la rafale, la bourrasque, l’orage, la tourmente, la
-tempête, la trombe ; les sept cordes de la lyre des vents, les sept
+tempête, la trombe&nbsp;; les sept cordes de la lyre des vents, les
+sept
 notes de l’abîme.<br>
 ...<br>
 Les vents courent, volent, s’abattent, finissent, recommencent,
@@ -6633,15 +6871,19 @@ target="_blank">Crime et Châtiment - Traduction (1944) de Léon
 Brodovikov</a><br>
 1866<br>
 <br>
-"Soudain Raskolnikov se mit à trembler comme une feuille : il avait
-reconnu la voix de celui qui criait ainsi : c’était celle d’Ilia
-Pètrovitch : c’était lui qui battait la logeuse ! Il lui donnait des
+"Soudain Raskolnikov se mit à trembler comme une feuille&nbsp;: il
+avait
+reconnu la voix de celui qui criait ainsi&nbsp;: c’était celle d’Ilia
+Pètrovitch&nbsp;: c’était lui qui battait la logeuse&nbsp;! Il lui
+donnait des
 coups de pied, cognait sa tête contre les marches — on l’entendait
-distinctement aux bruits, aux cris, aux chocs ! Qu’est-ce donc ? Le
-monde a-t-il chaviré ? On entend, à tous les étages, dans tout
-l’escalier, s’amasser la foule ; on entend des voix, des exclamations ;
+distinctement aux bruits, aux cris, aux chocs&nbsp;! Qu’est-ce
+donc&nbsp;? Le
+monde a-t-il chaviré&nbsp;? On entend, à tous les étages, dans tout
+l’escalier, s’amasser la foule&nbsp;; on entend des voix, des
+exclamations&nbsp;;
 les gens montent, bruyants, claquent des portes, accourent. « Mais pour
-quelle raison, pourquoi ? ... »" </div>
+quelle raison, pourquoi&nbsp;? ... »" </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Michel_Honor%C3%A9_Vincelot"
@@ -6674,20 +6916,20 @@ Le Remous<br>
 "Tout se tait maintenant dans la ville, et les rues<br>
 Ne retentissent plus sous les lourds tombereaux.<br>
 Le gain du jour compté, victimes et bourreaux<br>
-S'endorment en rêvant aux richesses accrues ;<br>
+S'endorment en rêvant aux richesses accrues&nbsp;;<br>
 Plus de lampe qui luise à travers les carreaux.<br>
 <br>
 Tous dorment en rêvant aux richesses lointaines.<br>
-On n'entend plus tinter le métal des comptoirs ;<br>
+On n'entend plus tinter le métal des comptoirs&nbsp;;<br>
 Parfois, dans le silence, un pas sur les trottoirs<br>
 Sonne, et se perd au sein des rumeurs incertaines.<br>
-Tout est désert : marchés, théâtres, abattoirs.<br>
+Tout est désert&nbsp;: marchés, théâtres, abattoirs.<br>
 <br>
 Tout bruit se perd au fond d'une rumeur qui roule.<br>
 Seul, aux abords vivants des gares, par moment,<br>
 Hurle en déchirant l'air un aigu sifflement.<br>
 La nuit règne. Son ombre étreint comme une foule.<br>
-— Oh ! Ces millions d'yeux sous le noir firmament."<br>
+— Oh&nbsp;! Ces millions d'yeux sous le noir firmament."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -6714,10 +6956,11 @@ target="_blank">Correspondance générale, Volume IX</a>&nbsp; p487<br>
 1867<br>
 <br>
 "Une
-chose m’a frappé. C’est le profond silence qui règne dans la ville ; on
+chose m’a frappé. C’est le profond silence qui règne dans la
+ville&nbsp;; on
 n’entend absolument rien, pas un bruit de voiture, pas un claquement de
 fouet, pas un caquet de poule, pas un aboyement de chien, pas un bruit
-d’eau courante ; aucun frémissement de quoi que ce soit de vivant.
+d’eau courante&nbsp;; aucun frémissement de quoi que ce soit de vivant.
 C’est une sensation bizarre pour moi qui ai l’habitude du tumulte
 Parisien. Toto, le soir, pourra traduire Jean-Paul sans distraction.
 Cependant cette absence de sonorité occupe. Malgré soi on écoute le
@@ -6745,10 +6988,11 @@ en bourdonnant autour du grand palais papal comme des abeilles autour
 de leur ruche, c’était encore le tic-tac des métiers à dentelles, le
 va-et-vient des navettes tissant l’or des chasubles, les petits
 marteaux des ciseleurs de burettes, les tables d’harmonie qu’on
-ajustait chez les luthiers, les cantiques des ourdisseuses ; par
+ajustait chez les luthiers, les cantiques des ourdisseuses&nbsp;; par
 là-dessus le bruit des cloches, et toujours quelques tambourins qu’on
 entendait ronfler, là-bas, du côté du pont. Car chez nous, quand le
-peuple est content, il faut qu’il danse, il faut qu’il danse ; et comme
+peuple est content, il faut qu’il danse, il faut qu’il danse&nbsp;; et
+comme
 en ce temps-là les rues de la ville étaient trop étroites pour la
 farandole, fifres et tambourins se postaient sur le pont d’Avignon, au
 vent frais du Rhône, et jour et nuit l’on y dansait, l’on y dansait..."<br>
@@ -6767,10 +7011,12 @@ Le phare des sanguinaires <br>
 balcon qui tourne autour du vitrage, le vent court comme un fou, en
 hurlant. Le phare craque, la mer ronfle. À la pointe de l’île, sur les
 brisants, les lames font comme des coups de canon... Par moments un
-doigt invisible frappe aux carreaux : quelque oiseau de nuit, que la
+doigt invisible frappe aux carreaux&nbsp;: quelque oiseau de nuit, que
+la
 lumière attire, et qui vient se casser la tête contre le cristal...
 Dans la lanterne étincelante et chaude, rien que le crépitement de la
-flamme, le bruit de l’huile qui s’égoutte, de la chaîne qui se dévide ;
+flamme, le bruit de l’huile qui s’égoutte, de la chaîne qui se
+dévide&nbsp;;
 et une voix monotone psalmodiant la vie de Démétrius de Phalère..."<br>
 <br>
 Les sauterelles<br>
@@ -6782,7 +7028,8 @@ tombaient sous la main, des chaudrons de cuivre, des bassines, des
 casseroles. Les bergers soufflaient dans leurs trompes de pâturage.
 D’autres avaient des conques marines, des cors de chasse. Cela faisait
 un vacarme effrayant, discordant, que dominaient d’une note suraiguë
-les « You ! you ! you ! » des femmes arabes accourues d’un douar
+les « You&nbsp;! you&nbsp;! you&nbsp;! » des femmes arabes accourues
+d’un douar
 voisin. Souvent, paraît-il, il suffit d’un grand bruit, d’un
 frémissement sonore de l’air, pour éloigner les sauterelles, les
 empêcher de descendre."<br>
@@ -6794,9 +7041,11 @@ Les étoiles <br>
 qu’à l’heure où nous dormons, un monde mystérieux s’éveille dans la
 solitude et le silence. Alors les sources chantent bien plus clair, les
 étangs allument des petites flammes. Tous les esprits de la montagne
-vont et viennent librement ; et il y a dans l’air des frôlements, des
+vont et viennent librement&nbsp;; et il y a dans l’air des frôlements,
+des
 bruits imperceptibles, comme si l’on entendait les branches grandir,
-l’herbe pousser. Le jour, c’est la vie des êtres ; mais la nuit, c’est
+l’herbe pousser. Le jour, c’est la vie des êtres&nbsp;; mais la nuit,
+c’est
 la vie des choses. Quand on n’en a pas l’habitude, ça fait peur...
 Aussi notre demoiselle était toute frissonnante et se serrait contre
 moi au moindre bruit. Une fois, un cri long, mélancolique, parti de
@@ -6809,7 +7058,8 @@ En Camargue <br>
 roseaux crient, et toutes ces secousses sont un bien petit écho du
 grand ébranlement de la nature autour de moi. <br>
 ...<br>
-La lumière arrive par saccades, les bruits aussi ; et les sonnailles
+La lumière arrive par saccades, les bruits aussi&nbsp;; et les
+sonnailles
 des troupeaux entendues tout à coup, puis oubliées, perdues dans le
 vent, reviennent chanter sous la porte ébranlée avec le charme d’un
 refrain...<br>
@@ -6831,10 +7081,11 @@ d'un ruisseau</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; Descendant, descendant toujours, le ruisseau, qui
 grossit
-incessamment, devient aussi plus tapageur : près de la source, il
-murmurait à peine ; même, en certains endroits, il fallait coller son
+incessamment, devient aussi plus tapageur&nbsp;: près de la source, il
+murmurait à peine&nbsp;; même, en certains endroits, il fallait coller
+son
 oreille contre terre pour entendre le frémissement de l'eau contre ses
-rives et la plainte des brins d'herbe froissés ; mais voici que le
+rives et la plainte des brins d'herbe froissés&nbsp;; mais voici que le
 petit
 courant parle d'une voix claire, puis il se fait bruyant, et quand il
 bondit en rapides, et s'élance en cascatelles, son fracas réveille déjà
@@ -6842,8 +7093,10 @@ les échos des roches et de la forêt. Plus bas encore, ses cascades
 s'écroulent avec un bruit tonnant, et même dans les parties de son
 cours où son lit est presque horizontal le ruisseau mugit et gronde
 contre les saillies des berges et du fond. Il ne poussait d'abord que
-de petits grains de sable ; puis, devenu plus vigoureux, il mettait en
-mouvement des cailloux ; maintenant il roule dans son lit des blocs de
+de petits grains de sable&nbsp;; puis, devenu plus vigoureux, il
+mettait en
+mouvement des cailloux&nbsp;; maintenant il roule dans son lit des
+blocs de
 pierre qui s'entre-choquent avec un sourd fracas, il mine à la base les
 parois de rocher qui le bordent, fait ébouler les terres et les
 pierrailles, et déracine parfois les arbres qui l'ombragent." </div>
@@ -6867,7 +7120,8 @@ target="_blank">Vol3</a><br>
 1869<br>
 <br>
 "Les domestiques se précipitèrent sur les chaises, qui furent avancées
-avec bruit ; la musique éclata dans les galeries du haut, et tout le
+avec bruit&nbsp;; la musique éclata dans les galeries du haut, et tout
+le
 monde s’assit. Les sons de l’orchestre ne tardèrent pas à être étouffés
 par le cliquetis des couteaux et des fourchettes, par la voix des
 convives et les allées et venues des valets de chambre."<br>
@@ -6888,7 +7142,8 @@ impression."<br>
 <br>
 "On n’entendait de tous côtés que des sifflets stridents, le bruit
 sourd des boulets qui tombaient, et l’explosion des grenades qui
-pleuvaient en masse sur la ville ; mais les habitants n’y prêtaient
+pleuvaient en masse sur la ville&nbsp;; mais les habitants n’y
+prêtaient
 qu’une mince attention, la fusillade en dehors des murs les intéressait
 davantage... C’était le bombardement de la ville, ordonné par Napoléon
 ! Depuis cinq heures du matin, cent trente bouches à feu tiraient sans
@@ -6912,7 +7167,7 @@ bruit de la goutte d’eau qui tombait, le grincement du sabre, les
 hennissements des chevaux, sans que ce merveilleux et gigantesque
 ensemble en fût un moment troublé. Pétia en écoutait, avec un
 ravissement mêlé de terreur, les sublimes harmonies, et il ne sut
-jamais combien de temps elles durèrent !"<br>
+jamais combien de temps elles durèrent&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -6925,18 +7180,21 @@ target="_blank">L’éducation sentimentale</a><br>
 "&nbsp;&nbsp;&nbsp; Il remontait, au hasard, le quartier latin, si
 tumultueux d’habitude, mais désert à cette époque, car les étudiants
 étaient partis dans leurs familles. Les grands murs des collèges, comme
-allongés par le silence, avaient un aspect plus morne encore ; on
+allongés par le silence, avaient un aspect plus morne encore&nbsp;; on
 entendait toutes sortes de bruits paisibles, des battements d’ailes
-dans des cages, le ronflement d’un tour, le marteau d’un savetier ; ..."<br>
+dans des cages, le ronflement d’un tour, le marteau d’un
+savetier&nbsp;; ..."<br>
 <br>
-"La foule innombrable parlait très haut ; et toutes ces voix,
+"La foule innombrable parlait très haut&nbsp;; et toutes ces voix,
 répercutées par les maisons, faisaient comme le bruit continuel des
-vagues dans un port. À de certains moments, elles se taisaient ; alors,
+vagues dans un port. À de certains moments, elles se taisaient&nbsp;;
+alors,
 la Marseillaise s’élevait."<br>
 <br>
 "De temps en temps, une estafette passait au grand galop, puis le
 silence recommençait. Des canons en marche faisaient au loin sur le
-pavé un roulement sourd et formidable ; le cœur se serrait à ces bruits
+pavé un roulement sourd et formidable&nbsp;; le cœur se serrait à ces
+bruits
 différant de tous les bruits ordinaires. Ils semblaient même élargir le
 silence, qui était profond, absolu, un silence noir. " </div>
 <br>
@@ -6979,13 +7237,14 @@ target="_blank">Le Spleen de Paris ou Petits Poèmes en prose</a><br>
 VII Le Fou et la Vénus<br>
 <br>
 "&nbsp;&nbsp;&nbsp; L'extase universelle des choses ne s'exprime par
-aucun bruit ; les
+aucun bruit&nbsp;; les
 eaux elles-mêmes sont comme endormies. Bien différente des fêtes
 humaines, c'est ici une orgie silencieuse."<br>
 <br>
 X À une heure du matin<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Enfin ! seul ! On n'entend plus que le roulement de
+"&nbsp;&nbsp;&nbsp; Enfin&nbsp;! seul&nbsp;! On n'entend plus que le
+roulement de
 quelques fiacres
 attardés et éreintés. Pendant quelques heures, nous posséderons le
 silence, sinon le repos."<br>
@@ -7009,7 +7268,8 @@ Ses tambours, ses grands cris de halles et de bouges,"
 d'Assailly (1838 .. 1899)<br>
 <a
 href="https://play.google.com/books/reader?id=jtlZAAAAcAAJ&amp;pg=GBS.PA68"
-target="_blank">Albert le Grand : l'ancien monde devant le nouveau -
+target="_blank">Albert le Grand&nbsp;: l'ancien monde devant le
+nouveau -
 Tome 1</a><br>
 1870<br>
 <br>
@@ -7028,15 +7288,15 @@ target="_blank">Ophélie</a><br>
 <br>
 "...<br>
 – C’est que les vents tombant des grands monts de Norwège<br>
-T’avaient parlé tout bas de l’âpre liberté ;<br>
+T’avaient parlé tout bas de l’âpre liberté&nbsp;;<br>
 <br>
 C’est qu’un souffle, tordant ta grande chevelure,<br>
-À ton esprit rêveur portait d’étranges bruits ;<br>
+À ton esprit rêveur portait d’étranges bruits&nbsp;;<br>
 Que ton coeur écoutait le chant de la Nature<br>
-Dans les plaintes de l’arbre et les soupirs des nuits ;<br>
+Dans les plaintes de l’arbre et les soupirs des nuits&nbsp;;<br>
 <br>
 C’est que la voix des mers folles, immense râle,<br>
-Bisait ton sein d’enfant, trop humain et trop doux ;"<br>
+Bisait ton sein d’enfant, trop humain et trop doux&nbsp;;"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -7048,7 +7308,8 @@ target="_blank">La Création - Tome 2</a><br>
 1870<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Cette observation... me fit penser que le chant des
-oiseaux emprunte aux bruits de la nature une partie de ses trésors ;
+oiseaux emprunte aux bruits de la nature une partie de ses
+trésors&nbsp;;
 par où s'expliquent les consonances de ces voix avec le monde
 environnant.<br>
 &nbsp;&nbsp;&nbsp; Ne retrouverait-on pas le frémissement du feuillage
@@ -7057,16 +7318,17 @@ vent dans les soupirs du rossignol, le clapotement des rivages dans le
 nasillement des oiseaux aquatiques, le coassement de la grenouille dans
 le râle d'eau, le sifflement du roseau dans le bouvreuil, le cri de la
 tempête dans la frégate, le murmure des vastes forêts sonores dans le
-roucoulement des tourterelles ?<br>
+roucoulement des tourterelles&nbsp;?<br>
 &nbsp;&nbsp;&nbsp; N'y a-t-il aucun rapport entre le piaulement de
 l'épervier et le piaulement des poussins qu'il passe sa journée à épier
 ? Où les oiseaux de nuit ont-ils pris les sons tremblés, frissonnants,
-qui semblent la répercussion d'un écho souterrain dans des ruines ?<br>
+qui semblent la répercussion d'un écho souterrain dans des ruines&nbsp;?<br>
 &nbsp;&nbsp;&nbsp; Le hou-hou du chat-huant n'est-il pas l'écho des
 longs hurlements éclatants des louveteaux que l'on entend aussi à la
-tombée du jour ? Où la chouette a-t-elle trouvé son effrayant éclat de
-rire ? Où la mésange charbonnière a-t-elle pris le grincement
-métallique de sa lime de serrurier ?"<br>
+tombée du jour&nbsp;? Où la chouette a-t-elle trouvé son effrayant
+éclat de
+rire&nbsp;? Où la mésange charbonnière a-t-elle pris le grincement
+métallique de sa lime de serrurier&nbsp;?"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -7116,9 +7378,9 @@ sans paroles</a><br>
 1872<br>
 <br>
 "Ô bruit doux de la pluie<br>
-Par terre et sur les toits !<br>
+Par terre et sur les toits&nbsp;!<br>
 Pour un cœur qui s'ennuie<br>
-Ô le chant de la pluie !"<br>
+Ô le chant de la pluie&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -7157,7 +7419,8 @@ un autre bruit qui m’éclaira sur la nature du premier. C’était un
 cliquetis d’épées qui se croisent, et se frottent, et s’agacent. Vous
 savez comme on entend tout dans le silence et l’air fin des nuits,
 comme les moindres bruits y prennent des précisions de distinctibilité
-singulière ! J’entendais, à ne pouvoir m’y méprendre, le froissement
+singulière&nbsp;! J’entendais, à ne pouvoir m’y méprendre, le
+froissement
 animé du fer.<br>
 ...<br>
 On entendait les épées comme si on les avait vues. Ce que j’avais pris
@@ -7172,9 +7435,11 @@ l’œil de Dieu. Ce susurrement continu et menu, coupé, par intervalles,
 de soupirs, ce murmure labial, – si impressionnant dans les ténèbres
 d’une église muette, – n’était troublé par rien, si ce n’est, parfois,
 par une des portes des bas-côtés, qui roulait sur ses gonds et claquait
-en se refermant derrière la personne qui venait d’entrer ; – le bruit
-alerte et clair d’un sabot qui longeait l’orée des chapelles ; – une
-chaise qui, heurtée dans l’obscurité, tombait ; – et, de temps en
+en se refermant derrière la personne qui venait d’entrer&nbsp;; – le
+bruit
+alerte et clair d’un sabot qui longeait l’orée des chapelles&nbsp;; –
+une
+chaise qui, heurtée dans l’obscurité, tombait&nbsp;; – et, de temps en
 temps, une ou deux toux, de ces toux retenues de dévotes qui les
 musiquent et qui les flûtent, par respect pour les saints échos de la
 maison du Seigneur. Mais ces bruits qui n’étaient que le passage rapide
@@ -7229,21 +7494,27 @@ vierges - Traduction (1877) de Émile Durand-Gréville.</a><br>
 1877<br>
 <br>
 "... on n’entendait pas encore le grand et vigoureux bourdonnement
-d’insectes qui remplit l’air pendant les chaleurs de l’été ; quelques
+d’insectes qui remplit l’air pendant les chaleurs de l’été&nbsp;;
+quelques
 pinsons chantaient çà et là, deux tourterelles roucoulaient sur les
-branches d’un même arbre ; un coucou isolé faisait entendre son appel
-en changeant à chaque fois de place ; et de là-bas, de bien loin, de
+branches d’un même arbre&nbsp;; un coucou isolé faisait entendre son
+appel
+en changeant à chaque fois de place&nbsp;; et de là-bas, de bien loin,
+de
 derrière l’étang du moulin, venait un croassement de corbeaux, immense
 et continu, semblable au grincement d’une foule de roues aux essieux de
 bois."<br>
 <br>
 "&nbsp;&nbsp;&nbsp; La fabrique était visiblement en pleine prospérité
 et surchargée de
-besogne ; de tous côtés s’élevait le vacarme strident, le brouhaha
-d’une activité incessante ; les machines soufflaient, tapaient ; les
-métiers geignaient, les roues ronronnaient, les courroies ronflaient ;
+besogne&nbsp;; de tous côtés s’élevait le vacarme strident, le brouhaha
+d’une activité incessante&nbsp;; les machines soufflaient,
+tapaient&nbsp;; les
+métiers geignaient, les roues ronronnaient, les courroies
+ronflaient&nbsp;;
 de tous côtés roulaient et disparaissaient les brouettes, les tonneaux,
-les télègues chargées ; les appels, les cris de commandement, les coups
+les télègues chargées&nbsp;; les appels, les cris de commandement, les
+coups
 de sifflet se croisaient dans l’air."<br>
 </div>
 <br>
@@ -7340,7 +7611,7 @@ coururent sur le rail qui miroita, à mesure que le train roulait. La
 terre trembla et, dans une buée blanche, tisonnée d’éclairs, dans une
 rafale de poussière et de cendre, dans un éclaboussement d’étincelles,
 le convoi jaillit avec un épouvantable fracas de ferrailles secouées,
-de chaudières hurlantes, de pistons en branle ; il fila sous la
+de chaudières hurlantes, de pistons en branle&nbsp;; il fila sous la
 fenêtre,
 son grondement de tonnerre s’éteignit, l’on n’aperçut bientôt plus que
 les trois lanternes rouges du dernier wagon, et alors retentit le bruit
@@ -7363,14 +7634,16 @@ target="_blank">La saignée</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; Tout à coup, sous ses pieds le sol trembla, secoué
 par des détonations
-successives : les oreilles lui tintèrent douloureusement. À sa droite,
+successives&nbsp;: les oreilles lui tintèrent douloureusement. À sa
+droite,
 à sa gauche, une lueur immense courut, l’amphithéâtre des collines
 s’alluma des lueurs d’un immense incendie, un épouvantable fracas de
 mitraille éclata, des projectiles sifflèrent. Dans Paris, soudainement
 éclairé, des obus éclataient de place en place. C’était le
 bombardement. Les bordées suivaient, calmes, réglées, mathématiques,
 tandis que là-bas, Paris, dans une immobilité cataleptique, ne
-ripostait pas. Rien ! Pas un coup de fusil aux avant-postes, pas un
+ripostait pas. Rien&nbsp;! Pas un coup de fusil aux avant-postes, pas
+un
 coup de canon aux bastions. Si bien que, dans les intervalles de
 silence, on entendait comme des écroulements de maisons,
 distinctement."
@@ -7387,15 +7660,16 @@ target="_blank">Boule de Suif</a><br>
 1879<br>
 <br>
 "Des pieds de chevaux frappaient la terre, amortis par le fumier
-des litières ; et une voix d’homme parlant aux bêtes et jurant
+des litières&nbsp;; et une voix d’homme parlant aux bêtes et jurant
 s’entendait au fond du bâtiment. Un léger murmure de grelots annonça
-qu’on maniait les harnais ; ce murmure devint bientôt un frémissement
+qu’on maniait les harnais&nbsp;; ce murmure devint bientôt un
+frémissement
 clair et continu, rythmé par le mouvement de l’animal, s’arrêtant
 parfois, puis reprenant dans une brusque secousse qu’accompagnait le
 bruit mat d’un sabot ferré battant le sol.<br>
 &nbsp;&nbsp;&nbsp; La porte subitement se ferma. Tout bruit cessa. Les
 bourgeois gelés
-s’étaient tus ; ils demeuraient immobiles et roidis.<br>
+s’étaient tus&nbsp;; ils demeuraient immobiles et roidis.<br>
 ... et l’on n’entendait plus, dans le grand silence de la ville calme
 et ensevelie sous l’hiver, que ce froissement vague, innommable et
 flottant de la neige qui tombe, plutôt sensation que bruit,
@@ -7414,7 +7688,7 @@ target="_blank">Sagesse - La vie humble</a><br>
 "N’entendre, n’écouter aux bruits des grandes villes<br>
 Que l’appel, ô mon Dieu, des cloches dans la tour,<br>
 Et faire un de ces bruits soi-même, cela pour<br>
-L’accomplissement vil de tâches puériles ;"<br>
+L’accomplissement vil de tâches puériles&nbsp;;"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -7429,15 +7703,17 @@ Noël</a><br>
 "&nbsp;&nbsp;&nbsp; Depuis quelques instants, un frémissement d’ailes
 invisibles montait et grandissait dans le silence de la nuit. Un éclat
 de rire traversa l’air, et de petits coups, frappés discrètement,
-sonnèrent sur mon volet et sur ma porte. — « Les diables ! cache-toi,
-Barrabas ! » m’écriai-je. Et Barrabas, qui avait de bonnes raisons pour
+sonnèrent sur mon volet et sur ma porte. — « Les diables&nbsp;!
+cache-toi,
+Barrabas&nbsp;! » m’écriai-je. Et Barrabas, qui avait de bonnes raisons
+pour
 ne point aimer la diablerie, se réfugia derrière le pétrin.<br>
 &nbsp;&nbsp;&nbsp; Les tuiles de mon toit tintaient comme sous la grêle
 ; de nouveau, tout autour de ma pauvre cabane, la bande infernale se
 déchaînait.<br>
 &nbsp;&nbsp;&nbsp; Mais voici bien le plus étrange. Au lieu des bruits
 terrifiants et discords par lesquels mes ennemis s’annonçaient
-d’ordinaire : cris d’oiseau de nuit, bêlements de boucs, ossements
+d’ordinaire&nbsp;: cris d’oiseau de nuit, bêlements de boucs, ossements
 entrechoqués et chaînes de fer secouées, c’étaient cette fois des
 bruits très doux, vagues d’abord et pareils à ceux que le voyageur
 transi entend sortir d’une hôtellerie fumante et close, mais qui,
@@ -7468,7 +7744,7 @@ n’entendait plus que le petit bruit des sources."<br>
 "&nbsp;&nbsp;&nbsp; Un roastbeef parut – et durant quelques minutes on
 n’entendit que le
 bruit des fourchettes et des mâchoires, avec le pas des servants sur le
-parquet et ces deux mots répétés : Madère&nbsp;! Sauterne&nbsp;!" </div>
+parquet et ces deux mots répétés&nbsp;: Madère&nbsp;! Sauterne&nbsp;!" </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Guy_de_Maupassant" target="_blank">Guy
@@ -7486,6 +7762,29 @@ endormie."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Alphonse_Daudet" target="_blank">Alphonse
+Daudet</a><br>
+<a href="https://fr.wikisource.org/wiki/Sapho_%28Daudet%29/Texte_entier"
+target="_blank">Sapho</a><br>
+1881<br>
+<br>
+"Dans l’atelier en demi-jour, une foule se pressait, d’artistes, de
+modèles, de femmes de théâtre, tous les danseurs, tous les soupeurs des
+dernières fêtes. C’était un bruit piétiné, chuchoté, une rumeur de
+chapelle sous la flamme courte des cierges."<br>
+<br>
+"C’est une confusion de jurons dans toutes les langues, de cris de
+bateliers, de portefaix, de marchands de coquillages, entre les coups
+de marteau du bassin de radoub, le grincement des grues, le heurt
+sonore des « romaines » rebondissant sur le pavé, cloches de bords,
+sifflets de machines, bruits rythmés de pompes, de cabestans, eaux de
+cale qu’on dégorge, vapeur qui s’échappe, tout ce fracas doublé et
+répercuté par le tremplin de la mer voisine, d’où monte de loin en loin
+le mugissement rauque, l’haleine de monstre marin d’un grand
+transatlantique qui prend le large."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Joris-Karl_Huysmans"
 target="_blank">Joris-Karl Huysmans</a><br>
 <a href="https://fr.wikisource.org/wiki/En_m%C3%A9nage" target="_blank">En
@@ -7494,8 +7793,10 @@ ménage</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; Il y eut un instant de silence. Ils marchaient
 lentement, côte à côte,
-quand minuit sonna. Deux horloges entremêlaient leurs coups ; l’une, au
-loin, vibrait doucement, en retard d’une seconde sur l’autre ; la plus
+quand minuit sonna. Deux horloges entremêlaient leurs coups&nbsp;;
+l’une, au
+loin, vibrait doucement, en retard d’une seconde sur l’autre&nbsp;; la
+plus
 proche découpait, nettement, presque gaiement son heure.<br>
 &nbsp;&nbsp;&nbsp; La rue que les deux jeunes gens suivaient était
 déserte et leurs pas
@@ -7507,8 +7808,10 @@ dans cette chaussée où l’on entendait le roulement mou des fiacres sur
 l’asphalte, certains jours de la semaine, un homme se promenait, coiffé
 d’un melon de cuir noir, orné de ciseaux peints en blanc, une petite
 caisse retenue sur l’épaule par une bretelle, chantant sur un mode
-lugubre : v’là le tondeur, tond les chiens, coupe les chats et va-t-en
-ville ! – À d’autres moments, un « o vitrie » s’élevait prolongeant sa
+lugubre&nbsp;: v’là le tondeur, tond les chiens, coupe les chats et
+va-t-en
+ville&nbsp;! – À d’autres moments, un « o vitrie » s’élevait
+prolongeant sa
 note stridulée ou bien un repasseur, roulant devant lui sa petite
 meule, remuait à chaque pas une sonnette, accompagnée, au loin, par
 l’aigre solo qu’un fontainier jouait sur une corne.<br>
@@ -7542,7 +7845,8 @@ target="_blank">En famille</a><br>
 <br>
 "La petite machine, attelée à son wagon, cornait pour écarter les
 obstacles, crachait sa vapeur, haletait comme une personne essoufflée
-qui court ; et ses pistons faisaient un bruit précipité de jambes de
+qui court&nbsp;; et ses pistons faisaient un bruit précipité de jambes
+de
 fer en mouvement."<br>
 <br>
 "Mais là-bas Paris bruissait dans une buée rouge. C’était une sorte de
@@ -7643,11 +7947,13 @@ jusqu’au tic-tac de l’horloge, nous pénétraient de crainte. Le
 voisinage s’emplissait pour nous de bruits de pas imaginaires&nbsp;;
 ..."<br>
 <br>
-"Mais on n’entendait aucun bruit suspect : rien que le léger clapotis
+"Mais on n’entendait aucun bruit suspect&nbsp;: rien que le léger
+clapotis
 du ressac et le croassement des corbeaux dans le bois."<br>
 <br>
 "Dans l’air silencieux et glacé je venais de percevoir un bruit qui fit
-cesser mon cœur de battre : c’était le tapotement du bâton de l’aveugle
+cesser mon cœur de battre&nbsp;: c’était le tapotement du bâton de
+l’aveugle
 sur la route gelée. Le bruit se rapprochait. Nous retenions notre
 souffle. Un coup violent heurta la porte de l’auberge&nbsp;; nous
 entendîmes
@@ -7682,7 +7988,8 @@ target="_blank">La confession</a><br>
 1883<br>
 <br>
 "... et le silence des murs m’épouvante. Il est si profond et si triste
-ce silence de la chambre où l’on vit seul ! Ce n’est pas seulement un
+ce silence de la chambre où l’on vit seul&nbsp;! Ce n’est pas seulement
+un
 silence autour du corps, mais un silence autour de l’âme, et, quand un
 meuble craque ou tressaille, jusqu’au coeur, car aucun bruit n’est
 attendu dans ce morne logis."
@@ -7736,7 +8043,7 @@ target="_blank">Promenade</a><br>
 partout, une rumeur
 confuse, immense, continue, faite de bruits innombrables et différents,
 une rumeur sourde, proche, lointaine, une vague et énorme palpitation
-de vie : le souffle de Paris, respirant comme un être colossal."
+de vie&nbsp;: le souffle de Paris, respirant comme un être colossal."
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -7749,28 +8056,35 @@ rebours</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; Du reste, chaque liqueur correspondait, selon lui,
 comme goût, au son d’un instrument. Le curaçao sec, par exemple, à la
-clarinette dont le chant est aigrelet et velouté ; le kummel au
-hautbois dont le timbre sonore nasille ; la menthe et l’anisette, à la
-flûte, tout à la fois sucrée et poivrée, piaulante et douce ; tandis
+clarinette dont le chant est aigrelet et velouté&nbsp;; le kummel au
+hautbois dont le timbre sonore nasille&nbsp;; la menthe et l’anisette,
+à la
+flûte, tout à la fois sucrée et poivrée, piaulante et douce&nbsp;;
+tandis
 que, pour compléter l’orchestre, le kirsch sonne furieusement de la
-trompette ; le gin et le whisky emportent le palais avec leurs
+trompette&nbsp;; le gin et le whisky emportent le palais avec leurs
 stridents éclats de pistons et de trombones, l’eau-de-vie de marc
 fulmine avec les assourdissants vacarmes des tubas, pendant que roulent
 les coups de tonnerre de la cymbale et de la caisse frappés à tour de
-bras, dans la peau de la bouche, par les rakis de Chio et les mastics !<br>
+bras, dans la peau de la bouche, par les rakis de Chio et les
+mastics&nbsp;!<br>
 &nbsp;&nbsp;&nbsp; Il pensait aussi que l’assimilation pouvait
 s’étendre, que des quatuors d’instruments à cordes pouvaient
 fonctionner sous la voûte palatine, avec le violon représentant la
-vieille eau-de-vie, fumeuse et fine, aiguë et frêle ; avec l’alto
-simulé par le rhum plus robuste, plus ronflant, plus sourd ; avec le
+vieille eau-de-vie, fumeuse et fine, aiguë et frêle&nbsp;; avec l’alto
+simulé par le rhum plus robuste, plus ronflant, plus sourd&nbsp;; avec
+le
 vespétro déchirant et prolongé, mélancolique et caressant comme un
-violoncelle ; avec la contrebasse, corsée, solide et noire comme un pur
+violoncelle&nbsp;; avec la contrebasse, corsée, solide et noire comme
+un pur
 et vieux bitter. On pouvait même, si l’on voulait former un quintette,
 adjoindre un cinquième instrument, la harpe, qu’imitait par une
 vraisemblable analogie, la saveur vibrante, la note argentine, détachée
 et grêle du cumin sec.<br>
-&nbsp;&nbsp;&nbsp; La similitude se prolongeait encore : des relations
-de tons existaient dans la musique des liqueurs ; ainsi pour ne citer
+&nbsp;&nbsp;&nbsp; La similitude se prolongeait encore&nbsp;: des
+relations
+de tons existaient dans la musique des liqueurs&nbsp;; ainsi pour ne
+citer
 qu’une note, la bénédictine figure, pour ainsi dire, le ton mineur de
 ce ton majeur des alcools que les partitions commerciales désignent
 sous le signe de chartreuse verte.<br>
@@ -7793,10 +8107,11 @@ target="_blank">La poésie chinoise du XIVe au XIXe siècle - Traduction
 (1886) de Camille Imbault-Huart</a><br>
 1884<br>
 <br>
-"Le busard est noir et ses ailes courtes sont solides comme le fer ;<br>
-Il n'a d'autre occupation que de battre tous les autres oiseaux ;<br>
+"Le busard est noir et ses ailes courtes sont solides comme le
+fer&nbsp;;<br>
+Il n'a d'autre occupation que de battre tous les autres oiseaux&nbsp;;<br>
 Parfois, il chante bien et ses ondulations coulent comme les sons du <span
-style="font-style: italic;">'Houang</span> :<br>
+style="font-style: italic;">'Houang</span>&nbsp;:<br>
 Quand les oiseaux l'entendent, ils sont saisis de crainte.<br>
 Dans mon jardin où les bambous et les <span
 style="font-style: italic;">ou-t'oung</span> entremêlent leurs
@@ -7808,22 +8123,23 @@ grives, des milans,<br>
 Les paroles du grand perroquet et les accents du coucou ressemblent aux
 sons de la pierre sonore.<br>
 Au matin, comme les pêcheurs, ces oiseaux appellent les gens et les
-font lever ;<br>
+font lever&nbsp;;<br>
 Au soir, comme des guerriers, ils entonnent un chant de victoire.<br>
 Toutes les nuits, il y a des sons mélodieux qui parviennent jusqu'au
 bord de l'oreiller.<br>
-Durant tout le jour, ils reposent : quelle en est la cause ?<br>
+Durant tout le jour, ils reposent&nbsp;: quelle en est la cause&nbsp;?<br>
 On voit deux busards dans un nid sis sur un <span
-style="font-style: italic;">ou-t'oung</span> élevé ;<br>
+style="font-style: italic;">ou-t'oung</span> élevé&nbsp;;<br>
 Les extrémités des branches étagées forment comme un vase (pour le
 contenir).<br>
-Tandis que la femelle couve les œufs, le mâle chante à plaisir :<br>
+Tandis que la femelle couve les œufs, le mâle chante à plaisir&nbsp;:<br>
 Celui-ci fait lever de crainte les oiseaux des bois qui s'écartent au
 plus vite,<br>
 Mais il attire aussi le jeune garçon qui, armé d'un bâton, brise les
 œufs du nid.<br>
-Le plomb et les balles sifflent : le mâle et la femelle se dispersent,<br>
-Et s'enfuient tout droit, furieux contre l'importun :<br>
+Le plomb et les balles sifflent&nbsp;: le mâle et la femelle se
+dispersent,<br>
+Et s'enfuient tout droit, furieux contre l'importun&nbsp;:<br>
 Ils disparaissent dans la buée de l'horizon sans tarder un instant."<br>
 </div>
 <br>
@@ -7836,7 +8152,8 @@ target="_blank">Les prisonniers</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; Aucun bruit dans la forêt que le frémissement léger
 de la neige
-tombant sur les arbres. Elle tombait depuis midi : une petite neige
+tombant sur les arbres. Elle tombait depuis midi&nbsp;: une petite
+neige
 fine qui poudrait les branches d’une mousse glacée qui jetait sur les
 feuilles mortes des fourrés un léger toit d’argent, étendait par les
 chemins un immense tapis moelleux et blanc, et qui épaississait le
@@ -7862,8 +8179,10 @@ de Suzanne Nétillard - Extrait</a><br>
 <br>
 <br>
 "Les étoiles brillaient, les feuilles bruissaient si lugubrement dans
-les bois ! Au loin, j’entendis un hibou hululer hou-hou, car quelqu’un
-venait de mourir ; puis un engoulevent et un chien se mirent à hurler,
+les bois&nbsp;! Au loin, j’entendis un hibou hululer hou-hou, car
+quelqu’un
+venait de mourir&nbsp;; puis un engoulevent et un chien se mirent à
+hurler,
 c’est que quelqu’un allait trépasser. Le vent essayait de me chuchoter
 je ne sais quoi, et j’en frissonnais de peur. Là-bas, dans le bois, je
 reconnus le bruit que font les fantômes quand ils veulent nous dire
@@ -7902,7 +8221,7 @@ Et qu’interrompt parfois un sifflement, salives<br>
 Reprises sur la lèvre ou désirs de baisers.<br>
 <br>
 Il entend leurs cils noirs battant sous les silences<br>
-Parfumés ; et leurs doigts électriques et doux<br>
+Parfumés&nbsp;; et leurs doigts électriques et doux<br>
 Font crépiter parmi ses grises indolences<br>
 Sous leurs ongles royaux la mort des petits poux."
 </div>
@@ -7973,8 +8292,10 @@ Traduction (1926) de Théo Varlet</a><br>
 "À dix heures, quand les boutiques se fermaient, la petite rue
 devenait très déserte et, en dépit du sourd grondement de Londres
 qui s’élevait de tout à l’entour, très silencieuse. Les plus petits
-sons portaient au loin : les bruits domestiques provenant des maisons
-s’entendaient nettement d’un côté à l’autre de la chaussée ; et le
+sons portaient au loin&nbsp;: les bruits domestiques provenant des
+maisons
+s’entendaient nettement d’un côté à l’autre de la chaussée&nbsp;;
+et le
 bruit de leur marche précédait de beaucoup les passants. Il y avait
 quelques minutes que M. Utterson était à son poste, lorsqu’il perçut un
 pas insolite et léger qui se rapprochait. Au cours de ses
@@ -8014,15 +8335,17 @@ du tintement métallique de la sape coupant le blé. La vie du paysage
 changeait selon les côtes."<br>
 <br>
 "... plus bas le paysage était complètement désert, les paysans tapis,
-les bestiaux rentrés ; dans l’étendue de la plaine, en écoutant, l’on
+les bestiaux rentrés&nbsp;; dans l’étendue de la plaine, en écoutant,
+l’on
 n’entendait, au loin, sur des coteaux, que l’imperceptible aboiement
 d’un chien."<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Ce silence inanimé, cet abandon qui lui avaient
 étreint le coeur, la
-nuit, n’existaient plus ; la vie terminée de ces lieux que dénonçaient
+nuit, n’existaient plus&nbsp;; la vie terminée de ces lieux que
+dénonçaient
 des fenêtres sans rideaux ouvrant sur des corridors nus et des chambres
-vides semblait prête à renaître ; il allait certainement suffire
+vides semblait prête à renaître&nbsp;; il allait certainement suffire
 d’aérer les pièces, de réveiller par des éclats de voix la sonorité
 endormie de ces chambres pour que le château revécût son existence
 arrêtée depuis des ans."
@@ -8072,20 +8395,22 @@ de brume que l’accablement du jour est déjà oublié, comme pardonné, et
 la vaste poitrine de la steppe pousse un léger soupir. Comme si l’herbe
 perdait, dans l’obscurité, le sentiment de sa propre décrépitude, une
 fraîche et joyeuse stridulation, non entendue dans la journée, monte
-dans l’air ; crépitements, sifflements, raclements, les basses de la
+dans l’air&nbsp;; crépitements, sifflements, raclements, les basses de
+la
 steppe, les ténors, les sopranos —&nbsp; tout se fond en un
 bourdonnement monotone et ininterrompu, au sein duquel il est bon de
 s’abandonner à la triste douceur des souvenirs. Cette stridulation
-monotone est une vraie berceuse ; on avance et l’on croit s’endormir,
+monotone est une vraie berceuse&nbsp;; on avance et l’on croit
+s’endormir,
 mais voilà que vous parvient le cri d’alarme saccadé d’un oiseau encore
 éveillé, ou quelque son indéfinissable, rappelant une voix humaine, un
-« aha ! » étonné, puis, de somnolence, les paupières se referment."<br>
+« aha&nbsp;! » étonné, puis, de somnolence, les paupières se referment."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Marcel_Proust" target="_blank">Marcel
 Proust</a><br>
-Pour la Revue Lilas - cité dans : <a
+Pour la Revue Lilas - cité dans&nbsp;: <a
 href="https://excerpts.numilog.com/books/9782081312586.pdf"
 target="_blank">Marcel Proust Une vie à s’écrire</a> de Jérôme Picon<br>
 1888<br>
@@ -8117,7 +8442,7 @@ Vous n’imaginez pas comme cela gazouille<br>
 Et comme l’on dirait des efforts d’oiselets<br>
 Vers des vols tout prochains à des cieux violets<br>
 Encore et que le point du jour éclaire à peine.<br>
-Ô ces wagons qui vont dévaler dans la plaine !" </div>
+Ô ces wagons qui vont dévaler dans la plaine&nbsp;!" </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Guy_de_Maupassant" target="_blank">Guy
@@ -8137,7 +8462,7 @@ et surnaturelle." </div>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Vincent_van_Gogh" target="_blank">Vincent
 van Gogh</a><br>
-Lettre à Theo - Citée dans : <a
+Lettre à Theo - Citée dans&nbsp;: <a
 href="https://www.danslespasdejeangiono.fr/category/lieux/saint-remy-de-provence/"
 target="_blank">Dans les pas de Jean Giono</a> de Michèle Reymes<br>
 1889<br>
@@ -8148,7 +8473,7 @@ paysan chez nous. Mon brave – n’oublions pas que les petites émotions
 sont les grands capitaines de nos vies et qu’à celles-là nous y
 obéissons sans le savoir."<br>
 <br>
-Lettre à Theo - Citée dans : <a
+Lettre à Theo - Citée dans&nbsp;: <a
 href="https://www.grasset.fr/livre/lettres-son-frere-theo-9782246431848/"
 target="_blank">Lettres à son frère Théo</a><br>
 1889<br>
@@ -8249,11 +8574,11 @@ href="https://fr.wikipedia.org/wiki/Guy_de_Maupassant" target="_blank">Guy
 de Maupassant</a><br>
 <a
 href="https://beq.ebooksgratuits.com/vents/Maupassant_Linutile_beaute.pdf"
-target="_blank">Qui sait ?</a><br>
+target="_blank">Qui sait&nbsp;?</a><br>
 1890<br>
 <br>
 "Pendant ces premiers instants, je ne remarquai rien d’insolite autour
-de moi. J’avais dans les oreilles quelques ronflements ; mais cela
+de moi. J’avais dans les oreilles quelques ronflements&nbsp;; mais cela
 m’arrive souvent. Il me semble parfois que j’entends passer des trains,
 que j’entends sonner des cloches, que j’entends marcher une foule.<br>
 &nbsp;&nbsp;&nbsp; Puis bientôt, ces ronflements devinrent plus
@@ -8285,7 +8610,8 @@ Rolland</a><br>
 "&nbsp;&nbsp;&nbsp; C’était un de ces soirs d’été du mois de juin où
 l’atmosphère est si légère et en si délicat équilibre que les objets
 inanimés semblent doués de plusieurs sens. Rien ne distinguait le
-proche et le lointain ; en prêtant l’oreille, on se sentait voisin de
+proche et le lointain&nbsp;; en prêtant l’oreille, on se sentait voisin
+de
 toutes choses enfermées dans les limites de l’horizon. Le silence
 absolu frappait comme un être réel plutôt que comme la négation du
 bruit. Il fut rompu soudain par la vibration des cordes sonores.<br>
@@ -8293,7 +8619,8 @@ bruit. Il fut rompu soudain par la vibration des cordes sonores.<br>
 au-dessus de sa tête. Faibles, amortis, retenus dans leur prison, ils
 ne s’étaient jamais adressés à son cœur comme en ce moment, s’égarant
 dans l’air tranquille, francs et purs comme la nudité. En réalité
-l’instrument et l’exécution étaient médiocres ; mais tout est relatif,
+l’instrument et l’exécution étaient médiocres&nbsp;; mais tout est
+relatif,
 et Tess, pareille à un oiseau fasciné, ne pouvait se décider à partir.
 Elle se rapprocha même du musicien, en restant derrière la haie pour
 qu’il ne pût deviner sa présence." <br>
@@ -8316,9 +8643,10 @@ Pelléas<br>
 &nbsp; On entendrait dormir l'eau...<br>
 ...<br>
 Pelléas<br>
-&nbsp; Est-ce le bruit de la grotte qui vous effraie ? C’est le bruit
+&nbsp; Est-ce le bruit de la grotte qui vous effraie&nbsp;? C’est le
+bruit
 de la nuit ou le bruit du silence...<br>
-&nbsp; Entendez-vous la mer derrière nous ? – Elle ne semble pas
+&nbsp; Entendez-vous la mer derrière nous&nbsp;? – Elle ne semble pas
 heureuse cette nuit..." </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -8346,7 +8674,7 @@ baignent et dorment déjà,
 se rompt, bouleversé.<br>
 &nbsp;&nbsp;&nbsp; Quelle ménagère tire, à cette heure, par un treuil
 rouillé et criard,
-des pleins seaux d’eau de son puits ?<br>
+des pleins seaux d’eau de son puits&nbsp;?<br>
 &nbsp;&nbsp;&nbsp; C’est l’âne qui remonte et jette toute sa voix
 dehors et brait, jusqu’à
 extinction, qu’il s’en fiche, qu’il s’en fiche." <br>
@@ -8366,8 +8694,8 @@ L’alouette <br>
 "&nbsp;&nbsp; Mais écoutez comme j’écoute.<br>
 &nbsp;&nbsp;&nbsp; Entendez-vous quelque part, là-haut, piler dans une
 coupe d’or des
-morceaux de cristal ?<br>
-&nbsp;&nbsp;&nbsp; Qui peut me dire où l’alouette chante ?<br>
+morceaux de cristal&nbsp;?<br>
+&nbsp;&nbsp;&nbsp; Qui peut me dire où l’alouette chante&nbsp;?<br>
 &nbsp;&nbsp;&nbsp; Si je regarde en l’air, le soleil brûle mes yeux.<br>
 &nbsp;&nbsp;&nbsp; Il me faut renoncer à la voir.<br>
 &nbsp;&nbsp;&nbsp; L’alouette vit au ciel, et c’est le seul oiseau du
@@ -8385,7 +8713,7 @@ braire, elle sait que ce n’est rien."<br>
 Fermeture de la chasse <br>
 <br>
 "D’où partent ce bruit vague, ce bêlement, ce son de cloche, ce cri
-humain ?<br>
+humain&nbsp;?<br>
 &nbsp;&nbsp;&nbsp; Il faut rentrer. Par une route déjà effacée, je
 retourne au village.
 Lui seul connaît son nom." </div>
@@ -8612,7 +8940,8 @@ profond comme un battement de cœur. C'était le son des cloches d'un
 village extrêmement éloigné, qui, par la grâce de l'air si limpide ce
 soir-là et de la brise propice, avait traversé bien des lieues de
 plaines et de rivières avant d'arriver jusqu'à lui pour être recueilli
-par son oreille fidèle. C'était une voix présente et bien ancienne ;
+par son oreille fidèle. C'était une voix présente et bien
+ancienne&nbsp;;
 maintenant il entendait son cœur battre avec leur vol harmonieux,
 suspendu au moment où elles semblent aspirer le son, et s'exhalant
 après longuement et faiblement avec elles. À toutes les époques de sa
@@ -8637,8 +8966,8 @@ target="_blank">Chair - Vers sans rimes</a><br>
 <br>
 "Le bruit de ton aiguille et celui de ma plume<br>
 Sont le silence d’or dont on parla d’argent.<br>
-Ah ! cessons de nous plaindre, insensés que nous fûmes<br>
-Et travaillons tranquillement au nez des gens !<br>
+Ah&nbsp;! cessons de nous plaindre, insensés que nous fûmes<br>
+Et travaillons tranquillement au nez des gens&nbsp;!<br>
 <br>
 Quant à souffrir, quant à mourir, c’est nos affaires<br>
 Ou plutôt celles des toc tocs et des tic tacs<br>
@@ -8728,7 +9057,8 @@ target="_blank">Traduction (1963) de Lucienne Molitor</a><br>
 la plaine
 environnante, je n’entendais rien d’autre que le vent siffler au-dessus
 de ma tête. L’obscurité qu’avait créée l’orage fut engloutie par
-l’obscurité définitive de la nuit... Puis la tempête parut s’éloigner :
+l’obscurité définitive de la nuit... Puis la tempête parut
+s’éloigner&nbsp;:
 il n’y avait plus, par moments, que des rafales d’une violence extrême
 et, chaque fois, j’avais l’impression que ce cri mystérieux, presque
 surnaturel, du loup était répété par un écho multiple."<br>
@@ -8746,7 +9076,8 @@ complètement."<br>
 "&nbsp;&nbsp;&nbsp; Peu avant dix heures, ce temps lourd devint
 réellement oppressant, et
 le silence si profond que l’on entendait très distinctement, dans le
-lointain, bêler un mouton ou aboyer un chien ; l’orchestre du port, qui
+lointain, bêler un mouton ou aboyer un chien&nbsp;; l’orchestre du
+port, qui
 jouait si joyeusement ses airs français, semblait seul troubler ce
 grand calme étendu sur toute la nature. Mais les douze coups de minuit
 avaient sonné depuis quelques instants à peine qu’un bruit singulier se
@@ -8762,20 +9093,26 @@ href="https://www.ebooksgratuits.com/newsendbook.php?id=1494&amp;format=pdf"
 target="_blank">Les Nourritures terrestres</a><br>
 1897<br>
 <br>
-"Mer informe et toujours agitée ; loin des hommes, tes flots se taisent
-; rien ne s’oppose à leur fluidité ; mais nul ne peut entendre leur
-silence ; sur la plus frêle chaloupe, déjà se heurtent-ils, et leur
+"Mer informe et toujours agitée&nbsp;; loin des hommes, tes flots se
+taisent
+; rien ne s’oppose à leur fluidité&nbsp;; mais nul ne peut entendre
+leur
+silence&nbsp;; sur la plus frêle chaloupe, déjà se heurtent-ils, et
+leur
 bruit nous fait croire que la tempête est bruyante. Les grandes vagues
 avancent et se succèdent sans aucun bruit."<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Je te parlerai des fenêtres encore : à Naples, des
+"&nbsp;&nbsp;&nbsp; Je te parlerai des fenêtres encore&nbsp;: à Naples,
+des
 causeries sur les
-balcons, des rêveries, le soir, près des robes claires des femmes ; les
+balcons, des rêveries, le soir, près des robes claires des
+femmes&nbsp;; les
 rideaux à moitié retombés nous isolaient de la société bruyante du bal.
 Il y eut des paroles échangées, d’une si désolante délicatesse qu’après
-on restait quelque temps sans parler ; puis montait du jardin
+on restait quelque temps sans parler&nbsp;; puis montait du jardin
 l’intolérable parfum des fleurs d’orangers, et le chant des oiseaux des
-nuits d’été ; et puis ces oiseaux mêmes, par instants, se taisaient ;
+nuits d’été&nbsp;; et puis ces oiseaux mêmes, par instants, se
+taisaient&nbsp;;
 alors on entendait très faiblement le bruit des vagues."
 </div>
 <br>
@@ -8786,7 +9123,7 @@ Strindberg</a><br>
 Inferno - Traduction anglaise (1912) de Claud Field</a><br>
 <a href="https://www.gallimard.fr/catalogue/inferno/9782070764563"
 target="_blank">Inferno</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://classiques.uqam.ca/classiques/bachelard_gaston/flamme_de_la_chandelle/flamme_de_la_chandelle.pdf"
 target="_blank">La Flamme d'une chandelle</a> de Gaston Bachelard<br>
 1897<br>
@@ -8795,7 +9132,7 @@ target="_blank">La Flamme d'une chandelle</a> de Gaston Bachelard<br>
 règne un
 silence sinistre, et j’entends battre mon coeur. Alors un petit bruit
 sec me secoue comme une étincelle électrique.<br>
-&nbsp;&nbsp;&nbsp; Qu’est-ce que c’est ?<br>
+&nbsp;&nbsp;&nbsp; Qu’est-ce que c’est&nbsp;?<br>
 &nbsp;&nbsp;&nbsp; Un bloc énorme de stéarine de bougie vient de tomber
 à terre. Rien que
 cela, mais c’était une menace de mort, chez nous."<br>
@@ -8844,7 +9181,8 @@ l’humidité tout en sachant que c’était la mitraille."<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Tous les trois ans dans les cyclones, les vents et
 la mer hurlent,
-rauquent, mugissent les bardits de la tempête ; il semble alors que la
+rauquent, mugissent les bardits de la tempête&nbsp;; il semble alors
+que la
 pensée s’arrête, et qu’on soit porté par les vents et les flots entre
 la nuit du ciel et la nuit de l’océan.<br>
 ...<br>
@@ -8865,16 +9203,19 @@ target="_blank">Le Jardin des supplices</a><br>
 "Et j’entendis les bruits de luttes, au fond de la cage, des poitrines
 haletantes et sifflantes, des souffles rauques, des chutes de corps,
 des piétinements de chair, des craquements d’os, des chocs mous de
-tuerie... des râles !... De temps en temps, au-dessus du volet, une
+tuerie... des râles&nbsp;!... De temps en temps, au-dessus du volet,
+une
 face apparaissait, la proie aux dents, et disparaissait... Des abois
-encore... des râles toujours... et presque le silence... puis rien !..."<br>
+encore... des râles toujours... et presque le silence... puis
+rien&nbsp;!..."<br>
 <br>
 "Le sable de l’allée crie sous ses petits pieds, et j’écoute le bruit
 du sable qui est comme un cri de désir, et comme un baiser, et où je
 distingue, nettement rythmé, ce nom qui est partout, qui était au
 craquement des potences, au râle des agonisants, et qui emplit
-maintenant, de son obsession exquise et funèbre, tout le crépuscule :<br>
-&nbsp;&nbsp;&nbsp; — Clara !... Clara !... Clara !...<br>
+maintenant, de son obsession exquise et funèbre, tout le
+crépuscule&nbsp;:<br>
+&nbsp;&nbsp;&nbsp; — Clara&nbsp;!... Clara&nbsp;!... Clara&nbsp;!...<br>
 &nbsp;&nbsp;&nbsp; Pour le mieux entendre, le gecko s’est tu... Tout
 s’est tu..."<br>
 <br>
@@ -8885,8 +9226,8 @@ des sonorités lointaines, comme étouffées, de tam-tams et de gongs..."<br>
 <br>
 "... et j’entendis des cris, des râles, des danses, des sons de flûte,
 des résonances de métal et ce nom qui courait, haletait, de lèvres en
-lèvres, et secouait, comme un spasme, tout le bateau de fleurs :<br>
-— Clara !... Clara !... Clara !<br>
+lèvres, et secouait, comme un spasme, tout le bateau de fleurs&nbsp;:<br>
+— Clara&nbsp;!... Clara&nbsp;!... Clara&nbsp;!<br>
 La porte se referma et les bruits s’assourdirent, et les visages
 disparurent."<br>
 </div>
@@ -8922,6 +9263,34 @@ et le murmure des feuilles de marronnier se prolongeait du murmure plus
 faible des autres marronniers jusqu’à ceux plus éloignés qu’on écoutait
 des yeux, comme font les sourds, aux mouvements imperceptibles de leurs
 feuilles."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Maurice_Maeterlinck"
+target="_blank">Maurice Maeterlinck</a><br>
+<a
+href="https://fr.wikisource.org/wiki/La_Vie_des_abeilles_%28Maeterlinck%29"
+target="_blank">La Vie des abeilles</a><br>
+1901<br>
+<br>
+LIVRE II - L’E<small>SSAIM</small><br>
+<br>
+"Ce bourdonnement parfumé de miel, ce frémissement enivré des belles
+journées d’été, qui est un des plus doux plaisirs de l’éleveur
+d’abeilles, ce chant de fête du travail qui monte et qui descend tout
+autour du rucher dans le cristal de l’heure, et qui semble le murmure
+d’allégresse des fleurs épanouies, l’hymne de leur bonheur, l’écho de
+leurs odeurs suaves, la voix des oeillets blancs, du thym, des
+marjolaines, il n’est pas certain qu’elles l’entendent. Elles ont
+cependant toute une gamme de sons que nous-mêmes discernons et qui va
+de la félicité profonde à la menace, à la colère, à la détresse&nbsp;;
+elles
+ont l’ode de la reine, les refrains de l’abondance, les psaumes de la
+douleur&nbsp;: elles ont enfin les longs et mystérieux cris de guerre
+des
+princesses adolescentes dans les combats et les massacres qui précèdent
+le vol nuptial. Est-ce une musique de hasard qui n’effleure pas leur
+silence intérieur&nbsp;?"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -9011,6 +9380,29 @@ dans l’avenue&nbsp;; un silence se fit..."
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Romain_Rolland" target="_blank">Romain
+Rolland</a><br>
+<a href="https://fr.wikipedia.org/wiki/Jean-Christophe_%28roman%29"
+target="_blank">Jean-Christophe</a><br>
+<a
+href="https://www.ebooksgratuits.com/pdf/rolland_jean_christophe_1_aube.pdf"
+target="_blank">Tome I - L’Aube</a><br>
+1904<br>
+<br>
+"&nbsp;&nbsp;&nbsp; Les cloches... Voici l’aube&nbsp;! Elles se
+répondent,
+dolentes, un peu tristes, amicales, tranquilles. Au son de leurs voix
+lentes, montent des essaims de rêves, rêves du passé, désirs, espoirs,
+regrets des êtres disparus, que l’enfant ne connut point, et que
+pourtant il fut, puisqu’il fut en eux, puisqu’ils revivent en lui. Des
+siècles de souvenirs vibrent dans cette musique. Tant de deuils, tant
+de fêtes&nbsp;! – Et, du fond de la chambre, il semble, en les
+entendant,
+qu’on voie passer les belles ondes sonores qui coulent dans l’air
+léger, les libres oiseaux, et le tiède souffle du vent."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Anton_Tchekhov" target="_blank">Anton
 Tchekhov</a><br>
 <a
@@ -9063,18 +9455,18 @@ Tandis que le grand vent glapit des noms de mortes,<br>
 <br>
 Ou bruit de vieille pluie aigre sur quelque route<br>
 Qui n’invite qu’afin que le Destin s’égare<br>
-Vers le clocher aveugle à girouette bizarre ?<br>
+Vers le clocher aveugle à girouette bizarre&nbsp;?<br>
 Ecoute — plus rien — Seul, le grand silence écoute...<br>
 <br>
 Tu peux partir, ou t’endormir, ou bien mourir<br>
 Dans le sang ou la boue, ou même encore, belle,<br>
-Mendier ton pain de vieille aux pays inconnus ;<br>
+Mendier ton pain de vieille aux pays inconnus&nbsp;;<br>
 <br>
 Car nulle autre aujourd’hui ne veut m’être réelle<br>
 Que cette mort des demains et du souvenir,<br>
 Que cette cloche du moment aux lointains nus."<br>
 <br>
-dans : <a
+dans&nbsp;: <a
 href="https://fr.wikisource.org/wiki/Po%C3%A8tes_d%E2%80%99Hier_et_d%E2%80%99Aujourd%E2%80%99hui"
 target="_blank">Poètes d’Hier et d’Aujourd’hui</a> de Gérard Walch<br>
 <br>
@@ -9105,7 +9497,7 @@ Le long mendiant de la route<br>
 Est la chair de ce son sans doute<br>
 &nbsp;<br>
 Rencontre de chemin d’exil.<br>
-Ô le sinistre qui s’arrête !<br>
+Ô le sinistre qui s’arrête&nbsp;!<br>
 &nbsp;<br>
 Je vois deux yeux presque sans tête,<br>
 Deux yeux sur deux jambes de fil.<br>
@@ -9167,11 +9559,11 @@ target="_blank">La Conquête</a><br>
 <br>
 De l’est à l’ouest, du sud au nord,<br>
 Stridents et violents,<br>
-Ils vont et fuient ;<br>
+Ils vont et fuient&nbsp;;<br>
 Et leurs signaux et leurs sifflets déchirent<br>
-L’aube, le jour, le soir, la nuit ;<br>
+L’aube, le jour, le soir, la nuit&nbsp;;<br>
 Et leur fumée énorme et transversale<br>
-Barre les cités colossales ;<br>
+Barre les cités colossales&nbsp;;<br>
 Et la plaine et la grève, et les flots et les cieux,<br>
 Et le tonnerre sourd de leurs roulants essieux,<br>
 Et le bruit rauque et haletant de leurs chaudières<br>
@@ -9185,8 +9577,9 @@ href="https://fr.wikipedia.org/wiki/Jules_Romains" target="_blank">Jules
 Romains</a><br>
 <a href="https://archive.org/details/lavieunanimep00roma/"
 target="_blank">La vie unanime</a><br>
-cité dans : <a href="https://journals.openedition.org/filigrane/228"
-target="_blank">De la symphonie du monde à la symphonie de bruits</a>
+cité dans&nbsp;: <a
+href="https://journals.openedition.org/filigrane/228" target="_blank">De
+la symphonie du monde à la symphonie de bruits</a>
 de <a href="https://en.wikipedia.org/wiki/Marc_Battier" target="_blank">Marc
 Battier</a><br>
 1908<br>
@@ -9194,26 +9587,26 @@ Battier</a><br>
 "L'entonnoir de la rue est mousseux de bruits acres."<br>
 <br>
 "Des strapontins grincent. On entre. Un enfant tousse.<br>
-Puis les bruits isolés s'accordent, se pénètrent ;<br>
-Une même tiédeur résume tous les souffles ;<br>
-Les parfums ne sont plus séparés des relents ;<br>
+Puis les bruits isolés s'accordent, se pénètrent&nbsp;;<br>
+Une même tiédeur résume tous les souffles&nbsp;;<br>
+Les parfums ne sont plus séparés des relents&nbsp;;<br>
 Et les bruits, les odeurs, les moiteurs, les haleines<br>
 S'unissent pour remplir l'espace illuminé."<br>
 <br>
-"Mais le rythme de leur machine est doux ;<br>
-Elle ne fait qu'un bruit enseveli :<br>
+"Mais le rythme de leur machine est doux&nbsp;;<br>
+Elle ne fait qu'un bruit enseveli&nbsp;:<br>
 Ronron de rouet et tic-tac d'horloge.<br>
 Comme dans un lit ou dans un hamac<br>
 La foule en bateau se berce et somnole."<br>
 <br>
-"&nbsp;&nbsp; Quelqu'un descend un escalier ;<br>
+"&nbsp;&nbsp; Quelqu'un descend un escalier&nbsp;;<br>
 &nbsp;&nbsp;&nbsp; Un enfant derrière le mur<br>
-&nbsp;&nbsp;&nbsp; Pleure ; un piano recommence<br>
+&nbsp;&nbsp;&nbsp; Pleure&nbsp;; un piano recommence<br>
 &nbsp;&nbsp;&nbsp; Sans fin la même mélodie,<br>
 &nbsp;&nbsp;&nbsp; Qu'on voit paraître et disparaître<br>
 &nbsp;&nbsp;&nbsp; Comme à travers une forêt.<br>
 <br>
-Là-bas, est-ce un grelot, ou le pas d'un cheval ?<br>
+Là-bas, est-ce un grelot, ou le pas d'un cheval&nbsp;?<br>
 Une voix éblouit le silence, et s'y noie.<br>
 A gauche, un cordonnier tape le cuir durci.<br>
 <br>
@@ -9255,12 +9648,12 @@ craque
 tout entière... Puis, un grand calme mort."<br>
 <br>
 "... Minne entend les arbres gémir... Un vacarme creux couvre leur
-plainte ; le tonnerre sonne vide et faux, rejeté par les échos des
+plainte&nbsp;; le tonnerre sonne vide et faux, rejeté par les échos des
 petites montagnes... « Ce n’est pas le même tonnerre qu’à Paris, songe
 Minne, pliée en chien de fusil sur son lit découvert... J’entends la
 porte de la chambre de Maman... »"<br>
 <br>
-"... un troupeau de moutons : petits sabots secs criblant le sol,
+"... un troupeau de moutons&nbsp;: petits sabots secs criblant le sol,
 bêlements en gamme disloquée, odeur caséeuse et pacifique... Minne
 entend le souffle des chiens qui vont et viennent, frôle les rondes
 croupes laineuses. Ils passent comme la grêle, et Minne peut croire un
@@ -9298,7 +9691,8 @@ dans la cuisine. Mon père enfonce les portes de ma chambre et passe,
 vêtu d’une robe de chambre qui traîne sur ses talons, on gratte les
 cendres du poêle dans la chambre d’à côté, Valli demande à tout hasard,
 criant à travers l’antichambre comme dans une rue de Paris, si le
-chapeau de mon père a été bien brossé, un chut ! qui se veut mon allié
+chapeau de mon père a été bien brossé, un chut&nbsp;! qui se veut mon
+allié
 soulève les cris d’une voix en train de répondre. La porte de
 l’appartement est déclenchée et fait un bruit qui semble sortir d’une
 gorge enrhumée, puis elle s’ouvre un peu plus en produisant une note
@@ -9357,13 +9751,15 @@ travail.&nbsp; Sôsuke venait d’assister, au-dehors, à cette animation
 fébrile de la
 rue qui évoque comme un effort fait par la foule des citadins pour
 franchir cette froide époque et entrer le plus tôt possible dans la
-saison printanière ; ce bruit que faisaient les ciseaux retentissait à
+saison printanière&nbsp;; ce bruit que faisaient les ciseaux
+retentissait à
 ses oreilles, comme l’écho d’une impatiente agitation."<br>
 <br>
 "Au milieu du bruit du vent, mélangé à celui que faisait la voiture, le
 cou contracté, il fixait toujours un même point. Lorsqu’il descendit,
 son attention fut attirée par le vrombissement du vent dans les fils
-télégraphiques qui étaient tendus au-dessus de sa tête ; ..."&nbsp;
+télégraphiques qui étaient tendus au-dessus de sa tête&nbsp;;
+..."&nbsp;
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -9379,18 +9775,24 @@ target="_blank">Les Cahiers de Malte Laurids Brigge - Traduction
 <br>
 "&nbsp;&nbsp;&nbsp; Ô nuit sans objets. Ô fenêtre sourde au dehors, ô
 portes closes avec
-soin ; pratiques venues d’anciens temps, transmises, vérifiées, jamais
+soin&nbsp;; pratiques venues d’anciens temps, transmises, vérifiées,
+jamais
 entièrement comprises. Ô silence dans la cage de l’escalier, silence
-dans les chambres voisines, silence là-haut, au plafond. Ô mère : ô toi
+dans les chambres voisines, silence là-haut, au plafond. Ô mère&nbsp;:
+ô toi
 unique, qui t’es mise devant tout ce silence, au temps que j’étais
-enfant. Qui le prends sur toi, qui dis : « Ne t’effraie pas, c’est moi
+enfant. Qui le prends sur toi, qui dis&nbsp;: « Ne t’effraie pas, c’est
+moi
 ». Qui as le courage, en pleine nuit, d’être le silence pour ce qui a
 peur, pour ce qui périt de peur. Tu allumes une lumière et le bruit
-déjà c’est toi. Tu la soulèves et tu dis : « C’est moi, ne t’effraie
-pas ». Et tu la déposes, lentement, et il n’y a pas de doute : c’est
+déjà c’est toi. Tu la soulèves et tu dis&nbsp;: « C’est moi, ne
+t’effraie
+pas ». Et tu la déposes, lentement, et il n’y a pas de doute&nbsp;:
+c’est
 toi, tu es la lumière autour des objets familiers et intimes qui sont
 là, sans arrière–sens, bons, simples, certains. Et lorsque quelque
-chose remue dans le mur ou fait un pas dans le plancher : tu souris
+chose remue dans le mur ou fait un pas dans le plancher&nbsp;: tu
+souris
 seulement, tu souris, souris, transparente sur un fond clair, au visage
 angoissé qui te sonde comme si tu étais dans le secret de chaque son
 étouffé, d’accord avec lui et de concert."<br>
@@ -9409,7 +9811,8 @@ particulier - Traduction (1954) de Pierre Volboudt</a><br>
 <br>
 " Un mot qu’on répète, jeu auquel la jeunesse aime à se livrer et
 qu’elle oublie ensuite, finit par perdre toute référence à son sens
-extérieur. La valeur devenue abstraite de l’objet désigné disparaît ;
+extérieur. La valeur devenue abstraite de l’objet désigné
+disparaît&nbsp;;
 seul, le « son » du mot demeure. Ce « son pur », nous le percevons
 peut-être inconsciemment en même temps que l’objet – réel ou qui a fini
 par devenir abstrait. Mais alors ce son apparaît au premier plan pour
@@ -9459,7 +9862,7 @@ L’appel du gondolier, à la fois avertissement et salut, provoquait, par
 une singulière convention, une réponse dans le lointain du labyrinthe
 silencieux."<br>
 <br>
-"La nuit régnait et ses sens étaient en éveil ; car
+"La nuit régnait et ses sens étaient en éveil&nbsp;; car
 venant du lointain on entendait s’approcher un tumulte, un fracas, un
 brouhaha fait d’un bruit de chaînes, de trompettes, de grondements
 sourds pareils au tonnerre, des cris aigus de la jubilation et d’un
@@ -9508,7 +9911,8 @@ target="_blank">Le vieux Garain</a><br>
 des fifres, des
 violons, des trompes, des cors, des grelots et des tambours. Sous notre
 petite fenêtre, tout cela sonnait, tambourinait, couaillait et raclait.
-Puis la bande s'éloignait. On se croyait délivré ; mais elle revenait
+Puis la bande s'éloignait. On se croyait délivré&nbsp;; mais elle
+revenait
 en sourdine. On l'entendait se ramener en petit bruit doucereux, pour
 éclater tout à coup contre les vitres en une vraie tempête, où se
 mêlaient et se broyaient tous les bruits possibles. Tous ces jeunes
@@ -9549,7 +9953,7 @@ La Peinture des sons, bruits et odeurs – Manifeste futuriste<br>
 <a href="https://www.champ-vallon.com/giovanni-lista-le-futurisme/"
 target="_blank">Giovanni Lista - Le Futurisme, textes et manifestes
 (1909-1944)</a><br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="http://ntemusique.free.fr/agregation/Futurisme.pdf"
 target="_blank">Musique et Arts plastiques</a> de <a
 href="http://jeanyvesbosseur.fr/" target="_blank">Jean-Yves Bosseur</a><br>
@@ -9561,11 +9965,12 @@ forme</span>
 triangulaires, ellipsoïdaux, oblongs, coniques, sphériques,
 spiraliques, etc.<br>
 &nbsp;&nbsp;&nbsp; <span style="font-style: italic;">Au point de vue
-de la couleur</span> : il y a des sons, des bruits et des odeurs
+de la couleur</span>&nbsp;: il y a des sons, des bruits et des odeurs
 jaunes, rouges, verts, indigo, bleu-ciel et violets.<br>
 &nbsp;&nbsp;&nbsp; Dans les gares, dans les usines, garages et hangars,
 dans le monde mécanique et sportif les sons, bruits et odeurs sont
-presque toujours rouges ; dans les restaurants, cafés et salons ils
+presque toujours rouges&nbsp;; dans les restaurants, cafés et salons
+ils
 sont argentés, jaunes et violets. Tandis que les sons, bruits et odeurs
 des animaux sont jaunes et bleus, les sons, bruits et odeurs de la
 femme sont verts, bleu-ciel et violets."<br>
@@ -9579,46 +9984,46 @@ Les Poésies de A.O. Barnabooth<br>
 <br>
 cité par <a target="_blank"
 href="https://data.over-blog-kiwi.com/5/98/25/87/20200925/ob_8558d3_larbaud-thalassa.pdf">Daniel
-Lefèvre</a> :<br>
+Lefèvre</a>&nbsp;:<br>
 <br>
 Thalassa<br>
 <br>
-"Bruits du navire : voix dans un corridor,<br>
+"Bruits du navire&nbsp;: voix dans un corridor,<br>
 Craquements des boiseries, grincements des lampes oscillantes,<br>
 Rythme des machineries, leur odeur fade par bouffées,<br>
 Cris mangés de vent, qui brouillent la musique<br>
-D’une mandoline égrenant : ‘Sobre las olas del mar...’<br>
+D’une mandoline égrenant&nbsp;: ‘Sobre las olas del mar...’<br>
 Et le bruit coutumier qui finit par être silence.<br>
 &nbsp;<br>
-Oh ! sur le pont, là-haut, le vent long et féroce, le vent pirate<br>
+Oh&nbsp;! sur le pont, là-haut, le vent long et féroce, le vent pirate<br>
 Sifflant dans les cordages, et faisant claquer comme un fouet<br>
 Le drapeau de bandes et d’étoiles aux trois couleurs..."<br>
 <br>
-cité dans : <a href="https://hdl.handle.net/2078.5/52036"
+cité dans&nbsp;: <a href="https://hdl.handle.net/2078.5/52036"
 target="_blank">Sur les rails De Victor Hugo à Jacques Roubaud</a> de
-Anne Reverseau : <br>
+Anne Reverseau&nbsp;: <br>
 <br>
 "Prête-moi ton grand bruit, ta grande allure si douce,<br>
 Ton glissement nocturne à travers l’Europe illuminée,<br>
-Ô train de luxe ! et l’angoissante musique<br>
+Ô train de luxe&nbsp;! et l’angoissante musique<br>
 Qui bruit le long de tes couloirs de cuir doré,<br>
 Tandis que derrière les portes laquées, aux loquets de cuivre lourd,<br>
 Dorment les millionnaires.<br>
 Je parcours en chantonnant tes couloirs<br>
 Et je suis ta course vers Vienne et Budapesth,<br>
 Mêlant ma voix à tes cent mille voix,<br>
-Ô Harmonika-Zug !<br>
+Ô Harmonika-Zug&nbsp;!<br>
 ...<br>
 Prêtez-moi, ô Orient-Express, Sud-Brenner-Bahn, prêtez-moi<br>
 Vos miraculeux bruits sourds et<br>
-Vos vibrantes voix de chanterelle ;<br>
+Vos vibrantes voix de chanterelle&nbsp;;<br>
 Prêtez-moi la respiration légère et facile<br>
 Des locomotives hautes et minces, aux mouvements<br>
 Si aisés, les locomotives des rapides,<br>
 Précédant sans effort quatre wagons jaunes à lettres d’or<br>
 Dans les solitudes montagnardes de la Serbie,<br>
 Et, plus loin, à travers la Bulgarie pleine de roses...<br>
-Ah ! il faut que ces bruits et que ce mouvement<br>
+Ah&nbsp;! il faut que ces bruits et que ce mouvement<br>
 Entrent dans mes poèmes..."<br>
 </div>
 <br>
@@ -9676,7 +10081,7 @@ l'avait heurté, suivi
 d'une ample chute légère comme de grains de sable qu'on eût laissés
 tomber d'une fenêtre au-dessus, puis la chute s'étendant, se réglant,
 adoptant un rythme, devenant fluide, sonore, musicale, innombrable,
-universelle : c'était la pluie."<br>
+universelle&nbsp;: c'était la pluie."<br>
 <br>
 "Avant de repartir nous restions longtemps à manger des fruits, du pain
 et du chocolat, sur l'herbe où parvenaient jusqu'à nous, horizontaux,
@@ -9698,23 +10103,24 @@ target="_blank">Sébastien en rêve</a><br>
 <a href="https://heros-limite.com/livres/reve-et-folie-autres-poemes/"
 target="_blank">Au bord du marais - Traduction (1956) de Henri Stierlin</a><br>
 <br>
-"Promeneur dans le vent noir ; les roseaux secs chuchotent doucement<br>
+"Promeneur dans le vent noir&nbsp;; les roseaux secs chuchotent
+doucement<br>
 Dans le calme du marécage. Au ciel gris<br>
-Passe un vol d’oiseaux sauvages ;<br>
+Passe un vol d’oiseaux sauvages&nbsp;;<br>
 Diagonale sur les eaux sombres.<br>
 <br>
 Tumulte. Au fond d’une cabane délabrée,<br>
-La pourriture aux ailes noires prend son envol ;<br>
+La pourriture aux ailes noires prend son envol&nbsp;;<br>
 Des bouleaux rabougris gémissent dans le vent.<br>
 <br>
-Soirée dans une auberge abandonnée ; sur le chemin du retour<br>
+Soirée dans une auberge abandonnée&nbsp;; sur le chemin du retour<br>
 S’attarde la douce mélancolie des troupeaux qui paissent.<br>
-Apparition nocturne : des crapauds sortent des eaux argentées."<br>
+Apparition nocturne&nbsp;: des crapauds sortent des eaux argentées."<br>
 <br>
 <a
 href="https://www.gallimard.fr/catalogue/oeuvres-completes/9782070281299"
-target="_blank">1ere version : Décembre - Traduction (1972) de Marc
-Petit &amp; Jean-Claude Schneider</a><br>
+target="_blank">Décembre - Traduction (1972) de Marc Petit &amp;
+Jean-Claude Schneider</a><br>
 <br>
 "Le manteau dans le vent noir&nbsp;; doucement murmure le roseau
 desséché<br>
@@ -9748,9 +10154,11 @@ le bruit du vent ou le ressac de la mer."<br>
 "... à la place Saint-Marc, où <span style="font-style: italic;">j'entends</span>
 la présence d'une foule de
 fantômes. Ne connaîtrais-je pas, privée soudain de la vue, la même
-angoisse ? Car tous les bruits du jour résonnent ici : pas alertes,
+angoisse&nbsp;? Car tous les bruits du jour résonnent ici&nbsp;: pas
+alertes,
 voix
-de femmes et d'enfants, tintements de cuillères et de verrerie, mieux :
+de femmes et d'enfants, tintements de cuillères et de verrerie,
+mieux&nbsp;:
 le son d'un bon orchestre, tout proche, qui joue, — sans rancune, — une
 valse viennoise..." </div>
 <br>
@@ -9760,11 +10168,12 @@ Döblin</a><br>
 <a
 href="https://de.wikipedia.org/wiki/Die_drei_Spr%C3%BCnge_des_Wang-lun"
 target="_blank">Die drei Sprünge des Wang-lun, Chinesischer Roman</a><br>
-Les trois bonds de Wang Lun : roman chinois - Traduction (1932) de Eric
+Les trois bonds de Wang Lun&nbsp;: roman chinois - Traduction (1932) de
+Eric
 Pierre Isler<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://cerisy-colloques.fr/wp-content/uploads/2020/05/DixNeufCentTreize-PubCerisy2015.pdf"
-target="_blank">1913 : cent ans après - Enchantements et
+target="_blank">1913&nbsp;: cent ans après - Enchantements et
 désenchantements</a> de Colette Camelin et Marie-Paule Berranger<br>
 1915<br>
 <br>
@@ -9778,7 +10187,7 @@ discordant, saccadé.<br>
 ...<br>
 Je ne blâme pas ces vibrations déconcertantes. Mais je ne m’y retrouve
 pas. Je ne sais pas à qui sont ces voix. Quelle est donc cette âme qui
-a besoin d’une voûte de résonance aussi écrasante ?"<br>
+a besoin d’une voûte de résonance aussi écrasante&nbsp;?"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -9791,7 +10200,8 @@ target="_blank">Souvenirs de guerre 1914-1915</a><br>
 <br>
 "Les nuits étaient très sombres. Les yeux ne servaient de rien. Pour
 prévenir les surprises, nous ne pouvions compter que sur nos oreilles.
-J’appris à discerner les sons qui composent le grand murmure nocturne :
+J’appris à discerner les sons qui composent le grand murmure
+nocturne&nbsp;:
 le « tap-tap » des gouttes de pluie sur le feuillage, si semblable au
 rythme de pas lointains, le froissement un peu métallique des feuilles
 très sèches tombant sur un sol déjà jonché, que les hommes prirent tant
@@ -9839,18 +10249,19 @@ feu</a><br>
 <br>
 L’Aube<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Et puis, quel est ce silence ? Il est prodigieux.
+"&nbsp;&nbsp;&nbsp; Et puis, quel est ce silence&nbsp;? Il est
+prodigieux.
 Pas un bruit, sinon, de temps en temps, la chute d’une motte de terre
 dans l’eau, au milieu de cette paralysie fantastique du monde. On ne
 tire pas... Pas d’obus, parce qu’ils n’éclateraient pas. Pas de balles,
 parce que les hommes...<br>
-&nbsp;&nbsp;&nbsp; Les hommes, où sont les hommes ? "<br>
+&nbsp;&nbsp;&nbsp; Les hommes, où sont les hommes&nbsp;? "<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://nicolas.demassieux.fr/2022/02/02/lalmanach-hachette-wikipedia-de-poche-pendant-80-ans/"
 target="_blank">Almanach Hachette</a><br>
-Cité dans : <a
+Cité dans&nbsp;: <a
 href="https://shs.cairn.info/la-fin-du-monde-est-un-concept-sans-avenir--9782021483888-page-938?lang=fr"
 target="_blank">L’avant-garde de l’oubli</a> (1994) de Paul
 Virilio&nbsp; <br>
@@ -9901,8 +10312,9 @@ d’eaux chaudes.<br>
 &nbsp;&nbsp; &nbsp;Ensuite, ce beau matin se continua dans la molle
 Tahiti. Nous voilà au marché de Papeete, les lascives vahinés de la
 Nouvelle-Cythère y erraient, on entendait leur beau langage guttural et
-presque semblable au grec antique ; on entendait aussi la voix des
-Chinois qui vendent le thé, le café, le beurre et les gâteaux ; le son
+presque semblable au grec antique&nbsp;; on entendait aussi la voix des
+Chinois qui vendent le thé, le café, le beurre et les gâteaux&nbsp;; le
+son
 des accordéons et des guimbardes...<br>
 &nbsp;&nbsp; &nbsp;Nous voici en Amérique, la prairie est immense, une
 ville sans doute a surgi, autour de cette station d’où repart le
@@ -9917,7 +10329,7 @@ Mexico.<br>
 cavalcade carnavalesque. Les balles de caoutchouc, lancées par des
 mains sûres, s’aplatissent avec bruit sur les visages et répandent les
 eaux de senteur comme les alcancies moresques d’autrefois, plic, ploc,
-rires, ah ! ah !<br>
+rires, ah&nbsp;! ah&nbsp;!<br>
 ...<br>
 &nbsp;&nbsp; &nbsp;Les doigts du roi coururent sur les touches, au
 hasard, faisant s’élever, simultanément en quelque sorte, toutes les
@@ -9995,7 +10407,7 @@ Un vaste et puissant paysage<br>
 Qui change et luit comme un visage<br>
 Devant le seuil de ma maison.<br>
 ...<br>
-Un bruit s’entend : c’est un ruisseau<br>
+Un bruit s’entend&nbsp;: c’est un ruisseau<br>
 Qui abaisse de pente en pente<br>
 Le geste bleu de son eau lente<br>
 Jusqu’à la crique d’un hameau.<br>
@@ -10018,17 +10430,20 @@ Mouchard et Hans Hartje</a><br>
 "Puisque l'essence du gramophone a son origine dans le dépôt graphique
 des sons, pourquoi ne réussirait-on pas à transformer des lignes et des
 tracés d'origine élémentaire tels qu'ils se trouvent dans la nature en
-une apparition sonore ? La ligne singulière de la suture, par exemple,
+une apparition sonore&nbsp;? La ligne singulière de la suture, par
+exemple,
 transposée dans la dimension de la profondeur, ne devrait-elle pas
-réellement émettre une sorte de « musique » ? Et ne serait-ce pas une
+réellement émettre une sorte de « musique »&nbsp;? Et ne serait-ce pas
+une
 chose inouïe (et tout de suite acceptée) de mettre en sons les
 signatures innombrables de la création qui durent dans le squelette,
 dans la pierre, en mille endroits selon les variations et les tournures
-les plus étranges ? La fissure dans le bois, la démarche d'un insecte :
+les plus étranges&nbsp;? La fissure dans le bois, la démarche d'un
+insecte&nbsp;:
 notre oeil est exercé à les suivre et à les constater. Quel cadeau pour
 notre ouïe, si l'on réussissait à transformer en événement auditif ce
 zig-zag (dans lequel le hasard ne représente finalement rien d'autre
-qu'une société par actions fondée selon des lois) !"<br>
+qu'une société par actions fondée selon des lois)&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -10054,11 +10469,13 @@ oreilles hallucinées par le silence."<br>
 <br>
 "J’entendais le tic tac de la montre de Saint-Loup, laquelle ne devait
 pas être bien loin de moi. Ce tic tac changeait de place à tout moment,
-car je ne voyais pas la montre ; il me semblait venir de derrière moi,
+car je ne voyais pas la montre&nbsp;; il me semblait venir de derrière
+moi,
 de devant, d’à droite, d’à gauche, parfois s’éteindre comme s’il était
 très loin. Tout d’un coup je découvris la montre sur la table. Alors
 j’entendis le tic tac en un lieu fixe d’où il ne bougea plus. Je
-croyais l’entendre à cet endroit-là ; je ne l’y entendais pas, je l’y
+croyais l’entendre à cet endroit-là&nbsp;; je ne l’y entendais pas, je
+l’y
 voyais, les sons n’ont pas de lieu. Du moins les rattachons-nous à des
 mouvements et par là ont-ils l’utilité de nous prévenir de ceux-ci, de
 paraître les rendre nécessaires et naturels. Certes il arrive
@@ -10072,7 +10489,8 @@ Alors que le malade lise, et les pages se tourneront silencieusement
 comme si elles étaient feuilletées par un dieu. La lourde rumeur d’un
 bain qu’on prépare s’atténue, s’allège et s’éloigne comme un
 gazouillement céleste. Le recul du bruit, son amincissement, lui ôtent
-toute puissance agressive à notre égard ; affolés tout à l’heure par
+toute puissance agressive à notre égard&nbsp;; affolés tout à l’heure
+par
 des coups de marteau qui semblaient ébranler le plafond sur notre tête,
 nous nous plaisons maintenant à les recueillir, légers, caressants,
 lointains comme un murmure de feuillages jouant sur la route avec le
@@ -10083,7 +10501,8 @@ se sont mises à jouer avec nous. Et à ce propos on peut se demander si
 pour l’Amour (ajoutons même à l’Amour l’amour de la vie, l’amour de la
 gloire, puisqu’il y a, paraît-il, des gens qui connaissent ces deux
 derniers sentiments) on ne devrait pas agir comme ceux qui, contre le
-bruit, au lieu d’implorer qu’il cesse, se bouchent les oreilles ; et, à
+bruit, au lieu d’implorer qu’il cesse, se bouchent les oreilles&nbsp;;
+et, à
 leur imitation, reporter notre attention, notre défensive, en
 nous-même, leur donner comme objet à réduire, non pas l’être extérieur
 que nous aimons, mais notre capacité de souffrir par lui.<br>
@@ -10091,24 +10510,29 @@ que nous aimons, mais notre capacité de souffrir par lui.<br>
 &nbsp;&nbsp;&nbsp; Pour revenir au son, qu’on épaississe encore les
 boules qui ferment le
 conduit auditif, elles obligent au pianissimo la jeune fille qui jouait
-au-dessus de notre tête un air turbulent ; qu’on enduise une de ces
+au-dessus de notre tête un air turbulent&nbsp;; qu’on enduise une de
+ces
 boules d’une matière grasse, aussitôt son despotisme est obéi par toute
 la maison, ses lois mêmes s’étendent au dehors. Le pianissimo ne suffit
 plus, la boule fait instantanément fermer le clavier et la leçon de
-musique est brusquement finie ; le monsieur qui marchait sur notre tête
-cesse d’un seul coup sa ronde ; la circulation des voitures et des
+musique est brusquement finie&nbsp;; le monsieur qui marchait sur notre
+tête
+cesse d’un seul coup sa ronde&nbsp;; la circulation des voitures et des
 tramways est interrompue comme si on attendait un Chef d’État. Et cette
 atténuation des sons trouble même quelquefois le sommeil au lieu de le
 protéger. Hier encore les bruits incessants, en nous décrivant d’une
 façon continue les mouvements dans la rue et dans la maison,
-finissaient par nous endormir comme un livre ennuyeux ; aujourd’hui, à
+finissaient par nous endormir comme un livre ennuyeux&nbsp;;
+aujourd’hui, à
 la surface de silence étendue sur notre sommeil, un heurt plus fort que
 les autres arrive à se faire entendre, léger comme un soupir, sans lien
-avec aucun autre son, mystérieux ; et la demande d’explication qu’il
+avec aucun autre son, mystérieux&nbsp;; et la demande d’explication
+qu’il
 exhale suffit à nous éveiller. Que l’on retire pour un instant au
 malade les cotons superposés à son tympan, et soudain la lumière, le
 plein soleil du son se montre de nouveau, aveuglant, renaît dans
-l’univers ; à toute vitesse rentre le peuple des bruits exilés ; on
+l’univers&nbsp;; à toute vitesse rentre le peuple des bruits
+exilés&nbsp;; on
 assiste, comme si elles étaient psalmodiées par des anges musiciens, à
 la résurrection des voix. Les rues vides sont remplies pour un instant
 par les ailes rapides et successives des tramways chanteurs. Dans la
@@ -10133,14 +10557,14 @@ charognards gémissaient, en planant.<br>
 &nbsp;&nbsp;&nbsp; Derrière la Pombo ou derrière la Bamba, quelqu’un
 chantait<br>
 &nbsp;&nbsp;&nbsp; — <span style="font-style: italic;">Ehé... yaba...
-ho !</span><br>
+ho&nbsp;!</span><br>
 &nbsp;&nbsp;&nbsp; On devait travailler, quelque part, là-bas, toute
 chanson rythmant un
 effort.<br>
 &nbsp;&nbsp;&nbsp; La chanson monotone décomposait la quiétude
 ambiante. Lorsqu’elle
 cessait, on n’entendait plus que le crépitement de la brousse séchée
-par le soleil ou l’éclatement des siliques des tamariniers ; on ne
+par le soleil ou l’éclatement des siliques des tamariniers&nbsp;; on ne
 percevait plus que tous ces bruits menus dont est fait le silence. Puis
 la chanson reprenait plus indistincte, là-bas..."<br>
 <br>
@@ -10150,7 +10574,7 @@ maïs. Le ronronnement des tam-tams anime des « yangbas », on ne sait
 où. De distance en distance, des foyers s’allument. On devine les
 cases, aux fumées. Suivant l’espèce, des crapauds flûtent, meuglent,
 glapissent ou cliquettent. Djouma, le petit chien roux, aboie, aboie.
-Quelle est cette stupeur ? D’où provient cette angoisse ?"<br>
+Quelle est cette stupeur&nbsp;? D’où provient cette angoisse&nbsp;?"<br>
 <br>
 "Et pendant un long moment, on n’entendit plus que le zonzonnement des
 abeilles.<br>
@@ -10165,17 +10589,22 @@ perdus sur les collines, des vallons abritant d’autres villages
 provenaient et des chansons monotones, et le bruit des pilons écrasant
 le manioc sec, ..."<br>
 <br>
-"Rien n’échappait à ses oreilles : ni le ronflement de Bissi’ngalé ; ni
+"Rien n’échappait à ses oreilles&nbsp;: ni le ronflement de
+Bissi’ngalé&nbsp;; ni
 le sibilement des lézards margouillats nichés sous le chaume grouillant
-de termites ; ni le zonzon des moustiques en quête de chair fraîche et
-de sang chaud ; ni la douce chanson d’eau, tantôt proche, tantôt
+de termites&nbsp;; ni le zonzon des moustiques en quête de chair
+fraîche et
+de sang chaud&nbsp;; ni la douce chanson d’eau, tantôt proche, tantôt
 lointaine, de la sinueuse Ouahmbélé, polissant et repolissant les
-galets de son lit ou pourléchant ses rives fourrées de brousse ; ni le
+galets de son lit ou pourléchant ses rives fourrées de brousse&nbsp;;
+ni le
 murmure que le vent, truchement de l’infini, susurre aux herbes lourdes
 de rosée ou chuchote en cachette aux arbres, qui jasent du matin au
-soir en s’éventant de leurs feuilles ; ni le coassement des crapauds,
-ni le crissement des cigales ; ni le cri des rapaces nocturnes épiant
-les ténèbres ; ni cette grande rumeur odorante et opiniâtre,
+soir en s’éventant de leurs feuilles&nbsp;; ni le coassement des
+crapauds,
+ni le crissement des cigales&nbsp;; ni le cri des rapaces nocturnes
+épiant
+les ténèbres&nbsp;; ni cette grande rumeur odorante et opiniâtre,
 frémissante et mystérieuse, cette immense rumeur unanime, qui semble
 sourdre, la nuit, des vivantes profondeurs de la terre, et qui est
 peut-être l’indicatif d’appel des végétaux en voie de germination, à
@@ -10217,9 +10646,11 @@ target="_blank">Le château - Traduction (1938) de Alexandre Vialatte</a><br>
 "... on entendait des voix, des coups de marteau, des coups de
 sonnette. Mais on n’avait pas l’impression d’une gaieté particulière.
 Les voix étaient assourdies, c’est à peine si de loin on pouvait
-comprendre un mot ; il ne semblait d’ailleurs pas qu’on eût affaire à
-des conversations ; il s’agissait sans doute simplement de quelqu’un
-qui dictait ou lisait quelque chose ; c’était précisément dans les
+comprendre un mot&nbsp;; il ne semblait d’ailleurs pas qu’on eût
+affaire à
+des conversations&nbsp;; il s’agissait sans doute simplement de
+quelqu’un
+qui dictait ou lisait quelque chose&nbsp;; c’était précisément dans les
 chambres d’où venaient des bruits de verres et d’assiettes que l’on
 n’entendait pas un mot et les bruits de marteau faisaient songer à K.
 qu’on lui avait raconté que bien des fonctionnaires, pour se distraire
@@ -10238,19 +10669,20 @@ href="https://fr.wikisource.org/w/index.php?title=Page:Colette_-_%C5%92uvres_com
 target="_blank">La Noisette Creuse</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; La noisette collée à l’oreille, elle écoute. « Ça
-chante. Ça dit : hû-û-û... » <br>
+chante. Ça dit&nbsp;: hû-û-û... » <br>
 &nbsp;&nbsp;&nbsp; Elle écoute, la bouche entr’ouverte, les sourcils
 relevés touchant sa frange de cheveux plats. Ainsi immobile, et comme
 désaffectée par l’attention, elle n’a presque plus d’âge. Elle regarde
 sans le voir l’horizon familier de ses vacances.<br>
-... « Qu’est-ce que tu fais de cette vieille noisette ? » Mieux vaut se
+... « Qu’est-ce que tu fais de cette vieille noisette&nbsp;? » Mieux
+vaut se
 taire, et cacher, tantôt dans une poche, tantôt dans un vase vide ou
 dans le nœud d’un mouchoir, la noisette qu’un instant, impossible à
 prévoir, dépouillera de toutes ses vertus, mais qui pour l’heure
 chante, contre l’oreille de Bel-Gazou, ce chant qui la tient immobile
 et comme enracinée...<br>
-&nbsp;&nbsp;&nbsp; — Je vois ! Je vois la chanson ! Elle est aussi fine
-qu’un cheveu, elle est aussi fine qu’une herbe !... "<br>
+&nbsp;&nbsp;&nbsp; — Je vois&nbsp;! Je vois la chanson&nbsp;! Elle est
+aussi fine qu’un cheveu, elle est aussi fine qu’une herbe&nbsp;!... "<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -10267,7 +10699,7 @@ cellspacing="2">
 <td style="vertical-align: top; width: 50%; text-align: left;"> <a
 href="https://www.ebooksgratuits.com/ebooks.php?auteur=Joyce_James"
 target="_blank">Ulysse - Traduction (1929) d’Auguste Morel, Valery
-Larbaud, Stuart Gilbert et l’auteur</a> :<br>
+Larbaud, Stuart Gilbert et l’auteur</a>&nbsp;:<br>
 <br>
 "<span style="font-style: italic;">... De lourds canons-revolvers
 tonnent. Pandémonium. Les troupes se
@@ -10285,7 +10717,7 @@ maintenant."<br>
 </td>
 <td style="vertical-align: top; width: 50%; text-align: left;"> <a
 href="https://www.gallimard.fr/Catalogue/GALLIMARD/Du-monde-entier/Ulysse2#"
-target="_blank">Ulysse - Traduction (2004) de Bernard Hoepffner</a> :<br>
+target="_blank">Ulysse - Traduction (2004) de Bernard Hoepffner</a>&nbsp;:<br>
 <br>
 "<span style="font-style: italic;">... Lourdes détonations des
 mitrailleuses Gatling. Pandémonium. Troupes se
@@ -10382,14 +10814,16 @@ l'orchestre qui venait me charmer dès le matin.<br>
 ...<br>
 Le ronflement d'un violon était dû parfois au passage d'une automobile,
 parfois à ce que je n'avais pas mis assez d'eau dans ma bouillotte
-électrique. Au milieu de la symphonie détonnait un « air » démodé :
+électrique. Au milieu de la symphonie détonnait un « air »
+démodé&nbsp;:
 remplaçant la vendeuse de bonbons qui accompagnait d'habitude son air
 avec une crécelle, le marchand de jouets, au mirliton duquel était
 attaché un pantin qu'il faisait mouvoir en tous sens, promenait
 d'autres pantins et, sans souci de la déclamation rituelle de Grégoire
 le Grand, de la déclamation réformée de Palestrina et de la déclamation
 lyrique des modernes, entonnait à pleine voix, partisan attardé de la
-pure mélodie : « Allons les papas, allons les mamans, contentez vos
+pure mélodie&nbsp;: « Allons les papas, allons les mamans, contentez
+vos
 petits enfants&nbsp;; c'est moi qui les fais, c'est moi qui les vends,
 et
 c'est moi qui boulotte l'argent. Tra la la la. Tra la la lalaire, tra
@@ -10398,9 +10832,10 @@ coiffés
 d'un béret, n'essayaient pas de lutter avec cet aria vivace, et c'est
 sans rien dire qu'ils offraient de petites statuettes. Cependant qu'un
 petit fifre réduisait le marchand de jouets à s'éloigner et à chanter
-plus confusément, quoique presto : « Allons les papas, allons les
+plus confusément, quoique presto&nbsp;: « Allons les papas, allons les
 mamans. » Le petit fifre était-il un de ces dragons que j'entendais le
-matin à Doncières&nbsp;? Non, car ce qui suivait c'étaient ces mots : «
+matin à Doncières&nbsp;? Non, car ce qui suivait c'étaient ces
+mots&nbsp;: «
 Voilà le réparateur de faïence et de porcelaine. Je répare le verre, le
 marbre, le cristal, l'os, l'ivoire et objets d'antiquité. Voilà le
 réparateur. »"<br>
@@ -10437,16 +10872,18 @@ sinistres."<br>
 href="https://fr.wikipedia.org/wiki/Fernand_Divoire" target="_blank">Fernand
 Divoire</a><br>
 L’art poétique orchestral<br>
-cité dans : <a href="https://doi.org/10.4000/12i36" target="_blank">De
+cité dans&nbsp;: <a href="https://doi.org/10.4000/12i36"
+target="_blank">De
 la symphonie du monde à la symphonie de bruits</a> de <a
 href="https://en.wikipedia.org/wiki/Marc_Battier" target="_blank">Marc
 Battier</a><br>
 1923<br>
 <br>
-"Le plus beau poème simultané serait : entendre la vie ; bruit des
+"Le plus beau poème simultané serait&nbsp;: entendre la vie&nbsp;;
+bruit des
 paroles ici, du grillon chez le boulanger, du train sur la voie des
 Indes, des étoiles, des musiciens chinois et nègres, des machines à
-Liverpool, des tambours polynésiens. Tout !"<br>
+Liverpool, des tambours polynésiens. Tout&nbsp;!"<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -10469,7 +10906,8 @@ par chacune des notes dispersées. L'oreille musicale de mon âme savait
 tout, comprenait tout."<br>
 <br>
 "Je filai sans bruit sur le chemin piétiné le long des isbas. L'air mat
-fut traversé par un beuglement ; des quilles furent projetées en l'air.
+fut traversé par un beuglement&nbsp;; des quilles furent projetées en
+l'air.
 Plus loin, sur la route, dans l’immensité du soleil couchant, dans les
 champs obscurément embrumés, c'était le silence."<br>
 </div>
@@ -10492,7 +10930,7 @@ target="_blank">Fourmis sans ombre - Le livre du haïku, Maurice Coyaud</a><br>
 <br>
 "Premier coup de tonnerre<br>
 Les cailles en cage font<br>
-Coucou !"
+Coucou&nbsp;!"
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -10504,13 +10942,16 @@ target="_blank">L'Orage - Traduction de Maurice et Yvonne Couturier</a><br>
 1924<br>
 <br>
 "Sous ma fenêtre, il y avait une cour profonde...<br>
-De cette cour de temps en temps des voix montaient : les aboiements
-mélancoliques de chiffonniers ou des ramasseurs de bouteilles vides ;
-parfois, le gémissement d'un violon infirme ; une fois, une très grosse
+De cette cour de temps en temps des voix montaient&nbsp;: les
+aboiements
+mélancoliques de chiffonniers ou des ramasseurs de bouteilles
+vides&nbsp;;
+parfois, le gémissement d'un violon infirme&nbsp;; une fois, une très
+grosse
 femme blonde, au milieu de la cour, chanta une si belle chanson qu'à
 toutes les fenêtres des bonnes se penchèrent en inclinant leurs cous
 nus. Puis, quand elle eut fini, il y eut un moment de silence
-extraordinaire ; on n'entendait que ma logeuse, une veuve un peu
+extraordinaire&nbsp;; on n'entendait que ma logeuse, une veuve un peu
 négligée, qui sanglotait et se mouchait dans le couloir."<br>
 </div>
 <br>
@@ -10529,9 +10970,10 @@ III <span style="font-style: italic;">Les transformations de la puberté</span><
 <br>
 "&nbsp;&nbsp;&nbsp; C’est à un petit garçon de trois ans que je dois
 mes connaissances sur l’origine de l’angoisse infantile. Un jour qu’il
-se trouvait dans une chambre sans lumière, je l’entendis crier : «
+se trouvait dans une chambre sans lumière, je l’entendis crier&nbsp;: «
 Tante, dis-moi quelque chose, j’ai peur, parce qu’il fait si noir. » La
-tante lui répondit : « A quoi cela te servira-t-il, puisque tu ne peux
+tante lui répondit&nbsp;: « A quoi cela te servira-t-il, puisque tu ne
+peux
 pas me voir. — Ça ne fait rien, répondit l’enfant, du moment que
 quelqu’un parle, il fait clair. » L’enfant n’avait donc pas peur de
 l’obscurité, mais il était angoissé par l’absence d’une personne aimée,
@@ -10549,7 +10991,7 @@ Mouchard et Hans Hartje</a><br>
 1924<br>
 <br>
 "Pays qui chante en travaillant,<br>
-pays heureux qui travaille ;<br>
+pays heureux qui travaille&nbsp;;<br>
 pendant que les eaux continuent leur chant,<br>
 la vigne fait maille pour maille.<br>
 <br>
@@ -10638,9 +11080,10 @@ des pas, des voix étrangères – qui, seul, suffit à révéler l’hôtel, un
 grande habitation pleine de désoeuvrés."<br>
 <br>
 "Sans bruit, elle alla s’asseoir sur une chaise basse, entre la fenêtre
-et le feu. Quel silence !... Dans l’appartement vide, les moindres
+et le feu. Quel silence&nbsp;!... Dans l’appartement vide, les moindres
 bruits s’entendaient, un craquement de meubles, le pas feutré du
-domestique dans la salle à manger ; en bas, la lourde porte cochère
+domestique dans la salle à manger&nbsp;; en bas, la lourde porte
+cochère
 retomba avec un son sourd de cloche... Dehors, dans cette avenue d’Iéna
 que le dimanche faisait aussi paisible qu’une rue de province, une auto
 passa... puis, de nouveau, ce fut un silence écrasant, mort, la paix
@@ -10669,7 +11112,8 @@ perfectionnée de la terre entière. Ils écoutaient cette rumeur comme un
 dialecte pittoresque, dont on sourit, parce qu’il couvre les grands
 mots de terminaisons trop sensibles."<br>
 <br>
-"Que de futures morts n’épargne pas la mort d’un collégien ! Voilà ce
+"Que de futures morts n’épargne pas la mort d’un collégien&nbsp;! Voilà
+ce
 que disaient tous ces tués que je connaissais. Ils me disaient aussi,
 car beaucoup étaient fils de fonctionnaires, qu’ils auraient aimé
 revoir Rodez, Le Puy, que le Maroc est si beau, son air si pur, et
@@ -10715,7 +11159,7 @@ href="https://fr.wikipedia.org/wiki/Robert_Desnos" target="_blank">Robert
 Desnos</a><br>
 <a
 href="https://ebooks-bnr.com/?stdb_dl=ebooks%2Fpdf4%2Fdesnos_liberte_ou_amour.pdf"
-target="_blank">La liberté ou l'amour !</a><br>
+target="_blank">La liberté ou l'amour&nbsp;!</a><br>
 1927<br>
 <br>
 II. Les profondeurs de la nuit<br>
@@ -10754,22 +11198,27 @@ target="_blank">Orlando - Traduction (1931) de Charles Mauron </a><br>
 "... Orlando entendit, de façon soudaine et inexplicable, très loin,
 battre les ailes de l’Amour. La palpitation assourdie de ce doux
 plumage réveilla en lui mille souvenirs d’eaux grondantes, de grâce
-adorable dans la neige, et d’exécrable perfidie dans le dégel ; le son
-grandit ; Orlando rougit et trembla ; et il se sentit ému comme il
-avait pensé ne plus l’être jamais ; il allait élever les mains,
+adorable dans la neige, et d’exécrable perfidie dans le dégel&nbsp;; le
+son
+grandit&nbsp;; Orlando rougit et trembla&nbsp;; et il se sentit ému
+comme il
+avait pensé ne plus l’être jamais&nbsp;; il allait élever les mains,
 permettre à l’oiseau de beauté de se poser sur ses épaules lorsque –
-horreur ! – un craquement retentit et s’accrût, le fracas de corbeaux
-s’abattant sur un arbre ; l’air s’assombrit d’ailes rudes et noires ;
-des voix croassèrent ; des brins de paille churent, des branchettes,
+horreur&nbsp;! – un craquement retentit et s’accrût, le fracas de
+corbeaux
+s’abattant sur un arbre&nbsp;; l’air s’assombrit d’ailes rudes et
+noires&nbsp;;
+des voix croassèrent&nbsp;; des brins de paille churent, des
+branchettes,
 des plumes, et pesamment tomba sur ses épaules le plus lourd et le plus
-répugnant des oiseaux : le vautour. "<br>
+répugnant des oiseaux&nbsp;: le vautour. "<br>
 <br>
 " Il neigeait dru maintenant, et Orlando pouvait entendre, sur le toit,
 le bruissement de la neige qui glisse et le « floc » de sa chute molle."<br>
 <br>
 "Elle entendit aboyer un renard dans les bois, puis le bruit d’un
 faisan qui froissait des branches. Elle entendit bruisser, glisser la
-neige sur le toit et – floc ! – mollement tomber sur la terre."<br>
+neige sur le toit et – floc&nbsp;! – mollement tomber sur la terre."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -10808,8 +11257,9 @@ par les nuits calmes, il nous arrivait de l’entendre de notre véranda.
 Quand il appelait ses chiens, on aurait dit le son de sa trompe qu’il
 portait toujours en bandoulière et n’employait jamais, mais plus clair,
 plus velouté, comme si sa voix faisait partie des ténèbres et du
-silence, en sortait et y rentrait en de longues volutes. Hooooooooou !
-Hoooooou ! Hoooooooooooooou !"<br>
+silence, en sortait et y rentrait en de longues volutes.
+Hooooooooou&nbsp;!
+Hoooooou&nbsp;! Hoooooooooooooou&nbsp;!"<br>
 <br>
 "Ses pieds nus marchaient sans bruit, se posaient, plus doux que des
 feuilles dans la poussière légère. Dans le verger, les abeilles
@@ -10965,7 +11415,7 @@ Carriego - Traduction (1969) de Françoise Rosset et Jean Pierre Bernès</a><br>
 <br>
 IV. La Complainte du quartier<br>
 <br>
-"Les bruits n'étaient plus les mêmes : maintenant la sonnerie du
+"Les bruits n'étaient plus les mêmes&nbsp;: maintenant la sonnerie du
 cinématographe - avec déjà son bon avers américain de courage à dos de
 cheval et son revers européen érotico-sentimental - se mêlait aux
 retentissements fatigués des charrettes et au sifflet du rémouleur. À
@@ -11050,7 +11500,8 @@ comme un soupir humain qui précédait le son de l’heure battant dans le
 silence, et, au-dessus, au-dessous d’elle, les gramophones, tous en
 marche, ce soir de réveillon. Des gens montaient l’escalier, le
 descendaient, traversaient la cour, sortaient. On entendait crier à
-chaque instant : « Cordon, s’il vous plaît ! » et le sourd écho de la
+chaque instant&nbsp;: « Cordon, s’il vous plaît&nbsp;! » et le sourd
+écho de la
 porte cochère ouverte et refermée et des pas qui s’éloignaient dans la
 rue vide. Des taxis passaient rapidement. Une voix enrouée appelait le
 concierge dans la cour."<br>
@@ -11178,13 +11629,15 @@ href="https://fr.wikipedia.org/wiki/Le_Notaire_du_Havre"
 target="_blank">Le Notaire du Havre</a><br>
 1933<br>
 <br>
-"... elle écoutait des choses que nous ne pouvions percevoir. Oh ! des
-choses familières : le chantonnement du gaz sous la marmite, la fuite
+"... elle écoutait des choses que nous ne pouvions percevoir. Oh&nbsp;!
+des
+choses familières&nbsp;: le chantonnement du gaz sous la marmite, la
+fuite
 susurrante du robinet, sur l’évier, peut-être même le bruit vivant du
 temps qui coule, du loyer qui grignote comme un rat, minute à minute,
 les maigres réserves, la plainte imperceptible des souliers qui
 s’usent, la rumination des petites bouches qui veulent de la
-nourriture, l’appel de l’impôt, à l’affût. Et que sais-je encore ?
+nourriture, l’appel de l’impôt, à l’affût. Et que sais-je encore&nbsp;?
 Est-ce que l’on ne peut pas entendre, quand on tend une fine oreille,
 tous les soupirs de la vie qui s’en va, de l’argent qui s’évanouit, de
 la pensée qui bat de l’aile et s’épuise."<br>
@@ -11233,6 +11686,33 @@ remorqueur à triangle bleu sifflait tout ce qu'il pouvait, rageur,
 devant la porte de l'écluse qu'on lui fermait au nez." </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Yi_Sang" target="_blank">Yi Sang</a>
+(1910 .. 1937)<br>
+<a
+href="https://www.placedeslibraires.fr/livre/9782363830036-l-inscription-de-la-terreur-yi-sang/"
+target="_blank">L'Inscription de la terreur - Traduction (2012) de Ju
+Hyounjin</a><br>
+<br>
+MIROIR<br>
+<br>
+"Dans le miroir pas un bruit<br>
+un monde aussi calme ne peut exister<br>
+<br>
+dans le miroir aussi j’ai des oreilles<br>
+incapables de me comprendre ces deux pauvres oreilles"<br>
+<br>
+BOITEUX • BOITEUSE<br>
+<br>
+"oh - <br>
+ce serait bien de m’en prendre au silence<br>
+à m’en prendre en tout cas au silence serais-je aussi turbulent qu’une
+inondation&nbsp;?<br>
+le silence est-il silence<br>
+...<br>
+au moins y aura-t-il du bruit si on déchire un astre"<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Louis-Ferdinand_C%C3%A9line"
 target="_blank">Louis-Ferdinand Céline</a><br>
 <a href="https://fr.wikipedia.org/wiki/Guerre_%28roman%29"
@@ -11259,7 +11739,8 @@ target="_blank">Le Jardin des bêtes sauvages</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; Paris bouillonnait au loin, comme une sombre
 chaudière. A notre droite et derrière nous, on devinait de grandes
-étendues de silence noir : le Jardin, la Halle, le fleuve. De temps en
+étendues de silence noir&nbsp;: le Jardin, la Halle, le fleuve. De
+temps en
 temps, un omnibus passait, au bout de notre rue, dans un bruit de
 galopade. A d’autres moments, on percevait le roulement assoupi d’un
 fiacre maraudeur, à d’autres moments encore, un craquement de semelles
@@ -11280,15 +11761,19 @@ target="_blank">Derborence</a><br>
 c’est une goutte d’eau qui tombe, ou c’est un peu de vent qui traîne
 sur le toit. Et le moindre petit bruit est comme un immense bruit. La
 goutte tombe en retentissant. La branche mordue par la flamme claque
-comme un coup de fusil ; le frottement du vent remplit à lui seul la
+comme un coup de fusil&nbsp;; le frottement du vent remplit à lui seul
+la
 capacité de l’espace. Toute espèce de petits bruits qui sont grands, et
-ils reviennent ; on redevient vivant soi-même parce qu’eux-mêmes sont
+ils reviennent&nbsp;; on redevient vivant soi-même parce qu’eux-mêmes
+sont
 vivants."<br>
 <br>
 "&nbsp;&nbsp;&nbsp; On entendait s’écrouler les baquets à fromage, on
-entendait les bancs tomber à terre ; les portes étaient secouées comme
+entendait les bancs tomber à terre&nbsp;; les portes étaient secouées
+comme
 si on les avait prises à deux mains. En même temps ça bouge et ça
-gronde ; en même temps ça craque, en même temps ça siffle ; ça se
+gronde&nbsp;; en même temps ça craque, en même temps ça siffle&nbsp;;
+ça se
 passait à la fois dans les airs, à la surface de la terre et sous la
 terre, dans une confusion de tous les éléments où on ne distinguait
 plus ce qui était bruit de ce qui était mouvement, ni ce que ces bruits
@@ -11434,7 +11919,7 @@ si loin.<br>
 &nbsp;&nbsp;&nbsp; À mesure que j’avance, une à une, elles mettent leur
 chant en veilleuse, puis se taisent. J’avance d’un pas lent, oppressé
 par tant d’ardente beauté. Une à une, derrière moi, les cigales enflent
-leur voix puis chantent : un mystère dans ce ciel d’où tombent
+leur voix puis chantent&nbsp;: un mystère dans ce ciel d’où tombent
 l’indifférence et la beauté."<br>
 </div>
 <br>
@@ -11474,14 +11959,16 @@ target="_blank">Si le soleil ne revenait pas</a><br>
 temps, ils se taisent pour écouter les nouvelles.<br>
 &nbsp;&nbsp;&nbsp; C’est une voix qui vient on ne sait pas d’où, née de
 nulle part ou de partout, née de rien, fille du néant. C’est de la
-musique, des violons, des trompettes, des tambours ; c’est une femme,
+musique, des violons, des trompettes, des tambours&nbsp;; c’est une
+femme,
 une foule, des canons qui tonnent, des fusils qui partent, dix mille
 hommes ou un seul, le bruit du vent, le bruit des vagues. Et ce bruit a
 été d’abord des choses, mais elles ne sont plus pour nous que du bruit.
 L’oreille n’en distingue même pas le point d’origine. Son plus ou moins
 d’intensité est sans signification quant à la distance qu’il a
 parcourue, les lieues ne le fatiguent pas, il est insoucieux des
-myriamètres ; de sorte qu’il est faible et on vous dit : « C’est Genève
+myriamètres&nbsp;; de sorte qu’il est faible et on vous dit&nbsp;: «
+C’est Genève
 », il a toute sa force, mais il vient de New-York."<br>
 </div>
 <br>
@@ -11595,7 +12082,7 @@ excessif, avec son alphabet roulant, avec ses cris de pierres qui se
 fendent, avec ses bruits de branches, ses bruits de coupe et de
 roulements de bois composent dans l’air, dans l’espace, aussi bien
 visuel que sonore, une sorte de susurrement matériel et animé. Et au
-bout d’un instant l’identification magique est faite : <small>NOUS
+bout d’un instant l’identification magique est faite&nbsp;: <small>NOUS
 SAVIONS QUE C'EST NOUS QUI PARLIONS.</small>"
 <br>
 </div>
@@ -11611,9 +12098,10 @@ Chergé</a><br>
 1939<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Parfaitement immobile, Blore écoutait. Il entendait
-maintenant des bruits de tous les côtés : craquements, frôlements,
+maintenant des bruits de tous les côtés&nbsp;: craquements, frôlements,
 mystérieux chuchotis... Mais son esprit réaliste, opiniâtre, les
-reconnaissait pour ce qu’ils étaient : des créations de son imagination
+reconnaissait pour ce qu’ils étaient&nbsp;: des créations de son
+imagination
 enfiévrée.<br>
 &nbsp;&nbsp;&nbsp; Et puis soudain, il entendit un bruit qui n’avait
 rien d’imaginaire. Des pas. Très légers, très prudents, mais
@@ -11757,7 +12245,8 @@ on entendait des appels de trompette inquiets, le lourd crissement de
 centaines de pieds, le cliquetis du fer."<br>
 <br>
 "... Pilate, sans rien voir, eut les oreilles heurtées par une vague
-sonore : « Ha-a-a... » Elle commença faiblement, née quelque part au
+sonore&nbsp;: « Ha-a-a... » Elle commença faiblement, née quelque part
+au
 loin, du côté de l’hippodrome, puis s’enfla, devint pareille à un
 grondement de tonnerre, se maintint quelques secondes dans toute sa
 puissance, puis décrut. « Ils m’ont vu. », pensa le procurateur. La
@@ -11769,7 +12258,7 @@ dans le fracas général. « On les a amenés sur l’estrade, pensa Pilate,
 et les cris viennent de ce que la foule, en se portant en avant, a
 piétiné quelques femmes. »"<br>
 <br>
-"De dehors montait un grondement continu : c’était le public qui
+"De dehors montait un grondement continu&nbsp;: c’était le public qui
 s’écoulait à flots du théâtre. L’oreille, devenue extraordinairement
 fine, de Rimski perçut tout à coup distinctement la stridulation d’un
 sifflet de milicien. Par lui-même, ce son n’augure généralement rien de
@@ -11812,21 +12301,25 @@ Zéro et l’Infini - Traduction (1945) de Jérôme Jenatton</a><br>
 <br>
 "&nbsp;&nbsp;&nbsp; Le long du couloir, un roulement caverneux et grave
 se rapprochait. Ce
-n’était ni un tapotement ni un martèlement : les hommes enfermés dans
+n’était ni un tapotement ni un martèlement&nbsp;: les hommes enfermés
+dans
 les cellules 380 à 402, formant la chaîne acoustique et debout derrière
 leurs portes comme une garde d’honneur dans les ténèbres, imitaient à
 s’y méprendre le roulement étouffé et solennel des tambours, apporté
 d’assez loin par le vent. Roubachof, les yeux collés au judas, fit
 chorus en frappant des deux mains en cadence sur la porte de ciment. Il
 fut surpris d’entendre cette vague de sons voilés se continuer à sa
-droite par le N° 406 et au-delà ; Rip Van Winlde devait avoir compris,
-après tout ; lui aussi tambourinait. Au même instant, Roubachof
+droite par le N° 406 et au-delà&nbsp;; Rip Van Winlde devait avoir
+compris,
+après tout&nbsp;; lui aussi tambourinait. Au même instant, Roubachof
 entendit à sa gauche, encore à quelque distance des limites de son
 champ visuel, des portes de fer qui roulaient sur leurs glissières. À
-sa gauche, le roulement de tambour se fit un peu plus fort ; Roubachof
+sa gauche, le roulement de tambour se fit un peu plus fort&nbsp;;
+Roubachof
 comprit que la porte de fer qui séparait les prisonniers au secret des
 cellules ordinaires venait de s’ouvrir. Les clefs s’entrechoquèrent, et
-maintenant la porte de fer était refermée ; il entendit des pas qui
+maintenant la porte de fer était refermée&nbsp;; il entendit des pas
+qui
 s’approchaient, accompagnés de bruit de glissade sur le carreau. Le
 roulement à sa gauche s’enfla comme une vague en un crescendo soutenu
 mais voilé. Le champ visuel de Roubachof, limité par les cellules N°
@@ -11838,8 +12331,10 @@ peu moins fort à gauche, à sa droite il s’enfla.<br>
 &nbsp;&nbsp;&nbsp; Roubachof tambourinait. Il avait perdu tout
 sentiment du temps et de
 l’espace, il n’entendait que le battement caverneux du tam-tam dans la
-jungle ; on aurait dit des singes debout derrière les barreaux de leurs
-cages, se frappant la poitrine et tambourinant ; il collait l’oeil au
+jungle&nbsp;; on aurait dit des singes debout derrière les barreaux de
+leurs
+cages, se frappant la poitrine et tambourinant&nbsp;; il collait l’oeil
+au
 judas, se soulevant et retombant en cadence sur ses orteils tout en
 roulant du tambour."<br>
 </div>
@@ -11866,7 +12361,8 @@ restitué que par la seule musique."<br>
 <br>
 “Ce qui se situe le plus près de la musique, c’est le paysage.”<br>
 <br>
-"J’ai recours au paysage chinois pour une autre raison encore : ce qui
+"J’ai recours au paysage chinois pour une autre raison encore&nbsp;: ce
+qui
 m’intéresse, ce n’est pas seulement le côté <span
 style="font-style: italic;">émotionnel</span> du paysage, mais en
 premier lieu sa <span style="font-style: italic;">musicalité</span>,
@@ -11880,8 +12376,10 @@ musicale et la composition</span> de ce qui est représenté."<br>
 serpente en une
 succession d’introductions simultanées de composantes — « éléments » de
 nature et de sonorité différentes. Là, les eaux du fleuve sont le thème
-du paysage ; là, ce sont les nuages et le fleuve ensemble ; là, c’est
-la chaîne de montagne ; là encore, c’est la combinaison de montagnes,
+du paysage&nbsp;; là, ce sont les nuages et le fleuve ensemble&nbsp;;
+là, c’est
+la chaîne de montagne&nbsp;; là encore, c’est la combinaison de
+montagnes,
 eaux, brumes, etc.<br>
 Il n’est pas inintéressant de remarquer ici que lorsque la peinture se
 donne pour tâche non seulement <span style="font-style: italic;">l’interprétation
@@ -11982,7 +12480,8 @@ href="https://argosdotblog.wordpress.com/wp-content/uploads/2019/03/gaston-bache
 target="_blank">L’Air et les Songes</a><br>
 1943<br>
 <br>
-"... en quel sens doit-on dire qu'un son devient aérien ? C'est quand
+"... en quel sens doit-on dire qu'un son devient aérien&nbsp;? C'est
+quand
 il est à l'extrémité du silence, planant dans un ciel lointain — doux
 et grand. Le paradoxe joue du petit au grand. C'est l'infiniment petit
 du son, la pause de l'harmonie des fleurs qui ébranle l'infiniment
@@ -12021,7 +12520,8 @@ entendit mieux, plus précisément, le tumulte du lieu, ce fond de bruits
 si propice à l'isolement, avec le double chahut des conversations du
 bar, et l'orchestre qui jouait un tango à côté, bruit des danseurs,
 clameurs de gaité, et la voix de Lulli qui dans l'entrée criait par
-moments : « Ollé&nbsp;! Ollé&nbsp;! » avec un geste approprié, histoire
+moments&nbsp;: « Ollé&nbsp;! Ollé&nbsp;! » avec un geste approprié,
+histoire
 d'encourager
 l'atmosphère espagnole." </div>
 <br>
@@ -12231,8 +12731,10 @@ target="_blank">Sur les hauteurs</a><br>
 <br>
 "Abois d'un chien à la chaîne. ... Un arbre isolé. Passade des brises.
 Dans l'arbre un oiseau rêve, pépie. Une fenêtre reste éclairée. On tire
-un rideau rouge à l'intérieur. L'expressif monde nocturne : grillons,
-chouettes, crapauds ; un renard glapit. Rien parfois : le silence, par
+un rideau rouge à l'intérieur. L'expressif monde nocturne&nbsp;:
+grillons,
+chouettes, crapauds&nbsp;; un renard glapit. Rien parfois&nbsp;: le
+silence, par
 miracle." </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -12322,11 +12824,13 @@ href="https://fr.wikipedia.org/wiki/Henri_Bosco" target="_blank">Henri
 Bosco</a><br>
 <a href="https://www.folio-lesite.fr/catalogue/sylvius/9782070370108"
 target="_blank">Sylvius</a><br>
-cité dans : <a href="https://www.feardrop.net/?p=68" target="_blank">Fear
+cité dans&nbsp;: <a href="https://www.feardrop.net/?p=68"
+target="_blank">Fear
 Drop</a><br>
 1948<br>
 <br>
-"Jadis, Sylvius chantonnait ; et, le soir, de sa clarinette, au fond de
+"Jadis, Sylvius chantonnait&nbsp;; et, le soir, de sa clarinette, au
+fond de
 son jardin, il tirait quelque brève mélodie qui faisait sortir de la
 vasque les grenouilles émerveillées. Les grenouilles, qui sont des
 bêtes sociables, répondaient à la clarinette, et Sylvius était content
@@ -12439,7 +12943,7 @@ bourdonnement d’oreilles, il secoua le chef. <br>
 été révélée. <br>
 &nbsp;&nbsp; &nbsp;Ce bruit du vent, ou ce bruit de la mer, ou ce
 bourdonnement d’oreilles, Shingo crut y avoir réfléchi de sang-froid.
-Mais peut-être n’avait-il pas retenti ? <br>
+Mais peut-être n’avait-il pas retenti&nbsp;? <br>
 &nbsp;&nbsp; &nbsp;Mais pourtant il a vraiment retenti, ce grondement
 de la montagne, comme si quelque démon l’avait fait résonner au
 passage."<br>
@@ -12453,27 +12957,35 @@ target="_blank">Mémoires d'Hadrien</a><br>
 1951<br>
 <br>
 "L’espace d’une seconde, je sentis les battements de mon coeur se
-précipiter, puis se ralentir, s’interrompre, cesser ; je crus tomber
+précipiter, puis se ralentir, s’interrompre, cesser&nbsp;; je crus
+tomber
 comme une pierre dans je ne sais quel puits noir qui est sans doute la
 mort. Si c’était bien elle, on se trompe quand on la prétend
-silencieuse : j’étais emporté par des cataractes, assourdi comme un
-plongeur par le grondement des eaux. Je n’atteignis pas le fond ; je
-remontai à la surface ; je suffoquais... <br>
+silencieuse&nbsp;: j’étais emporté par des cataractes, assourdi comme
+un
+plongeur par le grondement des eaux. Je n’atteignis pas le fond&nbsp;;
+je
+remontai à la surface&nbsp;; je suffoquais... <br>
 J’avais presque honte de cette maladie tout intérieure, quasi
 invisible, sans fièvre, sans abcès, sans douleurs d’entrailles, qui n’a
 pour symptômes qu’un souffle un peu plus rauque et la marque livide
 laissée sur le pied gonflé par la courroie de la sandale.<br>
 &nbsp;&nbsp;&nbsp; Un silence extraordinaire s’établit autour de ma
-tente ; le camp de Béthar tout entier semblait devenu une chambre de
+tente&nbsp;; le camp de Béthar tout entier semblait devenu une chambre
+de
 malade. L’huile aromatique qui brûlait aux pieds de mon Génie rendait
-plus lourd encore l’air renfermé sous cette cage de toile ; le bruit de
+plus lourd encore l’air renfermé sous cette cage de toile&nbsp;; le
+bruit de
 forge de mes artères me faisait vaguement penser à l’île des Titans au
 bord de la nuit. À d’autres moments, ce bruit insupportable devenait
-celui d’un galop piétinant la terre molle ; cet esprit si soigneusement
-tenu en rênes pendant près de cinquante ans s’évadait ; ce grand corps
-flottait à la dérive ; j’acceptais d’être cet homme las qui compte
-distraitement les étoiles et les losanges de sa couverture ; je
-regardais dans l’ombre la tache blanche d’un buste ; une cantilène en
+celui d’un galop piétinant la terre molle&nbsp;; cet esprit si
+soigneusement
+tenu en rênes pendant près de cinquante ans s’évadait&nbsp;; ce grand
+corps
+flottait à la dérive&nbsp;; j’acceptais d’être cet homme las qui compte
+distraitement les étoiles et les losanges de sa couverture&nbsp;; je
+regardais dans l’ombre la tache blanche d’un buste&nbsp;; une cantilène
+en
 l’honneur d’Épona, déesse des chevaux, que chantait jadis à voix basse
 ma nourrice espagnole, grande femme sombre qui ressemblait à une
 Parque, remontait du fond d’un abîme de plus d’un demi-siècle."<br>
@@ -12526,16 +13038,17 @@ target="_blank">La rage de l'expression</a><br>
 1952<br>
 <br>
 "&nbsp;&nbsp; &nbsp;À quelle heure – très matinale – le grand coup de
-gong a-t-il été donné ?<br>
+gong a-t-il été donné&nbsp;?<br>
 &nbsp;&nbsp; &nbsp;Dont toute l’atmosphère vibre encore (sans déjà
-qu’aucun son ne se fasse plus entendre) et vibrera toute la journée ?<br>
+qu’aucun son ne se fasse plus entendre) et vibrera toute la
+journée&nbsp;?<br>
 &nbsp;&nbsp; &nbsp;Le soleil trône - sur lequel il est impossible de
 maintenir le regard - et ses tambourinaires l'entourent, les bras levés
 au-dessus de leurs têtes.<br>
 ...<br>
 &nbsp;&nbsp; &nbsp;Quelle autorité, quel poing irrésistible s’est
 abattu sur la tôle nocturne pour éveiller les vibrations du jour, qui
-durera jusqu’à ce qu’elles se rassoupissent ?<br>
+durera jusqu’à ce qu’elles se rassoupissent&nbsp;?<br>
 ...<br>
 &nbsp;&nbsp; &nbsp;Un coup de poing irrésistible a été donné sur la
 tôle de la nuit, jusqu’à ce qu’elle <span style="font-style: italic;">vibre</span>
@@ -12549,10 +13062,12 @@ irréparables, les crimes."<br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Samuel_Beckett" target="_blank">Samuel
 Beckett</a><br>
+<a href="https://en.wikipedia.org/wiki/Waiting_for_Godot"
+target="_blank">Waiting for Godot</a><br>
 <a
 href="https://monoskop.org/images/f/f5/Beckett_Samuel_En_attendant_Godot_1957.pdf"
 target="_blank">En attendant Godot</a><br>
-1952<br>
+1948<br>
 <br>
 "Vladimir. - Nous avons des excuses.<br>
 Estragon. - C'est pour ne pas entendre.<br>
@@ -12575,7 +13090,7 @@ Vladimir. - Elles bruissent.<br>
 Estragon. - Elles murmurent.<br>
 <div style="text-align: right;">Silence.
 </div>
-Vladimir. - Que disent-elles ?<br>
+Vladimir. - Que disent-elles&nbsp;?<br>
 Estragon. - Elles parlent de leur vie.<br>
 Vladimir. - Il ne leur suffit pas d'avoir vécu.<br>
 Estragon. - Il faut qu'elles en parlent.<br>
@@ -12589,13 +13104,17 @@ Vladimir. - De cendres.<br>
 Estragon. - De feuilles.<br>
 <div style="text-align: right;">Long silence.
 </div>
-Vladimir. - Dis quelque chose !<br>
+Vladimir. - Dis quelque chose&nbsp;!<br>
 Estragon. - Je cherche.<br>
 <div style="text-align: right;">Long silence.
 </div>
-Vladimir (angoissé) - Dis n'importe quoi !<br>
-Estragon. - Qu'est-ce qu'on fait maintenant ?<br>
-Vladimir. - On attend Godot." </div>
+Vladimir (angoissé) - Dis n'importe quoi&nbsp;!<br>
+Estragon. - Qu'est-ce qu'on fait maintenant&nbsp;?<br>
+Vladimir. - On attend Godot.<br>
+Estragon. - C'est vrai. <br>
+<div style="text-align: right;">Silence."
+</div>
+</div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Georges_Brassens" target="_blank">Georges
@@ -12605,10 +13124,10 @@ href="https://www.ina.fr/ina-eclaire-actu/video/i00016127/georges-brassens-il-su
 target="_blank">Il suffit de passer le pont</a><br>
 1953<br>
 <br>
-"Courons après les sons de cloches !<br>
-Ding ding dong ! les matines sonnent<br>
+"Courons après les sons de cloches&nbsp;!<br>
+Ding ding dong&nbsp;! les matines sonnent<br>
 En l'honneur de notre bonheur,<br>
-Ding ding dong ! faut l'dire à personne :<br>
+Ding ding dong&nbsp;! faut l'dire à personne&nbsp;:<br>
 J'ai graissé la patte au sonneur."<br>
 </div>
 <br>
@@ -12680,11 +13199,13 @@ Extrait</a><br>
 <br>
 "&nbsp;&nbsp; On entend, au rez-de-chaussée, la porte de
 l’immeuble qui se referme.<br>
-&nbsp;&nbsp;&nbsp; Le pêne claque en reprenant sa place dans la gâche ;
+&nbsp;&nbsp;&nbsp; Le pêne claque en reprenant sa place dans la
+gâche&nbsp;;
 en même temps le battant de la porte vient frapper lourdement contre le
 chambranle et toute la masse de bois se met à vibrer bruyamment,
 entraînant des résonances inattendues jusque dans les montants et dans
-les panneaux de côté. Mais, sitôt né, ce tumulte soudain s’apaise ;
+les panneaux de côté. Mais, sitôt né, ce tumulte soudain
+s’apaise&nbsp;;
 dans le calme de la rue se distingue alors un léger sifflement – comme
 un jet de vapeur, mince et continu – qui provient sans doute des
 ateliers d’en face, mais si bien fondu dans l’air qu’aucune source
@@ -12694,7 +13215,7 @@ plutôt d’un simple bourdonnement d’oreille."<br>
 <br>
 "... il suggère différents bruits qui ont pu frapper l’oreille de la
 jeune
-femme, à son insu : un coup de revolver, des pas précipités sur le
+femme, à son insu&nbsp;: un coup de revolver, des pas précipités sur le
 gravier, une porte qui claque, un moteur d’automobile..."<br>
 </div>
 <br>
@@ -12718,7 +13239,8 @@ signification énorme, de veines de quelque chose d’analogue à de
 l’obscurité dans une transparence persistante. De la terre irriguée
 montent les bruits sombres et brutaux du bétail meuglant, et là-haut
 les pluviers laissent traîner leurs filets de stridence qui vont
-s’évanouissant. Soudain, l’on tressaille : voilà qu’éclate, derrière le
+s’évanouissant. Soudain, l’on tressaille&nbsp;: voilà qu’éclate,
+derrière le
 buisson d’armoises, un hurlement de coyotes – Trio pour Strige et Deux
 Âmes Damnées. Sur le tronc des peupliers, sur les parois en bois des
 granges et des maisons, les piverts font entendre des crépitements
@@ -12785,7 +13307,7 @@ target="_blank">L’Été</a><br>
 1954<br>
 <br>
 "Et maintenant éveillé, je reconnaissais un à un les bruits
-imperceptibles dont était fait le silence : la basse continue des
+imperceptibles dont était fait le silence&nbsp;: la basse continue des
 oiseaux, les soupirs légers et brefs de la mer au pied des rochers, la
 vibration des arbres, le chant aveugle des colonnes, les froissements
 des absinthes, les lézards furtifs. J’entendais cela, j’écoutais aussi
@@ -12841,14 +13363,15 @@ grondement de la marée et qui est typique des grands sinistres parvenus
 réserve de combustible."<br>
 <br>
 "Le silence est d’une qualité rare, il refuse le bruit, et nos pas n’y
-peuvent rien : ils se brisent contre lui, ils ne l’entament pas, ils ne
+peuvent rien&nbsp;: ils se brisent contre lui, ils ne l’entament pas,
+ils ne
 parviennent qu’à l’accentuer, à fournir une preuve de sa force et de sa
 profondeur."<br>
 <br>
 "Nature de tous les bruits, de tous les cris qui ont besoin de l’ombre
 pour être ce qu’ils sont, depuis la frissonnante confidence de la
 rainette jusqu’au cri terrifiant de la proie éventrée par un rapace
-nocturne : à noter."
+nocturne&nbsp;: à noter."
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -13065,7 +13588,8 @@ montait jusqu'à la lèvre de granit où j'essuyais ma bouche dégoûtante.
 Et bientôt je me rendis compte que tous ces bruits étaient de même
 nature, qu'aucun autre son que ceux-ci ne montait des rues de la ville
 transparente, où les femmes étaient à la maison et les hommes absents.
-Lecteur ! Ce que j'entendais là, c'était la mélodie que faisaient des
+Lecteur&nbsp;! Ce que j'entendais là, c'était la mélodie que faisaient
+des
 enfants en train de jouer rien d'autre, et l'air était si limpide qu'à
 l'intérieur de cette vapeur de voix entremêlées, majestueuse et infime,
 lointaine et magiquement proche, candide et divinement énigmatique – on
@@ -13101,6 +13625,49 @@ le couvercle d’une poubelle, le toit de la voiture et mon visage."<br>
 lors de ma première visite clandestine et nocturne. Et ce n’était pas
 parce qu’il y avait davantage de bruit ambiant. Le silence enveloppait
 toujours la maison, qui paraissait inhabitée."
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Samuel_Beckett" target="_blank">Samuel
+Beckett</a><br>
+<a href="https://en.wikipedia.org/wiki/All_That_Fall" target="_blank">All
+That Fall - A Play for Radio</a><br>
+<a
+href="https://fr.wikipedia.org/wiki/Tous_ceux_qui_tombent_%28pi%C3%A8ce_radiophonique%29"
+target="_blank">Tous ceux qui tombent - Pièce radiophonique -
+Traduction (1959) de Robert Pinget</a><br>
+1956<br>
+<br>
+<div style="font-style: italic; margin-left: 40px;">"&nbsp;&nbsp;&nbsp;
+Bruits de la campagne. Mouton, oiseau, vache, coq, séparément, puis
+ensemble.<br>
+<br>
+&nbsp;&nbsp;&nbsp; Silence.<br>
+<br>
+&nbsp;&nbsp;&nbsp; Madame Rooney avance sur la route, se rendant à la
+gare. Bruit de ses pas traînants.<br>
+<br>
+&nbsp;&nbsp;&nbsp; D’une maison en bordure de la route vient une faible
+musique. « La Jeune Fille et la Mort ». Les pas ralentissent,
+s’arrêtent.<br>
+</div>
+<br style="font-style: italic;">
+M<small>ADAME ROONEY</small>. – Pauvre femme&nbsp;! Toute seule dans
+cette vieille baraque en ruine. (<span style="font-style: italic;">Musique
+plus fort, dans le silence. Les pas reprennent. La musique meurt. Mme
+Rooney murmure la mélodie. Son murmure meurt. Bruit d’une charrette qui
+arrive, s’arrête. Les pas ralentissent, s’arrêtent.</span>) C’est vous,
+Christy&nbsp;? "<br>
+<br>
+cité dans&nbsp;: <a
+href="https://www.persee.fr/doc/coula_1630-0351_2009_mon_7_1"
+target="_blank">Samuel Beckett et la passion maternelle ou l’hystérie
+à l’œuvre</a> de Pascale Sardin<br>
+<br>
+"Jamais pensé à la technique du théâtre pour la radio, mais au plus
+profond de la nuit m’est venue une belle idée horrible pleine de roues
+qui grincent et de pieds qui traînent, d’essoufflements et de
+halètements, qui pourrait – ou pas – aboutir."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -13252,7 +13819,8 @@ target="_blank">Barboche</a><br>
 "Le village en effet se sonnait ses huit heures et le faisait pour le
 plaisir, posément. Il les détachait donc l’une de l’autre avec le souci
 d’en jouir bien à son aise, et, de l’une à l’autre, vous donnait le
-temps de vous demander : « Est-ce la dernière ? » Car, plus ce clocher
+temps de vous demander&nbsp;: « Est-ce la dernière&nbsp;? » Car, plus
+ce clocher
 donnait d’heures, plus il ralentissait son débit, et ainsi on croyait
 toujours qu’il avait fini de sonner. Mais, comme saisi de remords, il
 ajoutait encore au dernier battement de sa cloche de bronze un
@@ -13309,30 +13877,36 @@ sujet de ce que je pense. Si le roulement des voitures devient plus
 douloureux, je m'ingénie à y retrouver la voix du tonnerre, d'un
 tonnerre qui me parle, qui me gronde. Et j'ai pitié de moi-même. Te
 voilà donc, pauvre philosophe, à nouveau dans la tempête, dans les
-tempêtes de la vie ! Je fais de la rêverie abstraite-concrète. Mon
-divan est une barque perdue sur les flots ; ce sifflement subit, c'est
+tempêtes de la vie&nbsp;! Je fais de la rêverie abstraite-concrète. Mon
+divan est une barque perdue sur les flots&nbsp;; ce sifflement subit,
+c'est
 le vent dans les voiles. L'air en furie klaxonne de toute part. Et je
-me parle pour me réconforter : vois, ton esquif reste solide, tu es en
+me parle pour me réconforter&nbsp;: vois, ton esquif reste solide, tu
+es en
 sûreté dans ton bateau de pierre. Dors malgré la tempête. Dors dans la
 tempête. Dors dans ton courage, heureux d'être un homme assailli par
 les flots.<br>
 &nbsp;&nbsp;&nbsp; Et je m'endors, bercé par les bruits de Paris.<br>
 <div style="margin-left: 80px;">J'avais écrit cette page quand je lus
-dans l'ouvrage de Balzac, Petites misères de la vie conjugale : « Quand
+dans l'ouvrage de Balzac, Petites misères de la vie conjugale&nbsp;: «
+Quand
 votre maison tremble dans ses membres et s'agite sur sa quille, vous
 vous croyez comme un marin bercé par le zéphyr. »"<br>
 </div>
 <br>
 "C'est plutôt le silence qui vient obliger le poète à l'écouter. Le
-songe est alors plus intime. On ne sait plus où est le silence : dans
-le vaste monde ou dans l'immense passé ? Le silence vient de plus loin
+songe est alors plus intime. On ne sait plus où est le silence&nbsp;:
+dans
+le vaste monde ou dans l'immense passé&nbsp;? Le silence vient de plus
+loin
 qu'un vent qui s'apaise, qu'une pluie qui s'adoucit. Dans un autre
-poème, Milosz ne dit-il pas en un vers inoubliable :<br>
+poème, Milosz ne dit-il pas en un vers inoubliable&nbsp;:<br>
 &nbsp;&nbsp;&nbsp; <span style="font-style: italic;">L'odeur du
 silence est si vieille...</span><br>
-&nbsp;&nbsp;&nbsp; Ah ! de quels silences dans la vie vieillissante ne
+&nbsp;&nbsp;&nbsp; Ah&nbsp;! de quels silences dans la vie
+vieillissante ne
 faut-il pas se
-souvenir !"<br>
+souvenir&nbsp;!"<br>
 <br>
 "En disant que la Forêt profonde s'appelle aussi « La Terre Tranquille,
 à cause de (son) silence prodigieux, caillé en trente lieues de verdure
@@ -13403,7 +13977,7 @@ clapotis de vagues qui se développent sur le gravier, parfois un faible
 roulement de gravier, un bruit de grelots, sinon le silence, de temps à
 autre une abeille."<br>
 <br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://fr.wikipedia.org/wiki/Trait%C3%A9_des_objets_musicaux"
 target="_blank">Traité des objets musicaux</a> de <a
 href="https://fr.wikipedia.org/wiki/Pierre_Schaeffer" target="_blank">Pierre
@@ -13468,11 +14042,14 @@ target="_blank">Mémoires d’une jeune fille rangée</a><br>
 1958<br>
 <br>
 "... l’eau de la fontaine coulait en glougloutant sur une pierre
-verdâtre ; parfois, une vache frappait de son sabot la porte de
-l’étable : je devinais l’odeur de la paille et du foin. Monotone, têtue
-comme un coeur qui bat, une sauterelle stridulait ; contre le silence
+verdâtre&nbsp;; parfois, une vache frappait de son sabot la porte de
+l’étable&nbsp;: je devinais l’odeur de la paille et du foin. Monotone,
+têtue
+comme un coeur qui bat, une sauterelle stridulait&nbsp;; contre le
+silence
 infini, sous l’infini du ciel, il semblait que la terre fît écho à
-cette voix en moi qui sans répit chuchotait : je suis là ; mon coeur
+cette voix en moi qui sans répit chuchotait&nbsp;: je suis là&nbsp;;
+mon coeur
 oscillait de sa chaleur vivante au feu glacé des étoiles."
 </div>
 <br>
@@ -13608,7 +14185,8 @@ martèlement monotone et multiple des sabots sur la route se
 répercutant, se multipliant (des centaines, des milliers de sabots à
 présent) au point (comme le crépitement de la pluie) de s'effacer, se
 détruire lui-même, engendrant par sa continuité, son uniformité, comme
-une sorte de silence au deuxième degré, quelque chose de monumental :
+une sorte de silence au deuxième degré, quelque chose de
+monumental&nbsp;:
 le
 cheminement même du temps, c'est-à-dire invisible immatériel sans
 commencement ni fin ni repère, et au sein duquel il avait la sensation
@@ -13620,7 +14198,7 @@ href="https://fr.wikipedia.org/wiki/John_Cage" target="_blank">John
 Cage</a><br>
 <a
 href="https://monoskop.org/images/b/b5/Cage_John_Silence_Lectures_and_Writings.pdf"
-target="_blank">Silence : lectures and writings</a><br>
+target="_blank">Silence&nbsp;: lectures and writings</a><br>
 <a
 href="https://www.abebooks.fr/Silence-discours-%C3%A9crits-Collection-dossiers-lettres/31942993999/bd"
 target="_blank">Silence discours et écrits - Traduction
@@ -13629,18 +14207,20 @@ target="_blank">Silence discours et écrits - Traduction
 <br>
 Communication<br>
 <br>
-"Le silence existe t'il ?<br>
+"Le silence existe t'il&nbsp;?<br>
 Même si je m'éloigne du monde, faut-il que je continue d'écouter
-quelque chose ?<br>
+quelque chose&nbsp;?<br>
 Disons que je suis dans les bois, faut-il que j'écoute le babil du
-ruisseau ?<br>
-Y a-t-il toujours quelque chose à écouter, jamais ni paix ni calme ?"<br>
+ruisseau&nbsp;?<br>
+Y a-t-il toujours quelque chose à écouter, jamais ni paix ni
+calme&nbsp;?"<br>
 <br>
 Discours sur quelque chose<br>
 <br>
 "Je me rappelle maintenant que Feldman parlait d'ombres.<br>
 Il disait que les sons n'étaient pas des sons mais des ombres.<br>
-Qu'ils soient des sons est évident ; c'est pourquoi ils sont des ombres.<br>
+Qu'ils soient des sons est évident&nbsp;; c'est pourquoi ils sont des
+ombres.<br>
 Toute chose est un écho de rien.<br>
 La vie continue à peu près comme un morceau de Feldman."<br>
 </div>
@@ -13745,8 +14325,8 @@ toujours être de vrais normaux</option>
 <option selected="selected"
 value="il donne à la tribu des cris aux sens nouveaux">il donne à la
 tribu des cris aux sens nouveaux</option>
-<option value="qui sait si le requin boulotte les turbots ?">qui sait
-si le requin boulotte les turbots ?</option>
+<option value="qui sait si le requin boulotte les turbots&nbsp;?">qui sait
+si le requin boulotte les turbots&nbsp;?</option>
 </select>
 <br>
 <br>
@@ -13794,8 +14374,8 @@ devenant jetait ses oripeaux</option>
 <option value="le vulgaire s'entête à vouloir des vers beaux">le
 vulgaire s'entête à vouloir des vers beaux</option>
 <option selected="selected"
-value="que n'a pas dévoré la horde des mulots ?">que n'a pas dévoré la
-horde des mulots ?</option>
+value="que n'a pas dévoré la horde des mulots&nbsp;?">que n'a pas dévoré la
+horde des mulots&nbsp;?</option>
 </select>
 <br>
 <select>
@@ -13932,8 +14512,8 @@ vend le tout homards et salicoques</option>
 <option selected="selected"
 value="Ne fallait pas si loin agiter ses breloques">Ne fallait pas si
 loin agiter ses breloques</option>
-<option value="Les rapports transalpins sont-ils biunivoques ?">Les
-rapports transalpins sont-ils biunivoques ?</option>
+<option value="Les rapports transalpins sont-ils biunivoques&nbsp;?">Les
+rapports transalpins sont-ils biunivoques&nbsp;?</option>
 <option value="On regrette à la fin les agrestes bicoques">On regrette
 à la fin les agrestes bicoques</option>
 <option value="Frère je te comprends si parfois tu débloques">Frère je
@@ -13956,8 +14536,8 @@ transporte et le marbre et débris et défroques</option>
 il n'y a ni baleines ni phoques</option>
 <option value="les Indes ont assez sans ça de pendeloques">les Indes
 ont assez sans ça de pendeloques</option>
-<option value="les banquiers d'Avignon changent-ils les baïoques ?">les
-banquiers d'Avignon changent-ils les baïoques ?</option>
+<option value="les banquiers d'Avignon changent-ils les baïoques&nbsp;?">les
+banquiers d'Avignon changent-ils les baïoques&nbsp;?</option>
 <option value="on mettait sans façon ses plus infectes loques">on
 mettait sans façon ses plus infectes loques</option>
 <option value="frère je t'absoudrai si tu m'emberlucoques">frère je
@@ -13980,8 +14560,8 @@ le veut l'Europe ou son destin</option>
 mammifère est roi nous sommes son cousin</option>
 <option value="l'écu de vair ou d'or ne dure qu'un matin">l'écu de vair
 ou d'or ne dure qu'un matin</option>
-<option value="le Beaune et le Chianti sont-ils le même vin ?">le
-Beaune et le Chianti sont-ils le même vin ?</option>
+<option value="le Beaune et le Chianti sont-ils le même vin&nbsp;?">le
+Beaune et le Chianti sont-ils le même vin&nbsp;?</option>
 <option value="mais on n'aurait pas vu le métropolitain">mais on
 n'aurait pas vu le métropolitain</option>
 <option value="la gémellité vraie accuse son destin">la gémellité vraie
@@ -14098,8 +14678,9 @@ interprétant le chant et le vol de plusieurs espèces d'oiseaux. Le
 chant précipité du geai crêté (<span style="font-style: italic;">Platylophus
 galericulatus</span>
 Cuvier) évoque, disent-ils, le craquement des braises et il augure donc
-favorablement du succès de l'écobuage ; le cri d'alarme d'un trogon (<span
-style="font-style: italic;">Harpactes diardi</span> Temminck), comparé
+favorablement du succès de l'écobuage&nbsp;; le cri d'alarme d'un
+trogon (<span style="font-style: italic;">Harpactes diardi</span>
+Temminck), comparé
 aux râles d'un animal égorgé, présage une bonne chasse, tandis que le
 cri d'alarme de <span style="font-style: italic;">Sasia abnormis</span>
 Temminck est censé détacher comme en les raclant les mauvais esprits
@@ -14118,22 +14699,24 @@ Beckett</a><br>
 target="_blank">Happy Days</a><br>
 <a
 href="https://www.leseditionsdeminuit.fr/livre-Oh_les_beaux_jours-1511-1-1-0-1.html"
-target="_blank">Oh les beaux jours - Traduction (1963) de Samuel
+target="_blank">Oh les beaux jours - Traduction (1962) de Samuel
 Beckett</a><br>
 1961<br>
+<br>
+ACTE II<br>
 <br>
 "Quelquefois j’entends des bruits. (<span style="font-style: italic;">Expressions
 d’écoute. Voix normale</span>.)
 Mais pas souvent. (<span style="font-style: italic;">Un temps.</span>)
 Je les bénis, je bénis les
-bruits, ils m’aident à...tirer ma journée. (<span
-style="font-style: italic;">Sourire.</span>) Le vieux style !
+bruits, ils m’aident à... tirer ma journée. (<span
+style="font-style: italic;">Sourire.</span>) Le vieux style&nbsp;!
 (<span style="font-style: italic;">Fin du sourire.</span>) Oui ce sont
 de beaux jours, les jours où il y a des
 bruits. (<span style="font-style: italic;">Un temps.</span>) Où
 j’entends des bruits. (<span style="font-style: italic;">Un temps.</span>)
 Je pensais
-autrefois...(<span style="font-style: italic;">un temps</span>)...je
+autrefois... (<span style="font-style: italic;">un temps</span>)... je
 dis, je pensais autrefois qu’ils étaient
 dans ma tête. (<span style="font-style: italic;">Sourire.</span>) Mais
 non. (<span style="font-style: italic;">Sourire plus large.</span>)
@@ -14147,7 +14730,7 @@ Pas
 toute. (<span style="font-style: italic;">Un temps.</span>) Il m’en
 reste. (<span style="font-style: italic;">Un temps.</span>) Des bruits.
 (<span style="font-style: italic;">Un temps.</span>)
-Comme des petits...effritements, des petits...éboulements." </div>
+Comme des petits... effritements, des petits... éboulements." </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Michel_Butor" target="_blank">Michel
@@ -14364,7 +14947,8 @@ sur la cuisinière à bois, le bruit de la pluie sur les gouttières de
 zinc, le très lointain passage d'une automobile sur la route, le coup
 de klaxon du car de sept heures au tournant près de la colline."<br>
 <br>
-"... les bruits toujours présents qui te relient seuls au monde : la
+"... les bruits toujours présents qui te relient seuls au monde&nbsp;:
+la
 goutte d'eau qui perle au robinet du poste d'eau sur le palier, les
 bruits de ton voisin, ses raclements de gorge, les tiroirs qu'il ouvre
 et ferme, ses quintes de toux, le sifflement de sa bouilloire, les
@@ -14379,7 +14963,8 @@ aussi sûrement que la goutte inlassable, que le clocher de Saint-Roch."<br>
 peut-être onze, car comment être sûr que tu as bien entendu, il est
 tard, il est tôt, le jour naît, la nuit tombe, les bruits ne cessent
 jamais tout à fait, le temps ne s'arrête jamais totalement, même s'il
-n'est plus qu'imperceptible : minuscule brèche dans le mur du silence,
+n'est plus qu'imperceptible&nbsp;: minuscule brèche dans le mur du
+silence,
 murmure ralenti, oublié, du goutte à goutte, presque confondu avec
 les battements de ton coeur."<br>
 <br>
@@ -14415,9 +15000,10 @@ autre série de craquements, une porte qui claque, des bruits de voix
 atténués par l'épaisseur du plafond. Après une sorte de choc, comme en
 produirait un meuble que l'on renverse, d'autres claquements encore,
 des exclamations et des cris.<br>
-&nbsp;&nbsp;&nbsp; « Bon sang ! Que se passe-t-il là-haut ? Il faut que
+&nbsp;&nbsp;&nbsp; « Bon sang&nbsp;! Que se passe-t-il là-haut&nbsp;?
+Il faut que
 j'aille voir ça de
-plus près ! »<br>
+plus près&nbsp;! »<br>
 &nbsp;&nbsp;&nbsp; Fantômette sauta hors de son lit, traversa le
 dortoir sur la pointe des
 pieds, ouvrit la porte. Les bruits lui parvinrent plus distinctement.
@@ -14462,11 +15048,11 @@ href="https://fr.wikipedia.org/wiki/Philip_K._Dick" target="_blank">Philip
 K. Dick</a><br>
 <a
 href="https://files.cercomp.ufg.br/weby/up/410/o/Phillip_K._Dick_-_Do_Androids_Dream_of_Electric_Sheep_c%C3%B3pia.pdf"
-target="_blank">Do Androids Dream of Electric Sheep ?</a><br>
+target="_blank">Do Androids Dream of Electric Sheep&nbsp;?</a><br>
 <a
 href="https://rue74.fr/portail/data/Dick,Philip%20K.-Blade%20Runner.pdf"
 target="_blank">Blade Runner (Les androïdes rêvent-ils de moutons
-électriques ?) - Traduction (1976) de Serge Quadrupanni</a><br>
+électriques&nbsp;?) - Traduction (1976) de Serge Quadrupanni</a><br>
 1968<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Silence. Les murs, le plancher, les boiseries
@@ -14484,7 +15070,8 @@ comme s’il avait voulu supplanter toutes choses. Ainsi ne se lançait-il
 pas seulement à l’assaut des oreilles d’Isidore, mais encore de ses
 yeux. Debout devant son récepteur de télé inerte, il eut soudain le
 sentiment que le silence était visible et aussi, mais à sa manière,
-vivant. Vivant ! Ce n’était pas la première fois, loin de là, qu’il
+vivant. Vivant&nbsp;! Ce n’était pas la première fois, loin de là,
+qu’il
 ressentait cette austère approche. Le silence entrait alors par
 effraction, avec violence, sans aucune subtilité, incapable, à
 l’évidence, de la moindre patience. Le silence du monde ne pouvait plus
@@ -14505,7 +15092,8 @@ sonna trois coups. Du canal Saint-Martin, un clapotis plaintif
 signalait un chaland qui passait."<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Tout à coup d'un salon voisin, fusa un boucan
-assourdissant, suivi d'un brouhaha confus : fracas d'un miroir, combat
+assourdissant, suivi d'un brouhaha confus&nbsp;: fracas d'un miroir,
+combat
 corps-à-corps, bruits assourdis."<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Il s'assit un long instant sur un banc moussu, non
@@ -14555,7 +15143,7 @@ target="_blank">56. Choiseul, réel 3 - Avril 1971</a><br>
 href="https://lieux-georges-perec.seuil.com/84-franklin-reel-4-juin-1972/"
 target="_blank">84. Franklin, réel 4 - Juin 1972</a><br>
 <br>
-<div style="margin-left: 40px;">"Bruits :<br>
+<div style="margin-left: 40px;">"Bruits&nbsp;:<br>
 &nbsp;&nbsp;&nbsp; crissement de pneus<br>
 &nbsp;&nbsp;&nbsp; les voitures<br>
 &nbsp;&nbsp;&nbsp; sifflets<br>
@@ -14628,7 +15216,8 @@ Thibaudeau</a><br>
 1972<br>
 <br>
 "Le vent porte parfois une musique de grosses caisses et de trompettes,
-le crépitement des pétards dans l’illumination d’une fête ; parfois le
+le crépitement des pétards dans l’illumination d’une fête&nbsp;;
+parfois le
 crépitement de la mitraille, l’explosion d’une poudrière dans le ciel
 jaune des incendies allumés par la guerre civile."
 </div>
@@ -14673,21 +15262,24 @@ href="https://www.placedeslibraires.fr/livre/9782757854136-essais-critiques-tome
 target="_blank">Essais critiques IV - Le bruissement de la langue</a><br>
 1975<br>
 <br>
-" ... le bruissement de la langue forme une utopie. Quelle utopie ?
-Celle d’une musique des sens ; j’entends par là que dans son état
+" ... le bruissement de la langue forme une utopie. Quelle
+utopie&nbsp;?
+Celle d’une musique des sens&nbsp;; j’entends par là que dans son état
 utopique, la langue serait élargie, je dirais même <span
 style="font-style: italic;">dénaturée</span>,
 jusqu’à former un immense tissu sonore dans lequel l’appareil
-sémantique se trouverait irréalisé ; le signifiant phonique, métrique,
+sémantique se trouverait irréalisé&nbsp;; le signifiant phonique,
+métrique,
 vocal, se déploierait dans toute sa somptuosité, sans que jamais un
 signe s’en détache (vienne <span style="font-style: italic;">naturaliser</span>
 cette pure nappe de jouissance), mais aussi – et c’est là le difficile
 – sans que le sens soit brutalement congédié, dogmatiquement forclos,
 bref châtré. Bruissante, confiée au signifiant par un mouvement inouï,
 inconnu de nos discours rationnels, la langue ne quitterait pas pour
-autant un horizon du sens : le sens, indivis, impénétrable, innommable,
+autant un horizon du sens&nbsp;: le sens, indivis, impénétrable,
+innommable,
 serait cependant posé au loin comme un mirage, faisant de l’exercice
-vocal un paysage double, muni d’un « fond » ; mais au lieu que la
+vocal un paysage double, muni d’un « fond »&nbsp;; mais au lieu que la
 musique des phonèmes soit le « fond » de nos messages (comme il arrive
 dans notre Poésie), le sens serait ici le point de fuite de la
 jouissance. <br>
@@ -14710,7 +15302,7 @@ target="_blank">Essais critiques III - L'obvie et l'obtus</a><br>
 "... l’espace ménager, celui de la maison, de l’appartement (équivalent
 approximatif du territoire animal) est un espace de bruits familiers,
 <span style="font-style: italic;">reconnus</span>, dont l’ensemble
-forme une sorte de symphonie domestique :
+forme une sorte de symphonie domestique&nbsp;:
 claquement différencié des portes, éclats de voix, bruits de cuisine,
 de tuyaux, rumeurs extérieures..."
 </div>
@@ -14769,7 +15361,7 @@ Mais je ne l’ai pas demandé.<br>
 Je ne l’ai pas demandé, non<br>
 mais une fois je l’ai vue taper l’eau de sa main<br>
 et rire..."<br>
-&nbsp;&nbsp;&nbsp; (au-dedans : mots chuchotés)<br>
+&nbsp;&nbsp;&nbsp; (au-dedans&nbsp;: mots chuchotés)<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -14777,15 +15369,16 @@ href="https://fr.wikipedia.org/wiki/Michel_Serres" target="_blank">Michel
 Serres</a><br>
 <a
 href="https://media.electre-ng.com/extraits/extrait-id/9165bfb96f96bbbf924a1e11385d0debb5c7cf27a64f5511f62f859e228d284a.pdf"
-target="_blank">Hermes IV : La distribution - extrait</a><br>
+target="_blank">Hermes IV&nbsp;: La distribution - extrait</a><br>
 1976<br>
 <br>
 préface<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Enfin, le commencement.<br>
 &nbsp;&nbsp;&nbsp; Au commencement est le tohu-bohu. Nous disons
-aujourd’hui : le bruit, le bruit de fond. D’où voulez-vous qu’émerge le
-verbe, sinon du bruit. Nos aïeux disaient : le chaos. Ils étaient
+aujourd’hui&nbsp;: le bruit, le bruit de fond. D’où voulez-vous
+qu’émerge le
+verbe, sinon du bruit. Nos aïeux disaient&nbsp;: le chaos. Ils étaient
 placés dans un monde et nous sommes plongés dans des flots de signaux.
 À chacun son désordre, au bord limite de tout ordre. Mais cela ne
 fait pas autant de différence qu’on croit. Pantagruel, tout comme nous
@@ -14813,20 +15406,25 @@ Séance du 16 mars 1977 - ÉCOUTE<br>
 <br>
 TERRITOIRE ET ÉCOUTE<br>
 <br>
-"— Territoire : réseau polyphonique de tous les bruits familiers : ceux
+"— Territoire&nbsp;: réseau polyphonique de tous les bruits
+familiers&nbsp;: ceux
 que je peux reconnaître et qui dès lors sont les signes de mon espace.<br>
 ...<br>
-= Véritable paysage sonore, familial : de rassurement. Intéressant, car
+= Véritable paysage sonore, familial&nbsp;: de rassurement.
+Intéressant, car
 paysage discontinu, erratique, et cependant très codé, d’où la force de
-l’insolite ; soit silence inattendu, soit bruit irreconnaissable
+l’insolite&nbsp;; soit silence inattendu, soit bruit irreconnaissable
 obligeant à un travail interne d’interprétation. Différence à ce sujet,
-entre l’appartement et la maison. Appartement : bruits exigus,
-maîtrisables ≠ maison : risque accru de bruits inconnus. Maison : objet
-fantastique ; tout un folklore de la peur par apparition du bruit
-irreconnaissable. Appartement : sécurité, parce qu’on est sûr qu’un
+entre l’appartement et la maison. Appartement&nbsp;: bruits exigus,
+maîtrisables ≠ maison&nbsp;: risque accru de bruits inconnus.
+Maison&nbsp;: objet
+fantastique&nbsp;; tout un folklore de la peur par apparition du bruit
+irreconnaissable. Appartement&nbsp;: sécurité, parce qu’on est sûr
+qu’un
 vague bruit de robinet ou de chauffage derrière une cloison vient du
-voisin. ≠ Maison : intègre tous les bruits. Tous les bruits
-m’appartiennent, me concernent : je suis visé par le bruit inconnu."<br>
+voisin. ≠ Maison&nbsp;: intègre tous les bruits. Tous les bruits
+m’appartiennent, me concernent&nbsp;: je suis visé par le bruit
+inconnu."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -14849,7 +15447,8 @@ propre au paysage sonore d’une région. Dans les grands espaces du Nord,
 le bruit de l’hiver est celui de l’eau qui gèle, de la glace et de la
 neige... La glace et la neige donnent une tonalité particulière aux
 régions continentales du Nord, comme la mer donne la sienne à la vie
-maritime. Le site est également déterminant : chacun sait que le son ne
+maritime. Le site est également déterminant&nbsp;: chacun sait que le
+son ne
 se propage pas de la même façon dans une cuvette, une vallée encaissée,
 un plateau ou une plaine, un environnement boisé ou la proximité d’une
 chaîne montagneuse."<br>
@@ -14861,7 +15460,8 @@ détruisent l' "idée du Nord" qui a forgé le tempérament des peuples
 septentrionaux et engendré une mythologie puissante du monde. L'idée du
 Nord, d'austérité, d'espace et de solitude à la fois pouvait facilement
 imprimer la peur au coeur de l'homme (Dante n'avait-il pas réfrigéré le
-centre de son enfer ?), mais elle évoquait une terreur intense, pure,
+centre de son enfer&nbsp;?), mais elle évoquait une terreur intense,
+pure,
 sans tentation possible et silencieuse. Les technocrates du progrès
 n'ont pas compris qu'en introduisant dans le Nord toutes ces machines,
 ils tronquaient l'intégrité de leur propre esprit, noyant les mystères
@@ -14895,7 +15495,8 @@ Modiano</a><br>
 target="_blank">Rue des Boutiques Obscures</a><br>
 1978<br>
 <br>
-"&nbsp;&nbsp;&nbsp; Il prononçait à la russe. C’était très doux : le
+"&nbsp;&nbsp;&nbsp; Il prononçait à la russe. C’était très doux&nbsp;:
+le
 bruissement du vent dans les feuillages."<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Je crois qu’on entend encore dans les entrées
@@ -14917,9 +15518,9 @@ href="https://www.leseditionsdeminuit.fr/livre-la_distinction-1954-1-1-0-1.html"
 target="_blank">La Distinction - Critique sociale du jugement</a><br>
 1979<br>
 <br>
-"La musique est l’art « pur » par excellence : elle ne dit rien et n’a <span
-style="font-style: italic;">rien à dire</span> ; n’ayant jamais
-vraiment de fonction expressive, ...<br>
+"La musique est l’art « pur » par excellence&nbsp;: elle ne dit rien et
+n’a <span style="font-style: italic;">rien à dire</span>&nbsp;;
+n’ayant jamais vraiment de fonction expressive, ...<br>
 ... la musique représente la forme la plus radicale, la plus absolue de
 la dénégation du monde et spécialement du monde social que l’ethos
 bourgeois porte à attendre de toutes les formes d’art."<br>
@@ -14936,7 +15537,7 @@ target="_blank">La seconde main, ou le travail de la citation</a><br>
 I. 5. Sollicitation<br>
 <br>
 "Lisant, qu’est-ce qui fait que je m’interromps, que je tombe en arrêt
-devant telle phrase plutôt que telle autre ?<br>
+devant telle phrase plutôt que telle autre&nbsp;?<br>
 ... La sonorité d’une gutturale, l’écho d’une voyelle, un rythme adapté
 à ma respiration ou à mes réflexes — je ne manque jamais de souligner
 les alexandrins perdus dans un ouvrage de philosophie — ou, plus
@@ -14957,7 +15558,7 @@ target="_blank">Mille Plateaux</a><br>
 <br>
 De la ritournelle <br>
 <br>
-"Les chants d'oiseaux : l'oiseau qui chante marque ainsi son
+"Les chants d'oiseaux&nbsp;: l'oiseau qui chante marque ainsi son
 territoire... Les modes grecs, les rythmes hindous, sont eux-mêmes
 territoriaux, provinciaux, régionaux.<br>
 ...<br>
@@ -14967,7 +15568,8 @@ rythmiques</span>, et les contre-points territoriaux des <span
 style="font-style: italic;">paysages mélodiques</span>.
 Il y a personnage rythmique lorsque nous ne nous trouvons plus dans la
 situation simple d'un rythme qui serait lui-même associé à un
-personnage, à un sujet ou à une impulsion : maintenant, c'est le rythme
+personnage, à un sujet ou à une impulsion&nbsp;: maintenant, c'est le
+rythme
 lui-même qui est tout le personnage, et qui, à ce titre, peut rester
 constant, mais aussi bien augmenter ou diminuer, par ajout ou retrait
 de sons, de durées toujours croissantes et décroissantes, par
@@ -14980,7 +15582,7 @@ virtuel."<br>
 "Et ce n'est pas par hasard si l'apprentissage de <span
 style="font-style: italic;">La recherche</span>
 poursuit une découverte analogue à propos des petites phrases de
-Vinteuil : elles ne renvoient pas à un paysage, mais emportent et
+Vinteuil&nbsp;: elles ne renvoient pas à un paysage, mais emportent et
 développent en elles des paysages qui n'existent plus en dehors (la
 blanche sonate et le rouge septuor... ). La découverte du paysage
 proprement mélodique et du personnage proprement rythmique marque ce
@@ -15028,7 +15630,7 @@ target="_blank">Dors</a><br>
 <br>
 <span style="font-style: italic;">un silence</span><br>
 <br>
-"un silence :<br>
+"un silence&nbsp;:<br>
 <br>
 les bruits<br>
 <br>
@@ -15069,7 +15671,8 @@ Carl Gustaf Bjurström et Lucie Albertini</a><br>
 "&nbsp;&nbsp;&nbsp; Si on se tient sous le lustre en cristal du salon,
 les pieds enfoncés dans l'immense feuillage du tapis, si on reste
 absolument immobile et si on retient sa respiration, on peut entendre
-le silence, il se compose de plusieurs choses : d'abord le bruissement
+le silence, il se compose de plusieurs choses&nbsp;: d'abord le
+bruissement
 du sang derrière le tympan, mais aussi les pendules qui font partout
 tic tac, toutes à la fois. Puis le ronflement du feu dans le poêle, les
 volets noirs tremblent et cliquètent faiblement. On entend au loin un
@@ -15081,8 +15684,38 @@ papier. De la cuisine arrivent le bruit de la vaisselle et la voix de
 Mademoiselle Vega, puis c'est le silence mais la porcelaine et
 l'argenterie remuent encore dans la bassine.<br>
 &nbsp;&nbsp;&nbsp; Le jour d'hiver s'obscurcit, un traîneau passe, un
-grelot sonne ; bruit des sabots du cheval sur la neige glacée, les
+grelot sonne&nbsp;; bruit des sabots du cheval sur la neige glacée, les
 patins du traîneau chuintent..."<br>
+</div>
+<br>
+<div style="border-style: solid; border-width: 1px; padding: 10px;"><a
+href="https://fr.wikipedia.org/wiki/Michel_Serres" target="_blank">Michel
+Serres</a><br>
+<a href="https://www.grasset.fr/livres/genese-9782246275510"
+target="_blank">Genèse</a><br>
+1982<br>
+<br>
+1 LA BELLE NOISEUSE&nbsp;- BRUIT DE MER<br>
+<br>
+"Nous
+n'entendons jamais si bien ce que nous nommons bruit de fond qu'à la
+mer. Ce brouhaha tranquille ou véhément semble établi là pour
+l'éternité. ... L'espace est envahi, entier, par la rumeur&nbsp;; nous
+sommes occupés, entiers, de la même rumeur. Cette agitation est dans
+l'ouïe, en deçà des signaux définis, en deçà du silence. Le silence de
+la mer est une apparence. Le bruit de fond est peut-être le fond de
+l'être. Peut-être l'être n'est-il pas en repos, peut-être n'est-il pas
+en mouvement, peut-être l'être est-il agité. Le bruit de fond ne cesse
+jamais, il est illimité, il est continuel, perpétuel, inaltérable. Il
+n'a pas lui-même de fond, il n'a pas de contradictoire. Combien faut-il
+faire de bruit pour imposer silence au bruit? Et quelle fureur
+formidable met de l'ordre dans la fureur? Le bruit ne peut être un
+phénomène, tout phénomène se détache de lui, figure sur fond, comme un
+feu sur la brume, comme tout message, tout cri, tout appel, tout
+signal, doivent se détacher du vacarme occupant le silence, pour être,
+pour être perçus, pour être connus, pour être échangés. Dès qu'un
+phénomène se manifeste, il quitte le bruit, dès qu'une apparence surgit
+et point, elle se révèle en voilant le bruit."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
@@ -15119,7 +15752,8 @@ bien plus énorme et plus mémorable est la cascade de Staubbach, ... <br>
 de loin j'entendis la grande rumeur de l'eau verticale et pesante qui
 se précipite de très haut dans un puits de pierre qu'elle continue de
 creuser et d'approfondir presque depuis le commencement des temps. Nous
-passâmes là une nuit ; pour nous comme pour les gens du village, le
+passâmes là une nuit&nbsp;; pour nous comme pour les gens du village,
+le
 bruit constant avait fini par être le silence. <br>
 &nbsp;&nbsp;&nbsp; Il y a tant de choses dans la multiple Suisse que le
 terrible y a aussi sa place." <br>
@@ -15160,7 +15794,7 @@ href="https://fr.wikipedia.org/wiki/Knud_Viktor" target="_blank">Knud
 Viktor</a><br>
 À la recherche de Knud Viktor. Entretien avec Knud Viktor de Hervé
 Martin <br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://archive.nt2.uqam.ca/revuecaptures-org/article-dune-publication/knud-viktor-%C3%A9thopo%C3%A8te.html"
 target="_blank">Knud Viktor, éthopoète. Sonorités situées et mémoires
 du pays</a> de Julie Michel<br>
@@ -15283,12 +15917,14 @@ l'étude de l'accelerando et du rallentando) — densités, intensités des
 colonnes d'harmoniques mouvantes et tournantes, provoquées par le vent
 dans les arbres, dont le timbre change suivant l'arbre et la qualité de
 son feuillage — arsis et thésis du vent et de la mer — et tous les
-bruits et bruissements des insectes : le ronflement souterrain de la
+bruits et bruissements des insectes&nbsp;: le ronflement souterrain de
+la
 courtilière, les pédales stridulantes des grillons, le trille de
 cymbale de la sauterelle éphippigère frottant l'une contre l'autre ses
 élytres, les vrombissements des hannetons — sans parler des exquises
 notes de vibraphone, égrenées par le choeur des alytes, petits crapauds
-qui chantent sous les pierres, dans les lieux humides : tout cela est
+qui chantent sous les pierres, dans les lieux humides&nbsp;: tout cela
+est
 utile au musicien — non par des enregistrements stériles, aussi
 éloignés de la musique que la photographie peut l'être de la peinture,
 mais en retrouvant l'esprit de ces sonorités, de ces rythmes
@@ -15302,7 +15938,7 @@ G. Sebald</a><br>
 <a href="https://de.wikipedia.org/wiki/Die_Ausgewanderten"
 target="_blank">Die Ausgewanderten. Vier lange Erzählungen</a><br>
 <a href="https://actes-sud.fr/catalogue/les-emigrants-004557"
-target="_blank">Les Émigrants : quatre récits illustrés</a> -
+target="_blank">Les Émigrants&nbsp;: quatre récits illustrés</a> -
 Traduction (1999) de Patrick Charbonneau<br>
 1992<br>
 <br>
@@ -15348,27 +15984,31 @@ target="_blank">Chien de printemps</a><br>
 1993<br>
 <br>
 "... on écrit avec des mots et lui, il recherchait le silence. Une
-photographie peut exprimer le silence. Mais les mots ? Voilà ce qui
-aurait été intéressant à son avis : réussir à créer le silence avec des
+photographie peut exprimer le silence. Mais les mots&nbsp;? Voilà ce
+qui
+aurait été intéressant à son avis&nbsp;: réussir à créer le silence
+avec des
 mots."<br>
 </div>
 <br>
 <div style="border-style: solid; border-width: 1px; padding: 10px;"><a
 href="https://fr.wikipedia.org/wiki/Knud_Viktor" target="_blank">Knud
 Viktor</a><br>
-Quels paysages sonores demain ? (Actes du colloque "Les racines du
+Quels paysages sonores demain&nbsp;? (Actes du colloque "Les racines du
 paysage")<br>
-cité dans : <a
+cité dans&nbsp;: <a
 href="https://archive.nt2.uqam.ca/revuecaptures-org/article-dune-publication/knud-viktor-%C3%A9thopo%C3%A8te.html"
 target="_blank">Knud Viktor, éthopoète. Sonorités situées et mémoires
 du pays</a> de Julie Michel<br>
 1993<br>
 <br>
 "&nbsp;&nbsp;&nbsp; Il y a trois sons qui sont devenus pour moi très
-importants : le premier, c’est celui émis par un gentil petit hibou, le
+importants&nbsp;: le premier, c’est celui émis par un gentil petit
+hibou, le
 plus petit de l’espèce, le Petit-duc, qui vit en France et dans les
 pays méditerranéens. Il chante toute la nuit avec une note très
-régulière comme un métronome ; le deuxième, c’est le son de la cigale ;
+régulière comme un métronome&nbsp;; le deuxième, c’est le son de la
+cigale&nbsp;;
 et le troisième, c’est le son du grillon. Pour moi, ces deux trames et
 cette note, puisque la cigale et le grillon émettent des sons assez
 continus, et le Petit-duc des sons discontinus, forment ce qui fait
@@ -15516,7 +16156,8 @@ target="_blank">Anthropologie du silence</a><br>
 <br>
 "Même si le bruissement du monde ne s’arrête jamais, connaissant
 seulement des variations différentes au gré des heures, certains lieux
-n’en donnent pas moins le sentiment d’une approche du silence : une
+n’en donnent pas moins le sentiment d’une approche du silence&nbsp;:
+une
 source se frayant un chemin parmi les pierres, l’ululement d’une
 chouette au coeur de la nuit, la cloche d’une église égrenant les
 heures à la tombée du soir, le crissement de la neige sous les pas, le
@@ -15585,7 +16226,7 @@ Butor</a><br>
 target="_blank">Seize lustres</a> - Paysages planétaires<br>
 1990 .. 2006<br>
 <br>
-(ETATS ZUNI) - cité dans :
+(ETATS ZUNI) - cité dans&nbsp;:
 <a target="_blank"
 href="https://www.barapoemes.net/archives/2020/08/12/38475537.html">Le
 bar à poèmes</a><br>
@@ -15632,7 +16273,7 @@ transmettent l’alarme jusqu’aux grandes plaines, jusqu’aux rochers
 monumentaux dans le désert. Confusion. Les tambours battent le rappel
 des esprits. Soupirs."<br>
 <br>
-(MONGOLIE TROPICALE) - cité dans :
+(MONGOLIE TROPICALE) - cité dans&nbsp;:
 <a target="_blank"
 href="https://www.barapoemes.net/archives/2021/08/12/39091904.html">Le
 bar à poèmes</a><br>
@@ -15861,7 +16502,8 @@ target="_blank">Conférence Nobel</a><br>
 2014<br>
 <br>
 "Ville étrange que ce Paris de l’Occupation. En apparence, la vie
-continuait, « comme avant » : les théâtres, les cinémas, les salles de
+continuait, « comme avant »&nbsp;: les théâtres, les cinémas, les
+salles de
 music-hall, les restaurants étaient ouverts. On entendait des chansons
 à la radio. Il y avait même dans les théâtres et les cinémas beaucoup
 plus de monde qu’avant-guerre, comme si ces lieux étaient des abris où
@@ -15918,17 +16560,17 @@ branches, se dissimuler sous les feuilles des arbres.<br>
 &nbsp;&nbsp;&nbsp; Il s’appelait Simeon Pease Cheney.<br>
 ...<br>
 &nbsp;&nbsp;&nbsp; Le révérend a écrit dans un de ses plus beaux
-sermons :<br>
-<div style="margin-left: 40px;">« Dieu dit dans Matthieu XIII, 9 :
-Audiat ! Qu’il entende !<br>
-Celui qui a des oreilles, qu’il entende !<br>
-Il n’y a pas que les oiseaux qui chantent !<br>
+sermons&nbsp;:<br>
+<div style="margin-left: 40px;">« Dieu dit dans Matthieu XIII, 9&nbsp;:
+Audiat&nbsp;! Qu’il entende&nbsp;!<br>
+Celui qui a des oreilles, qu’il entende&nbsp;!<br>
+Il n’y a pas que les oiseaux qui chantent&nbsp;!<br>
 Le seau, où la pluie s’égoutte, qui pleure sous la gouttière de zinc,
-près de la marche en pierre de la cuisine, est un psaume !<br>
+près de la marche en pierre de la cuisine, est un psaume&nbsp;!<br>
 L’arpège en houle, tourbillonnant, du porte-manteau couvert de
 pèlerines et de chapeaux, l’hiver, quand on laisse un instant la porte
 d’entrée ouverte dans le corridor de la cure, lui aussi constitue un Te
-Deum ! »<br>
+Deum&nbsp;! »<br>
 </div>
 &nbsp;&nbsp;&nbsp; Je vais vous jouer le morceau de musique que fait le
 vent quand il
@@ -15968,6 +16610,7 @@ arrive à destination.<br>
 &nbsp;&nbsp;&nbsp; Ça freine, ça chuinte, ça crisse, ça siffle, ça
 s’immobilise dans un
 dernier éternuement."
-</div><br>
+</div>
+<br>
 <div style="text-align: right"> <h1 style="font-size: 1.3rem;">... collectées par Gérard Paresys</h1></div>
-page mise à jour le 2 décembre 2026 
+page mise à jour le 5 décembre 2026 
